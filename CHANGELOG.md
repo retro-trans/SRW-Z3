@@ -1,21 +1,41 @@
 # Changelog
 
-## Release preparation - 0.9.0 (2026-10-09)
+## Released - 0.9.0 (2026-10-09)
+
+- Published latest at 2026-10-09T04:32:58Z:
+  https://github.com/retro-trans/SRW-Z3/releases/tag/v0.9.0.
+  Ships the complete staff roll, ending teaser and accumulated PS3 English
+  corrections below. Earlier source-only/deferred notes describe their
+  original status and are superseded by this release record.
+- Strict complete build, 51 focused tests, all 554 packaged disc files and
+  both complete ISO patch round trips passed. Exactly five protocol assets
+  were uploaded and their actual public downloads verified with Retro Trans
+  0.5.1. Catalog run 37884401824 succeeded; live discovery and previous/older
+  cached upgrades preserve immutable identities and original/.25/.24/.23/.22/
+  .21 routes to 0.9.0. No cache reset is required.
+- Installed the wrapped snapshot locally: 220 file hashes/full disc audit
+  match and all 32 saves are unchanged. Backup:
+  work/install_backups/0.9.0_20261009_111743. Exact-build gameplay, credit
+  scrolling and physical-console tests remain pending. Provisional name
+  readings remain flagged separately. No Vita/Vietnamese release is included.
 
 - User explicitly requested release after completion of the staff-roll work.
   Added a guarded `--version` override for a fresh complete build: numeric,
   strictly newer than all issued versions, checked under the numbering lock,
   and consumed only after validation. Existing default incrementing remains.
   Added four synthetic version-override regression tests.
-- Publication will use the existing public patch destination, without pushing
-  new private source changes or changing visibility. Build provenance will
-  identify the local source commit; no game files will be uploaded.
+- Publication used the existing public patch destination, without pushing
+  new private source changes or changing visibility. Build provenance records
+  local source 44a82593846f2edc99c48062dda9c41035b9ba0b; no game files uploaded.
+- Published only the requested one-line README Playtesting credit for GethN7
+  as public documentation commit 730e3f4; new translation/tool source remains local.
 - The first complete build exhausted the fixed text extension when library
   names were included (the earlier in-memory fixture used glossary names
   only). It failed before numbering. Owned Japanese lookup keys now share
   identical aligned suffixes, preserving every lookup key, flag and English
   string. No allocation/loader guard was relaxed. The ending regression now
   reproduces the full production library/name set to catch this condition.
+
 ## Unbuilt source changes - complete staff-roll translation (2026-10-09)
 
 - Expanded the earlier 18-row screenshot fix to all 646 nonblank rows in

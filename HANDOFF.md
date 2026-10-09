@@ -1,5 +1,26 @@
 # Handoff
 
+**2026-10-09 release 0.9.0 COMPLETE:** published latest at
+2026-10-09T04:32:58Z, https://github.com/retro-trans/SRW-Z3/releases/tag/v0.9.0.
+Includes full staff roll, ending teaser, pending PS3 corrections and GethN7
+Playtesting acknowledgment. Actual private/local build source is 44a825938;
+public tag 730e3f4 changes only the requested README credit. Do NOT push the
+private translation/tool changes. No visibility changes or game-file uploads.
+Strict complete build work/build_0.9.0_english_20261009_r2 and wrapped package
+work/ps3_hardware_0.9.0_20261009 pass, as do 51 focused tests and all 554 disc
+files. Version/footer are 0.9.0. Both full ISO patch round trips and all five
+actual public asset downloads pass Retro Trans 0.5.1. Catalog workflow
+37884401824 succeeded, catalog commit e541685e5a58e571b23bbbb8a3c200f1a76c7d92.
+Live discovery plus previous/older cached refresh pass immutable identities
+and original/.25/.24/.23/.22/.21 routes, without resetting caches.
+Wrapped snapshot installed in game/: 220 hashes/full disc audit match and all
+32 saves unchanged. Backup work/install_backups/0.9.0_20261009_111743.
+Runtime credit scrolling/gameplay/physical-console testing remains pending;
+101 provisional staff entries remain flagged for review. No Vita or Vietnamese
+release. Separate dirty Vita edits were preserved. See docs/validation/0.9.0.md
+and docs/releases/0.9.0.md. The source-only/in-progress/deferred entries below
+are historical and superseded by this completed release record.
+
 **2026-10-09 release0.9.0 now authorized/in progress:** user said "ok create
 the release" after staff-roll completion. Build preflight passed143 stage
 containers/62772 dialogue rows/693 paths, strict coverage. Added --version

@@ -12,6 +12,27 @@ private testing and public catalog enrollment are separate steps; publication,
 tags and uploads require an explicit user request.
 
 
+## Public release: 0.9.0 (2026-10-09)
+
+Published latest 2026-10-09T04:32:58Z, release 407510820:
+https://github.com/retro-trans/SRW-Z3/releases/tag/v0.9.0.
+Complete staff roll, ending teaser, accumulated PS3 corrections and GethN7
+Playtesting credit. Actual source 44a825938 remains private/local; public tag
+730e3f4 contains only the requested README credit atop the previous public
+snapshot. Do not push private source or interpret automatic source archives
+as the actual build source. No visibility changes or game files uploaded.
+Strict build, 51 focused tests, wrapped packaging/all 554 disc files and both
+complete ISO patch round trips pass. Exactly five protocol assets, including
+original/.25 patches, pass uploaded and actual public-download verification.
+Retro Trans 0.5.1 at f0e937e9; catalog workflow 37884401824 succeeded at
+e541685e5a58e571b23bbbb8a3c200f1a76c7d92. Live discovery and previous/older
+cached refresh preserve immutable identities and original/.25/.24/.23/.22/.21
+routes, without a cache reset. Wrapped snapshot installed in game/, 220 hashes
+and full disc audit verified; all 32 saves unchanged, prior files/cache retained.
+Exact-build gameplay, credit scrolling and physical-console tests remain
+unverified. No Vita/Vietnamese release. See [release notes](releases/0.9.0.md)
+and [validation](validation/0.9.0.md).
+
 ## Public release: 0.6.25 (2026-10-03)
 
 Published latest2026-10-03T16:37:57Z, release402597044:

@@ -1,0 +1,888 @@
+{
+ "version": "0.9.0",
+ "note": "",
+ "files": {
+  "AIDDATAPACK.CPK": {
+   "bytes": 14251492,
+   "sha1": "71003d1f0f4d2f75e9e9537a61a4e38d356ba74b"
+  },
+  "CMN.CPK": {
+   "bytes": 4145488,
+   "sha1": "543173abfea3afb3508d4c91f81eee2c06e0373a"
+  },
+  "EBOOT.BIN": {
+   "bytes": 13134672,
+   "sha1": "24af2744a193866e0dbf6b2f8f7977f5c025618d"
+  },
+  "EFFPS3.CPK": {
+   "bytes": 307930856,
+   "sha1": "927164149801c13f3d4301c41d295398cede8f51"
+  },
+  "MAP_001.ZLD": {
+   "bytes": 912,
+   "sha1": "839a459b065ab8536a8e4974c0c672e923ac1473"
+  },
+  "MAP_002.ZLD": {
+   "bytes": 832,
+   "sha1": "8903c322cefc6c302b2ee5f0b70b32518dddd573"
+  },
+  "MAP_003.ZLD": {
+   "bytes": 984,
+   "sha1": "c06f042018cfbb7c6315af4e126a23c842b56c99"
+  },
+  "MAP_004.ZLD": {
+   "bytes": 912,
+   "sha1": "b40aaedd739b15c6b96db8cfe09fe625f0346b62"
+  },
+  "MAP_005.ZLD": {
+   "bytes": 864,
+   "sha1": "5468441e409000240d3495e6509ff88aef01962c"
+  },
+  "MAP_006.ZLD": {
+   "bytes": 944,
+   "sha1": "061c7254fe67b238064c83bbeae36beecbc82eb6"
+  },
+  "MAP_007.ZLD": {
+   "bytes": 800,
+   "sha1": "fe0881faf05da4f19009992db295002ea9796138"
+  },
+  "MAP_008.ZLD": {
+   "bytes": 1032,
+   "sha1": "1a48a57e38ce320f31decd52a373beec121355c0"
+  },
+  "MAP_009.ZLD": {
+   "bytes": 1040,
+   "sha1": "b3ad25d5974b9e772b5e4da00cfbf4da1afb8d0e"
+  },
+  "MAP_010.ZLD": {
+   "bytes": 1156,
+   "sha1": "9ad801e5a6f2c6ea2166e04f61706a66917f8989"
+  },
+  "MAP_011.ZLD": {
+   "bytes": 1440,
+   "sha1": "b5c6c84c9bc84bdf42f41f529f4b44d78480e194"
+  },
+  "MAP_012.ZLD": {
+   "bytes": 1440,
+   "sha1": "10a71c6835a5757bcd481a227f5e3ecbb3f7d418"
+  },
+  "MAP_013.ZLD": {
+   "bytes": 1440,
+   "sha1": "68879eb40a87483166648ea4e7d1a9ca23ab577a"
+  },
+  "MAP_014.ZLD": {
+   "bytes": 1408,
+   "sha1": "fd7f9b7e4aac32f0dee85b7d1788a35c02f0f695"
+  },
+  "MAP_015.ZLD": {
+   "bytes": 1408,
+   "sha1": "6e12d11693352545b756192917035cb66023dab4"
+  },
+  "MAP_016.ZLD": {
+   "bytes": 1152,
+   "sha1": "c4799cbdd4b1ec2fc6833f797fec6a7cf7758b92"
+  },
+  "MAP_017.ZLD": {
+   "bytes": 1152,
+   "sha1": "b40a96d08820e6b98c1929796aa5e5013caa4f44"
+  },
+  "MAP_018.ZLD": {
+   "bytes": 1312,
+   "sha1": "a12822c08e83cf32f16656e1838eec527623a8b3"
+  },
+  "MAP_019.ZLD": {
+   "bytes": 1312,
+   "sha1": "b0bf8bafbf9d09b6dd2937719a0062704825e9fb"
+  },
+  "MAP_020.ZLD": {
+   "bytes": 1384,
+   "sha1": "38fb87eb38d036c5d76a212891200f11f7d9652b"
+  },
+  "MAP_021.ZLD": {
+   "bytes": 1352,
+   "sha1": "d7df55a9f976a1c532cba17f76785142d557653b"
+  },
+  "MAP_022.ZLD": {
+   "bytes": 1312,
+   "sha1": "6ce8ed1adba55fe2aead10cc15802bc844c7a190"
+  },
+  "MAP_023.ZLD": {
+   "bytes": 1318,
+   "sha1": "7b96fc0e5b251bc7d7a8eeab3f04e005a989193d"
+  },
+  "MAP_024.ZLD": {
+   "bytes": 1408,
+   "sha1": "a16e5f37cd003c83a67ff26234475b380b8e12f8"
+  },
+  "MAP_025.ZLD": {
+   "bytes": 1412,
+   "sha1": "909e15c50e5defe5df0b1c700ab56d4750cf504f"
+  },
+  "MAP_026.ZLD": {
+   "bytes": 1152,
+   "sha1": "e1741652693aa295c9c22905d031bd23742f76c9"
+  },
+  "MAP_027.ZLD": {
+   "bytes": 1536,
+   "sha1": "221a6d4d9342ed402fd791a3ce8a0294b414b927"
+  },
+  "MAP_028.ZLD": {
+   "bytes": 1156,
+   "sha1": "7fd69e4ff9d91e43d711b8ef44e6d33b2b16cb6d"
+  },
+  "MAP_029.ZLD": {
+   "bytes": 976,
+   "sha1": "63e55fe4e39ac467f40af572a772f2bce50b235b"
+  },
+  "MAP_030.ZLD": {
+   "bytes": 852,
+   "sha1": "2f78b52f617e4837ff1a04e3117a15dfc8534b3d"
+  },
+  "MAP_031.ZLD": {
+   "bytes": 944,
+   "sha1": "e46d9cfefcc2243c13d47e33b2974ff76a9ce976"
+  },
+  "MAP_032.ZLD": {
+   "bytes": 1252,
+   "sha1": "c18531d0ba6da0d29de3743f20433517abcb31d6"
+  },
+  "MAP_033.ZLD": {
+   "bytes": 1088,
+   "sha1": "8f0b14402bb0d0ab0f2cd3d45979659383d6e227"
+  },
+  "MAP_034.ZLD": {
+   "bytes": 1152,
+   "sha1": "44975c3cfc48274cdb8e498de1c13cf528e746a9"
+  },
+  "MAP_035.ZLD": {
+   "bytes": 1216,
+   "sha1": "c8cf33c68a3ad779cf32d3ddd6f48842b9dd7998"
+  },
+  "MAP_036.ZLD": {
+   "bytes": 992,
+   "sha1": "23588eb5e7e23a14bcfd613939233160786923dd"
+  },
+  "MAP_037.ZLD": {
+   "bytes": 1124,
+   "sha1": "bafd864300fc659b1e450431b8e6ea00422f52a3"
+  },
+  "MAP_038.ZLD": {
+   "bytes": 1184,
+   "sha1": "8fe1c9bd3139854372cea7caf076347d40cd3fc4"
+  },
+  "MAP_039.ZLD": {
+   "bytes": 1216,
+   "sha1": "f0fc509d0d947764e8ff14ae9c9f2f39db3c0fc6"
+  },
+  "MAP_040.ZLD": {
+   "bytes": 1184,
+   "sha1": "1bcad0604ef5bdd25dfbc1a0cfe956561860501d"
+  },
+  "MAP_041.ZLD": {
+   "bytes": 1024,
+   "sha1": "8ff99b9a2da913f5e49555b4b7ad2db78a927d5d"
+  },
+  "MAP_042.ZLD": {
+   "bytes": 1284,
+   "sha1": "60ed6f6a6cd6c67035b03ef577df3dc2bb12f59f"
+  },
+  "MAP_043.ZLD": {
+   "bytes": 1252,
+   "sha1": "6ad3b64fa3520b34beabbfdfe4b9034bcb47e3ee"
+  },
+  "MAP_044.ZLD": {
+   "bytes": 1252,
+   "sha1": "b6eef8da007269895634a4abfe2da5e012dafc43"
+  },
+  "MAP_045.ZLD": {
+   "bytes": 1248,
+   "sha1": "9c1ab178855b24d0b9bd8d0fd8442fc9966e6150"
+  },
+  "MAP_046.ZLD": {
+   "bytes": 1312,
+   "sha1": "976c05bdb9a6d7d66b7c06222f1b54da0bda80de"
+  },
+  "MAP_047.ZLD": {
+   "bytes": 1088,
+   "sha1": "4b9298115d00a64a429509342e2744f165403b09"
+  },
+  "MAP_048.ZLD": {
+   "bytes": 1028,
+   "sha1": "e502c868ad61b72c51f27911e235450f132ed7bd"
+  },
+  "MAP_049.ZLD": {
+   "bytes": 1312,
+   "sha1": "8bd6f115111b315ab0a7feecb4cb8a37a08bbb52"
+  },
+  "MAP_050.ZLD": {
+   "bytes": 1028,
+   "sha1": "e9efae612c424247c3d47b9ed4de3d2fc2659109"
+  },
+  "MAP_051.ZLD": {
+   "bytes": 1056,
+   "sha1": "6076a406ef9638d7c65a06a55de530ee90a0b077"
+  },
+  "MAP_052.ZLD": {
+   "bytes": 1312,
+   "sha1": "683200754059856f49effc52b090bee33b3f2697"
+  },
+  "MAP_053.ZLD": {
+   "bytes": 996,
+   "sha1": "ebe2f3fe6fef9a973884f4191befa9512e408c77"
+  },
+  "MAP_054.ZLD": {
+   "bytes": 1120,
+   "sha1": "03580c19e54d7391f4a48bc9382de42cb1989a91"
+  },
+  "MAP_055.ZLD": {
+   "bytes": 1088,
+   "sha1": "458d37bd3f41c17de81a84a795dd23772816adc5"
+  },
+  "MAP_056.ZLD": {
+   "bytes": 1088,
+   "sha1": "1e6249aeb8dd619c90bdb43f8887f5c251e82cbe"
+  },
+  "MAP_057.ZLD": {
+   "bytes": 1312,
+   "sha1": "e971e5f3e88c2beacdadb75eedcbb3e2d0f4d374"
+  },
+  "MAP_058.ZLD": {
+   "bytes": 1028,
+   "sha1": "b13b71051d59911df8c9578315ebead675f0729a"
+  },
+  "MAP_059.ZLD": {
+   "bytes": 1376,
+   "sha1": "17872c7802e353d66290721569073b31ad40399b"
+  },
+  "MAP_060.ZLD": {
+   "bytes": 1472,
+   "sha1": "603caed747584c4faf8037b7be935fa2fe674a6a"
+  },
+  "MAP_061.ZLD": {
+   "bytes": 1440,
+   "sha1": "e529e8225e9df097155f6275caa78af496e0b5b0"
+  },
+  "MAP_062.ZLD": {
+   "bytes": 1156,
+   "sha1": "cd7a5fc9b09771c38792959df116b513506f0ffe"
+  },
+  "MAP_063.ZLD": {
+   "bytes": 428,
+   "sha1": "cea94a102f729198f8aa60f9d8fc3576c0f17569"
+  },
+  "MAP_064.ZLD": {
+   "bytes": 1412,
+   "sha1": "b4be69310ba948bff99849a1ddc5250df3c34a73"
+  },
+  "MTV_ALL_KEYWORD_DEF.CPK": {
+   "bytes": 180983,
+   "sha1": "7844ca60a1b9d7e46a38840b1e81946d1eada101"
+  },
+  "MTZKN_KW.CPK": {
+   "bytes": 317225,
+   "sha1": "712d51a3a4600cdd0eeee9c1cc9e1d8bb9da399d"
+  },
+  "MTZKN_PT.CPK": {
+   "bytes": 1281658,
+   "sha1": "23e06b35295f1532201993ff486bd87383506767"
+  },
+  "MTZKN_RT.CPK": {
+   "bytes": 728718,
+   "sha1": "cde9e5d5fe24a2e1ab23c8b1ae070830c9046cb8"
+  },
+  "OP.CPK": {
+   "bytes": 7878192,
+   "sha1": "e09a7853a6ca1d5dd303ad6ce7e67c275177df29"
+  },
+  "RPW_DATA.CPK": {
+   "bytes": 552971,
+   "sha1": "4eaa01aa834cc12ddbff3de5e6f71dd978889a11"
+  },
+  "SRVC.BIN": {
+   "bytes": 3032400,
+   "sha1": "a7e3e3db3b7c3ae9c5ee0beb77af87d84c2570b1"
+  },
+  "STG0001A.SDAT": {
+   "bytes": 34128,
+   "sha1": "df73176dd022170eb33991761d13ff78450780e7"
+  },
+  "STG0001B.SDAT": {
+   "bytes": 96608,
+   "sha1": "f1b3ef7d0dbee45088fff38821c83bc8bc2a5dee"
+  },
+  "STG0002.SDAT": {
+   "bytes": 173088,
+   "sha1": "8151fd2a417b9fdf622c022ebb47c7abbd26a8e1"
+  },
+  "STG0003.SDAT": {
+   "bytes": 129200,
+   "sha1": "e555af6759376426551e6c635209bb13b1c69fb5"
+  },
+  "STG0004.SDAT": {
+   "bytes": 191280,
+   "sha1": "f0f76cef034cc4f824751f295bd27ce9974c7dae"
+  },
+  "STG0005.SDAT": {
+   "bytes": 134560,
+   "sha1": "8a2cb7fce58bcfefb3a6a9cb6e5fcaa8e3bd837d"
+  },
+  "STG0006.SDAT": {
+   "bytes": 126672,
+   "sha1": "af75e6c4c6faeb7626bfcb20449b5ee3f5c6062a"
+  },
+  "STG0007A.SDAT": {
+   "bytes": 39120,
+   "sha1": "58d6ad455dfe73fc5e9d5e6f05710f658b924d24"
+  },
+  "STG0007B.SDAT": {
+   "bytes": 133264,
+   "sha1": "669744bd5a81cb52f0a9a1d13511221aab8cc817"
+  },
+  "STG0008.SDAT": {
+   "bytes": 148256,
+   "sha1": "479a865ea77b27b2f36b7f97254f564c84008e7e"
+  },
+  "STG0009.SDAT": {
+   "bytes": 122672,
+   "sha1": "e9a545e85f704cd4886ef5c4a40ad6a0586351b2"
+  },
+  "STG0010.SDAT": {
+   "bytes": 268832,
+   "sha1": "6df0f503c1d092f51bc18852ed387d7cefccd1ee"
+  },
+  "STG0011.SDAT": {
+   "bytes": 149280,
+   "sha1": "385b5c78bdc2add0a586aaa891258442fbb95d64"
+  },
+  "STG0012.SDAT": {
+   "bytes": 160656,
+   "sha1": "ae89a0c801ba8b8b0829aeea2c7d29b03c759360"
+  },
+  "STG0013.SDAT": {
+   "bytes": 119104,
+   "sha1": "f642bda188c25bd30833e1338ed45f8868447c3c"
+  },
+  "STG0014.SDAT": {
+   "bytes": 233472,
+   "sha1": "6fb6b09f0380d7bca0ec0c7dfb59f1161b7379cf"
+  },
+  "STG0015.SDAT": {
+   "bytes": 149744,
+   "sha1": "5c805d345d0c667ba3a261ee2b8c149b17e693b0"
+  },
+  "STG0016.SDAT": {
+   "bytes": 190352,
+   "sha1": "43525faf77fa132b576883cd470a2c9d283ae552"
+  },
+  "STG0017.SDAT": {
+   "bytes": 133184,
+   "sha1": "9a044adbac3050bf1a0d41b968b3d2c673dcd23d"
+  },
+  "STG0018.SDAT": {
+   "bytes": 179664,
+   "sha1": "ce990097ba8484b55e07aeb882170a76850e23ee"
+  },
+  "STG0019.SDAT": {
+   "bytes": 146784,
+   "sha1": "8d3e5b834f99d2ee96b131bed2c7df4765026803"
+  },
+  "STG0020.SDAT": {
+   "bytes": 149120,
+   "sha1": "c72da3646314ddb45d3a76e0c503a501a122fda6"
+  },
+  "STG0021.SDAT": {
+   "bytes": 171936,
+   "sha1": "6619eb6a3e0d00585634e45a9fefc92e5da091f9"
+  },
+  "STG0022.SDAT": {
+   "bytes": 127168,
+   "sha1": "6fbf5ec961a1995029efc5a7efba244b1387c995"
+  },
+  "STG0023.SDAT": {
+   "bytes": 138064,
+   "sha1": "defab418f1d7f4173c606d3fac6b4f96aa178eb5"
+  },
+  "STG0024.SDAT": {
+   "bytes": 156384,
+   "sha1": "4eca69ff1340cee71553985b35f688a839ae976a"
+  },
+  "STG0025.SDAT": {
+   "bytes": 305168,
+   "sha1": "c912638d61bf430f062fa3da399a46717c5c3082"
+  },
+  "STG0026.SDAT": {
+   "bytes": 175072,
+   "sha1": "ef909cc8ecee83ea669d40add989c677ea0919b3"
+  },
+  "STG0027.SDAT": {
+   "bytes": 265152,
+   "sha1": "7b14ccdff115be906cbd73df6e7d83013d5be068"
+  },
+  "STG0028.SDAT": {
+   "bytes": 191872,
+   "sha1": "e9653906fe6a0aab64a9983582af474baea8a2cc"
+  },
+  "STG0029.SDAT": {
+   "bytes": 211520,
+   "sha1": "4413a50b1f11d5a45e667b2be9727511c588a685"
+  },
+  "STG0030.SDAT": {
+   "bytes": 148272,
+   "sha1": "04f72c79570d5bbaebe0e223122ba3df06e430bf"
+  },
+  "STG0031A.SDAT": {
+   "bytes": 54256,
+   "sha1": "e16de88712dd17091af41934ce29ff9d375f3144"
+  },
+  "STG0031B.SDAT": {
+   "bytes": 230992,
+   "sha1": "c0d97b3fefceff402b2d21d541c16691137d9141"
+  },
+  "STG0032.SDAT": {
+   "bytes": 241184,
+   "sha1": "5d8bb6f36147d0a49136280fc793e8a8918c2581"
+  },
+  "STG0033A.SDAT": {
+   "bytes": 102688,
+   "sha1": "364050c4d9a5c37c898af62226cb18770535d2ae"
+  },
+  "STG0033B.SDAT": {
+   "bytes": 164000,
+   "sha1": "ccad2a0a22c90d55e59df4b0016e7d730d1619a2"
+  },
+  "STG0034.SDAT": {
+   "bytes": 138976,
+   "sha1": "2a366dbfbe477f75d67a40610505859916a4c51e"
+  },
+  "STG0035.SDAT": {
+   "bytes": 167248,
+   "sha1": "85765f2db67fea85a075a02a2e15bba21ce2342a"
+  },
+  "STG0036.SDAT": {
+   "bytes": 162368,
+   "sha1": "0d773004dc70ecb8204bd5dd47a2248371a7af36"
+  },
+  "STG0037.SDAT": {
+   "bytes": 194464,
+   "sha1": "50916dc906a8e878c6f04bdb3752cc64d7351d1f"
+  },
+  "STG0038.SDAT": {
+   "bytes": 171232,
+   "sha1": "a3f350f40cbf5b463efe77007866738971056867"
+  },
+  "STG0039.SDAT": {
+   "bytes": 178624,
+   "sha1": "b082cc8143b45b1e41d5e09e5a9e1a9cd2503d36"
+  },
+  "STG0040.SDAT": {
+   "bytes": 130880,
+   "sha1": "f1e9ae8c4a8c5af573803e512c3dbbd1a2d726fd"
+  },
+  "STG0041.SDAT": {
+   "bytes": 188144,
+   "sha1": "953baec0da7e98ac595e82009907c419c0ed7d7e"
+  },
+  "STG0042.SDAT": {
+   "bytes": 176160,
+   "sha1": "01a373cab7597127fab8d28e00c060362873cc22"
+  },
+  "STG0043.SDAT": {
+   "bytes": 332384,
+   "sha1": "4ff8f63dd2aee4ade941c21d90004c6b2957d067"
+  },
+  "STG0044A.SDAT": {
+   "bytes": 64176,
+   "sha1": "ca88f168b25973cf4083d648bed222959c1ca3c0"
+  },
+  "STG0044B.SDAT": {
+   "bytes": 128832,
+   "sha1": "8d92b3e54851c89e73d9ba70bc91b4901153eb89"
+  },
+  "STG0045.SDAT": {
+   "bytes": 218192,
+   "sha1": "b8ac53cc9f44672d8926c5b564b49a4693159026"
+  },
+  "STG0046A.SDAT": {
+   "bytes": 39600,
+   "sha1": "df794dd1d62c6f6ac113409d0c62cb2d42ceddf0"
+  },
+  "STG0046B.SDAT": {
+   "bytes": 205216,
+   "sha1": "050e4e37a52b8bf96f3a2ded11a02bd2dccc6a36"
+  },
+  "STG0047.SDAT": {
+   "bytes": 141328,
+   "sha1": "5c73feac71e3db33be5636a272d8c9736e248ada"
+  },
+  "STG0048.SDAT": {
+   "bytes": 207904,
+   "sha1": "b6ecede4ffc26568a17f443f2b0c36dac6e5c588"
+  },
+  "STG0049.SDAT": {
+   "bytes": 235136,
+   "sha1": "3280a67ee06183194f20f14353fc574a4970c39a"
+  },
+  "STG0050A.SDAT": {
+   "bytes": 49472,
+   "sha1": "29240a96e78d0a97cff00ad24cf4c739c321b1bc"
+  },
+  "STG0050B.SDAT": {
+   "bytes": 95200,
+   "sha1": "c22e9f234233883c712b2adcf7649609f04f726a"
+  },
+  "STG0051A.SDAT": {
+   "bytes": 153152,
+   "sha1": "dc0d2cf885bac8a572b0316d8ab31b4eefe96e55"
+  },
+  "STG0051B.SDAT": {
+   "bytes": 59264,
+   "sha1": "5668f3a9f9129d0c4274bdae8d8ff2565cc2a7b0"
+  },
+  "STG0052.SDAT": {
+   "bytes": 178400,
+   "sha1": "0ddaecf8c06d3252da68484d42808617c885cb1e"
+  },
+  "STG0053.SDAT": {
+   "bytes": 246160,
+   "sha1": "56e44c408d7bbbf9d5fc2d78e600ce2405b11c71"
+  },
+  "STG0054.SDAT": {
+   "bytes": 146544,
+   "sha1": "3f81f7c03b4f34a85c993509945936b36f649c06"
+  },
+  "STG0055.SDAT": {
+   "bytes": 198512,
+   "sha1": "6696fa2904855dcab48dd4634284dcce68b578ac"
+  },
+  "STG0056.SDAT": {
+   "bytes": 150368,
+   "sha1": "76ff19f95befea3bb4a1e0ccd81758d7119fc36f"
+  },
+  "STG0057.SDAT": {
+   "bytes": 159056,
+   "sha1": "3ca850c76ddb604bee71761193618d209cb4638f"
+  },
+  "STG0058.SDAT": {
+   "bytes": 203584,
+   "sha1": "c1784a7b0857c4029fd00c99609cab1c079143ce"
+  },
+  "STG0059.SDAT": {
+   "bytes": 156832,
+   "sha1": "1fee65b2e3c7e8e16b54800aa1641673b9fa4c63"
+  },
+  "STG0060.SDAT": {
+   "bytes": 158272,
+   "sha1": "c44dcc48622d9e753563b4e4f8a01e35c2c7c9cc"
+  },
+  "STG0061.SDAT": {
+   "bytes": 162432,
+   "sha1": "869bb092ba67dc4160c354a3e5e1efc3f7329ded"
+  },
+  "STG0062.SDAT": {
+   "bytes": 175632,
+   "sha1": "3ac3a5cf587b5ea0a0c96d617c244558cb07210f"
+  },
+  "STG0063.SDAT": {
+   "bytes": 139600,
+   "sha1": "784788e54c127122be2b1918bdb9aef3f3a5fc53"
+  },
+  "STG0064.SDAT": {
+   "bytes": 255968,
+   "sha1": "15c4c04686a2304fcef271f4dc9b99301bdb10f9"
+  },
+  "STG0065.SDAT": {
+   "bytes": 171920,
+   "sha1": "d6e05b427686ff50e9e874cb2d9068d3dc03e1dc"
+  },
+  "STG0066.SDAT": {
+   "bytes": 172928,
+   "sha1": "1f1ff779e3a31547ffeb91df3fd85a31e92e9164"
+  },
+  "STG0067.SDAT": {
+   "bytes": 179696,
+   "sha1": "2c958d9d5582840c6cb049230693852597964e06"
+  },
+  "STG0068A.SDAT": {
+   "bytes": 26960,
+   "sha1": "4c29a4c927097d5f679fa79abfaf752e167b81b2"
+  },
+  "STG0068B.SDAT": {
+   "bytes": 292752,
+   "sha1": "bc1ae621af160eb0dd90499b2314d3c7d90baafc"
+  },
+  "STG0069.SDAT": {
+   "bytes": 272704,
+   "sha1": "b732f4508912c954e44ded834f83017b0e8f92e3"
+  },
+  "STG0070.SDAT": {
+   "bytes": 239072,
+   "sha1": "716c5c9595eb4b170fbcab3a50e1e7bac37d6f53"
+  },
+  "STG0071.SDAT": {
+   "bytes": 218800,
+   "sha1": "e80cc502f1e5ecd4736929afaf05b20e526895ef"
+  },
+  "STG0072.SDAT": {
+   "bytes": 158864,
+   "sha1": "8c188a3ba6045d046e6aa8b44ea5e0f6aa9abc16"
+  },
+  "STG0073.SDAT": {
+   "bytes": 146016,
+   "sha1": "03ce935ee29541045a0dc2f43868e3df12f56b84"
+  },
+  "STG0074.SDAT": {
+   "bytes": 181904,
+   "sha1": "1824ceca8cc49731e673f46c41653fb11c8bce19"
+  },
+  "STG0075.SDAT": {
+   "bytes": 238128,
+   "sha1": "994aa746a70160152290f61051abb8358a749462"
+  },
+  "STG0076.SDAT": {
+   "bytes": 148480,
+   "sha1": "d602c33c881b7890ced968e480dca578e6137e63"
+  },
+  "STG0077.SDAT": {
+   "bytes": 248800,
+   "sha1": "2b2ac2b7619858eb76baec0a83c83dc61f24d72d"
+  },
+  "STG0078.SDAT": {
+   "bytes": 170496,
+   "sha1": "875cfaa42602a43f102d90b38278de27a9568227"
+  },
+  "STG0079.SDAT": {
+   "bytes": 166832,
+   "sha1": "d99b56c71c4903c55806f962838452cad0a4fac0"
+  },
+  "STG0080.SDAT": {
+   "bytes": 158160,
+   "sha1": "4b53813675038210b3b1478931df33990b4e839e"
+  },
+  "STG0081.SDAT": {
+   "bytes": 162432,
+   "sha1": "90dd3fe20d36808a85c34f0a6d047730d6814d87"
+  },
+  "STG0082.SDAT": {
+   "bytes": 147712,
+   "sha1": "4238c6df306925ce1fec91181c7b221847152767"
+  },
+  "STG0083.SDAT": {
+   "bytes": 366304,
+   "sha1": "5161875302bf5e986c5487674442c4d4987b6462"
+  },
+  "STG0084.SDAT": {
+   "bytes": 202432,
+   "sha1": "c3f7c24988b9bab3f110294245f507c078d27c6e"
+  },
+  "STG0085A.SDAT": {
+   "bytes": 80224,
+   "sha1": "ddde8337f417817dd203158ed11ba3bb0c9747cd"
+  },
+  "STG0085B.SDAT": {
+   "bytes": 151952,
+   "sha1": "b7b6cbd3ff67f638f844b69e02f9412c9dee4dad"
+  },
+  "STG0086.SDAT": {
+   "bytes": 288896,
+   "sha1": "46fa0ef2b9a0d80fa37e6655e895b0f73698806e"
+  },
+  "STG0087.SDAT": {
+   "bytes": 253776,
+   "sha1": "0fb3293fc7d023391e00ea03caac777de3e47505"
+  },
+  "STG0088A.SDAT": {
+   "bytes": 208288,
+   "sha1": "6ff8aae61c997028152fd68a78c563274dbab608"
+  },
+  "STG0088B.SDAT": {
+   "bytes": 49552,
+   "sha1": "ff67bde756f23b2cad150090a01aedc95111200b"
+  },
+  "STG0089A.SDAT": {
+   "bytes": 69024,
+   "sha1": "522e6e8e43eaf07181581e0626cab8c8cb7c7455"
+  },
+  "STG0089B.SDAT": {
+   "bytes": 210512,
+   "sha1": "3ffd7d5df23a5530a7af471e90c9b2b3545c157d"
+  },
+  "STG0090.SDAT": {
+   "bytes": 145504,
+   "sha1": "474c8a9f64690692c884fe3368afa55cfc66d8ff"
+  },
+  "STG0091.SDAT": {
+   "bytes": 183776,
+   "sha1": "b234234af78284e0ce6f67cf97af5cd0f4a7a3c2"
+  },
+  "STG0092.SDAT": {
+   "bytes": 251280,
+   "sha1": "b552a64c626c7c0b9450f4d3df3035409f110e37"
+  },
+  "STG0093A.SDAT": {
+   "bytes": 338816,
+   "sha1": "2f4e7ad453dee3a71c109e9afe02113d9e2ea939"
+  },
+  "STG0093B.SDAT": {
+   "bytes": 66544,
+   "sha1": "b3059771d735b964270fd562813b4899026af9ac"
+  },
+  "STG0094.SDAT": {
+   "bytes": 178784,
+   "sha1": "d6d351f05740b3883ce22d72c692b682f0700574"
+  },
+  "STG0095.SDAT": {
+   "bytes": 202144,
+   "sha1": "e12c1ff6b830d119179b5c737f000d7a3f183d82"
+  },
+  "STG0096.SDAT": {
+   "bytes": 284944,
+   "sha1": "9bfc144b61794bf2062152b21bb8fb10a16cf6c9"
+  },
+  "STG0097.SDAT": {
+   "bytes": 313936,
+   "sha1": "8b0eacfce13fd5b91bc5089a9ec5112ba78e3976"
+  },
+  "STG0098A.SDAT": {
+   "bytes": 203200,
+   "sha1": "2810dff36fa6dc200c09f5505011d631d829ce18"
+  },
+  "STG0098B.SDAT": {
+   "bytes": 144224,
+   "sha1": "3ffc33bbbf29932f9e32eb5502d317d62c47f788"
+  },
+  "STG0099.SDAT": {
+   "bytes": 286672,
+   "sha1": "cc38def32cc1609ffc465e9431f151076a67230d"
+  },
+  "STG0100A.SDAT": {
+   "bytes": 177328,
+   "sha1": "1e2f5646aa628114349fea5b0e45c5d5d76f9fe5"
+  },
+  "STG0100B.SDAT": {
+   "bytes": 57744,
+   "sha1": "bea4aeb4167ad44edeac5db17cb83cdf360948dd"
+  },
+  "STG0200.SDAT": {
+   "bytes": 35280,
+   "sha1": "5057a7f5ac9a22bb2137167f339b938ddbb16635"
+  },
+  "STG0201.SDAT": {
+   "bytes": 15856,
+   "sha1": "8f84f7c2b82cb88ec40a5cce990788c029cb3e28"
+  },
+  "STG0202.SDAT": {
+   "bytes": 15872,
+   "sha1": "fb7061870dabf5d78a2d61671dbe58a68b3e535b"
+  },
+  "STG0210.SDAT": {
+   "bytes": 47648,
+   "sha1": "5a2dd158c3739e09b5e9b6fa56f1df13eaa8cf8a"
+  },
+  "STG0211.SDAT": {
+   "bytes": 16224,
+   "sha1": "3d9f2b8e24678cf4f423e0d64a9ce54966e347a1"
+  },
+  "STG0212.SDAT": {
+   "bytes": 16192,
+   "sha1": "53f299d51825ae9eb902d5fde531a4b0498b267d"
+  },
+  "STG0220.SDAT": {
+   "bytes": 57440,
+   "sha1": "313bfa68db484ef504bff0ed5c9a06ff2c7bda26"
+  },
+  "STG0221.SDAT": {
+   "bytes": 21792,
+   "sha1": "a3ffab22db518bf17d75cf5b979fee0f86764a9f"
+  },
+  "STG0222.SDAT": {
+   "bytes": 18960,
+   "sha1": "3fd69efd2b1169b46b59daa17b7bba7df49ff314"
+  },
+  "STG0223.SDAT": {
+   "bytes": 19472,
+   "sha1": "73430237702850e158684f11243cf41ec05b4530"
+  },
+  "STG0230.SDAT": {
+   "bytes": 57424,
+   "sha1": "77f3315501a4c0837b25cb0c3da009879720a487"
+  },
+  "STG0231.SDAT": {
+   "bytes": 16256,
+   "sha1": "4598ca784b6e355368631d756550ee2739985029"
+  },
+  "STG0232.SDAT": {
+   "bytes": 16224,
+   "sha1": "bc983c61c691b1ffe92d11c275821bceb68bb809"
+  },
+  "STG0240.SDAT": {
+   "bytes": 39744,
+   "sha1": "4af066e5cc43210636ea0d92f398e7e6d84ecadd"
+  },
+  "STG0241.SDAT": {
+   "bytes": 16784,
+   "sha1": "8bfab2541769a9640f3127e112bad6f058d52ae3"
+  },
+  "STG0242.SDAT": {
+   "bytes": 15968,
+   "sha1": "ce4bc11835b77e24f56889ed1448874ec6775e36"
+  },
+  "STG0250.SDAT": {
+   "bytes": 61184,
+   "sha1": "87ca10af38b86cec35088c41b5c6133a6aa760d6"
+  },
+  "STG0251.SDAT": {
+   "bytes": 30000,
+   "sha1": "6cb30d4743e724b8ac771056246e6e9498c0b6ff"
+  },
+  "STG0252.SDAT": {
+   "bytes": 22384,
+   "sha1": "0ae3ca691412f537617901bd588616941da03981"
+  },
+  "STG0253.SDAT": {
+   "bytes": 23264,
+   "sha1": "e6fd9d12f4964c1b8ed8e5af834a154252df390c"
+  },
+  "STG0260.SDAT": {
+   "bytes": 29168,
+   "sha1": "62adae71100b119b1fdbe5e6b51c95bb82706f5b"
+  },
+  "STG0261.SDAT": {
+   "bytes": 16304,
+   "sha1": "b99084f932205f8c7a8ecd45a96ed0f31e8d8f22"
+  },
+  "STG0262.SDAT": {
+   "bytes": 16320,
+   "sha1": "baa5bce4ed9fa23fd90eaa03727e13c596ddb506"
+  },
+  "STG0270.SDAT": {
+   "bytes": 48224,
+   "sha1": "1770d55504b61ab867ac63d016e4e22a4af51008"
+  },
+  "STG0271.SDAT": {
+   "bytes": 21664,
+   "sha1": "fa9e140f0ea8a1cb8084400bb44e5b5f95275ecf"
+  },
+  "STG0272.SDAT": {
+   "bytes": 21744,
+   "sha1": "b6771b388f01bc6a3b9cb516a7108ebbbe8edaef"
+  },
+  "STG0500.SDAT": {
+   "bytes": 290832,
+   "sha1": "8a030805d462582a0c89ee0e59087846f7fb8bd9"
+  },
+  "STG0700.SDAT": {
+   "bytes": 320160,
+   "sha1": "ef029834ad12ddd2a51d7550357585e1b83941ec"
+  },
+  "TPACKPS3.CPK": {
+   "bytes": 215416752,
+   "sha1": "a9ccc1b3ded415fa2d96ffd4425e8e83e7dca687"
+  },
+  "TROPHY.TRP": {
+   "bytes": 2596928,
+   "sha1": "f6d6b6a94486f5b8ec18f6b9fa8916386ba43e44"
+  }
+ },
+ "translation_complete": true,
+ "untranslated_mission_variants": 0
+}
