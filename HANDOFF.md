@@ -9,6 +9,11 @@ work/ps3_hardware_0.9.0_20261009. Existing GitHub patch destination is PUBLIC;
 keep newly prepared source local, do not push it or change visibility.
 Publish only validated patches/protocol metadata to the existing release
 stream; source_commit records the actual local source revision. No game files.
+First build failed before numbering at unlock text allocation. The old focused
+fixture omitted the production library-name set; test_ending_reports now
+includes it. Owned Japanese hook keys use aligned immutable suffix sharing,
+without changing the allocation limit or hook semantics. Retry in NEW output
+work/build_0.9.0_english_20261009_r2; preserve failed output for diagnosis.
 
 **2026-10-09 complete staff roll, source only:** latest user priority is
 translate the staff roll before release. ending_cast now covers all646

@@ -795,9 +795,10 @@ def name_hook(b, segs, names, mapping):
     cur = strings_at
     limit = _off(segs, EXT_VA) + EXT_SIZE
     entries, undrawable, n_ui = [], 0, 0
-    # Pass 1, in table order: encode each English and copy in the Japanese
-    # keys the ELF does not hold.
+    # Pass 1: encode in lookup order. Own Japanese lookup keys separately;
+    # immutable suffixes can share storage just like the English below.
     rows = []
+    key_bytes = {}
     for jp in sorted(jp_at, key=lambda k: (k not in ui, k)):   # UI first: first match wins
         try:
             import command_layout
@@ -812,16 +813,23 @@ def name_hook(b, segs, names, mapping):
             undrawable += 1
             continue
         jva = jp_at[jp]
-        if jva is None:                                # copy the Japanese in
-            nb = (_encode_marked(jp, mapping) if jp in UI_KEY_VWF else jp.encode('cp932')) + NUL
+        if jva is None:
+            key_bytes[jp] = (_encode_marked(jp, mapping) if jp in UI_KEY_VWF else jp.encode('cp932')) + NUL
+        rows.append((jp, jva, enc))
+    keys_at, key_tails = {}, {}
+    for nb in sorted(set(key_bytes.values()), key=lambda raw: (-len(raw), raw)):
+        jva = key_tails.get(nb)
+        if jva is None:
             if cur + len(nb) > limit:
                 raise SystemExit('name-hook Japanese does not fit the EXT segment '
                                  '(%d entries emitted, needs %d bytes beyond the limit)'
-                                 % (len(rows), cur + len(nb) - limit))
+                                 % (len(keys_at), cur + len(nb) - limit))
             b[cur:cur + len(nb)] = nb
             jva = _va(segs, cur)
+            for i in range(2, len(nb) - 1, 2):
+                key_tails.setdefault(nb[i:], jva + i)
             cur = (cur + len(nb) + 1) & ~1
-        rows.append((jp, jva, enc))
+        keys_at[nb] = jva
     # Pass 2: place each distinct English once (source/numbering variants
     # share output), longest first. A string equal to the tail of one already
     # placed points into it, at even offsets only so pointers stay halfword
@@ -845,6 +853,8 @@ def name_hook(b, segs, names, mapping):
         english_at[enc] = eva
     # Pass 3: the table, in the original order.
     for jp, jva, enc in rows:
+        if jva is None:
+            jva = keys_at[key_bytes[jp]]
         flags = (0x80000000 if jp in UI_PREFIX else 0) | (0x40000000 if jp in UI_JOINED else 0)
         entries.append((jva, english_at[enc] | flags))
         n_ui += jp in ui

@@ -10,6 +10,12 @@
 - Publication will use the existing public patch destination, without pushing
   new private source changes or changing visibility. Build provenance will
   identify the local source commit; no game files will be uploaded.
+- The first complete build exhausted the fixed text extension when library
+  names were included (the earlier in-memory fixture used glossary names
+  only). It failed before numbering. Owned Japanese lookup keys now share
+  identical aligned suffixes, preserving every lookup key, flag and English
+  string. No allocation/loader guard was relaxed. The ending regression now
+  reproduces the full production library/name set to catch this condition.
 ## Unbuilt source changes - complete staff-roll translation (2026-10-09)
 
 - Expanded the earlier 18-row screenshot fix to all 646 nonblank rows in

@@ -5,6 +5,7 @@ import struct
 import unittest
 
 import check_stage
+import build_project
 import eboot
 import ending_cast
 import ending_teaser
@@ -80,6 +81,17 @@ class EndingReports(unittest.TestCase):
         original = Path('work/EBOOT_dec.elf').read_bytes()
         glossary = json.loads(Path('analysis/glossary.json').read_text(encoding='utf-8'))
         names = {row['jp']: row['en'] for row in glossary['terms'] if row['en']}
+        all_names = dict(names)
+        for path in sorted(Path('translation/library').glob('*.json')):
+            all_names.update(trdata.names(str(path)))
+        old_hook_set = eboot.HOOK_ALL_SET
+        self.addCleanup(setattr, eboot, 'HOOK_ALL_SET', old_hook_set)
+        eboot.HOOK_ALL_SET = set(all_names)
+        weapons = json.loads(Path('translation/weapons.json').read_text(encoding='utf-8'))
+        names = dict(weapons, **names)
+        names = dict(build_project.load_labels(), **names)
+        names.update(trdata.assemble('translation/library', 'kw',
+                     trdata.ambiguous_terms('analysis/glossary.json'))[1])
         blob, report = eboot.patch(original, names, self.mapping, widths=self.widths)
         segs = eboot._segments(blob)
         count, skipped, *_ = report['hook']
