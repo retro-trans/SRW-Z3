@@ -2,6 +2,10 @@
 
 ## Released - 0.9.0 (2026-10-09)
 
+- Reformatted the published notes to match 0.6.25: same section order,
+  application table/example, explicit ISO hashes, compatibility instructions
+  and acknowledgements style. Retained current changes, source privacy and
+  runtime caveats. Documentation only; tags, assets and catalog unchanged.
 - Published latest at 2026-10-09T04:32:58Z:
   https://github.com/retro-trans/SRW-Z3/releases/tag/v0.9.0.
   Ships the complete staff roll, ending teaser and accumulated PS3 English
