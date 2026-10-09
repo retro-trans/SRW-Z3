@@ -1,5 +1,73 @@
 # Handoff
 
+**2026-10-09 release0.9.0 now authorized/in progress:** user said "ok create
+the release" after staff-roll completion. Build preflight passed143 stage
+containers/62772 dialogue rows/693 paths, strict coverage. Added --version
+override with20 passing numbering/snapshot tests; counter remains0.6.25 until
+successful validation. Use work/build_0.9.0_english_20261009 and
+work/ps3_hardware_0.9.0_20261009. Existing GitHub patch destination is PUBLIC;
+keep newly prepared source local, do not push it or change visibility.
+Publish only validated patches/protocol metadata to the existing release
+stream; source_commit records the actual local source revision. No game files.
+
+**2026-10-09 complete staff roll, source only:** latest user priority is
+translate the staff roll before release. ending_cast now covers all646
+nonblank rows/617 distinct keys in AID member16;802 native records and156
+blank spacing rows remain untouched. New ending_staff group has397 canonical
+English messages; cast reuses glossary/voice-actor names. Registration tool
+tools/register_ending_staff.py is dry-run-first, preserves existing IDs/text,
+and writes Japanese definitions only to ignored localization/messages/.
+User explicitly approved provisional romanizations;101 entries are flagged
+in localization/reviews/ending_staff_romanizations.json (not on-screen).
+Every row passes40px/1100-unit width and exact-hook readback. One credit-only
+movie-title article omission; no names removed. Full in-memory EBOOT patch
+and227-entry verify pass,5708 hooks/no skipped strings,25904 bytes spare in
+unchanged EXT. English catalog/543 compatibility views pass; sync0 changes.
+Five ending-report tests and three chapter-hook regression tests pass.
+Still NOT built/installed or live-renderer verified. Check credit scrolling
+in the next requested build. Preserve all earlier unrelated pending edits.
+
+**2026-10-09 release request authorized, staff roll first:** user asked to add
+GethN7 to Playtesting, create a GitHub release and number it0.9.0. README credit
+updated. User subsequently approved the fresh local build, then asked to
+translate staff roll first. Build and requested release remain deferred.
+Do not relabel0.6.25 binaries or fabricate last_successful_build0.8.99.
+The builder currently only auto-increments; add a guarded explicit-version
+override (new version greater than every issued build, claimed only after
+successful validation) when proceeding. No build/tag/upload/publication yet.
+
+**2026-10-09 pending ending screenshot batch:** four reported dialogue rows
+already fixed by pending overflow sweep: stage0098a_03 r_a12e3e130d896ff7
+(Gamlin), r_b6f7b219eb4bd64b (Sumeragi), r_199a6e6247ffb58b (Ren), and
+stage0099_04 r_6c3c0ada303bce08 (Zero). Exact-ID regression checks added.
+ending_cast initially hooked18 opening credit rows from AID member16 (Trider,
+Tetsujin, Godmars); full staff-roll expansion is recorded above. It resolves
+shared glossary/actor names; format character / actor. Native rows/scrolling untouched; live
+credits renderer unverified. ending_teaser localizes EFF member326 (enum325)
+into two horizontal blocks using new shared ui.ending_teaser messages.
+All7286 selected quads guarded; first glyphs'432/231 frame presences/colours
+retained, other glyphs hidden, texture1 repainted. Per-letter wobble replaced
+intentionally; other commands/texture0 unchanged. Build and archive/readback
+integration added. Four ending + three chapter-hook tests pass;1364 scene
+records and EN/543 compatibility views pass. Static teaser preview inspected
+at work/ending_report_20261009/teaser_english_preview.png. Source only: no
+full build/install/release or in-game verification. Preserve other edits.
+
+**2026-10-09 pending PS3 equipped-parts screenshot fix:** parts_menu_followup
+now binds three pristine-verified PS3 footer rows 0xaf5d4/0xb3294/0xb3514 to
+shared ui.parts_network:equipped (Equipped Power Parts). The canonical text
+already existed for Vita; PS3 0.6.25 still contained Japanese in all three.
+Only pointers/appended text change, native metadata unchanged; width271.875
+at size25 fits400. Existing build_ui/check_issue_fixes integration covers it.
+Five parts tests + three new test_scott_frontal_reports tests pass; in-memory
+0.6.25 UI composition passes. Existing pending Scott Lab card/two biographies
+and both Frontal wrapping fixes were verified, not rewritten. All77 Char
+records in stage0096_03/04 plus those2 Frontal quotes fit1070units. Screenshot4
+duplicates3, so the separately reported Char quote remains unidentified;
+request the intended screenshot. Three full scene-member checks total1170
+records and English catalog/543 compatibility views pass. Source only;
+no build/install/publication or runtime claim; preserve other pending edits.
+
 **2026-10-03 release0.6.25 complete:** user explicitly approved build and
 publication. Strict build work/build_0.6.25_english_20261003 passed; source
 601fba9e2816d4f8dd1e43c63baf4100bd687117 records all pending fixes below.

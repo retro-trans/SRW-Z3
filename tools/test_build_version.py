@@ -36,6 +36,36 @@ class BuildVersionTests(unittest.TestCase):
             (self.root / ('releases/' + version + '.json')).write_text('{}')
         self.assertEqual(build_version.next_version(self.root), '0.6.11')
 
+    def test_explicit_version_preview_and_success(self):
+        self.assertEqual(build_version.next_version(self.root, '0.9.0'), '0.9.0')
+        self.assertEqual(build_version.next_version(self.root), '0.6.1')
+        self.manifest['title_footer_version'] = '0.9.0'
+        self.assertEqual(build_version.stamp(self.root/'build', self.manifest,
+            self.root, expected_version='0.9.0', requested_version='0.9.0'), '0.9.0')
+        self.assertEqual(build_version.next_version(self.root), '0.9.1')
+
+    def test_explicit_version_rejects_issued_or_invalid_number(self):
+        (self.root/'releases/0.9.0.json').write_text('{}')
+        for version in ('0.6.1', '0.9.0', '0.09.1', '0.9.1-test'):
+            with self.assertRaises(ValueError):
+                build_version.next_version(self.root, version)
+
+    def test_explicit_version_rechecks_under_lock(self):
+        self.manifest['title_footer_version'] = '0.9.0'
+        (self.root/'build_version.json').write_text('{"last_successful_build":"0.9.0"}')
+        with self.assertRaises(ValueError):
+            build_version.stamp(self.root/'build', self.manifest, self.root,
+                expected_version='0.9.0', requested_version='0.9.0')
+        self.assertFalse((self.root/'build/build_manifest.json').exists())
+        self.assertFalse((self.root/'build_version.lock').exists())
+
+    def test_explicit_version_failure_does_not_consume(self):
+        with patch.object(build_version, 'write_json', side_effect=OSError('test failure')):
+            with self.assertRaises(OSError):
+                build_version.stamp(self.root/'build', self.manifest, self.root,
+                    expected_version='0.9.0', requested_version='0.9.0')
+        self.assertEqual(build_version.next_version(self.root), '0.6.1')
+
     def test_unvalidated_does_not_consume(self):
         self.manifest['ui_regression_checks'] = False
         with self.assertRaises(ValueError):

@@ -1,0 +1,1594 @@
+{
+  "schema": 1,
+  "language": "en",
+  "messages": {
+    "ending_staff:r_0000": {
+      "text": "Super Robot Wars Z3: Jigoku-hen",
+      "status": "translated"
+    },
+    "ending_staff:r_0067": {
+      "text": "Mobile Suit Gundam 00 the Movie",
+      "status": "translated"
+    },
+    "ending_staff:r_0068": {
+      "text": "-A wakening of the Trailblazer-",
+      "status": "translated"
+    },
+    "ending_staff:r_0243": {
+      "text": "Super Robot Wars Z3: Jigoku-hen Original Characters",
+      "status": "translated"
+    },
+    "ending_staff:r_0253": {
+      "text": "Masaki Aizawa / Takashi Aoki",
+      "status": "translated"
+    },
+    "ending_staff:r_0254": {
+      "text": "Yutaka Aoyama / Tomoaki Ikeda",
+      "status": "translated"
+    },
+    "ending_staff:r_0255": {
+      "text": "Masahiro Ichihara / Tetsu Inada",
+      "status": "translated"
+    },
+    "ending_staff:r_0256": {
+      "text": "Go Inoue / Kazuya Kaichi",
+      "status": "translated"
+    },
+    "ending_staff:r_0257": {
+      "text": "Takafumi Kawakami / Shinji Kawada",
+      "status": "translated"
+    },
+    "ending_staff:r_0258": {
+      "text": "Kenji Kitamura / Masafumi Kimura",
+      "status": "translated"
+    },
+    "ending_staff:r_0259": {
+      "text": "Satoshi Kubo / Masao Komaya",
+      "status": "translated"
+    },
+    "ending_staff:r_0260": {
+      "text": "Ryokan Koyanagi / Jiro Saito",
+      "status": "translated"
+    },
+    "ending_staff:r_0261": {
+      "text": "Yoshihito Sasaki / Masataka Sawada",
+      "status": "translated"
+    },
+    "ending_staff:r_0262": {
+      "text": "Yoshimitsu Shimoyama / Katsuya Shoji",
+      "status": "translated"
+    },
+    "ending_staff:r_0263": {
+      "text": "Hiroshi Shirokuma / Ryo Sugisaki",
+      "status": "translated"
+    },
+    "ending_staff:r_0264": {
+      "text": "Kanji Suzumori / Yoshinori Sonobe",
+      "status": "translated"
+    },
+    "ending_staff:r_0265": {
+      "text": "Taketora / Shuichi Takemasa",
+      "status": "translated"
+    },
+    "ending_staff:r_0266": {
+      "text": "Kan Tanaka / Kokoro Tanaka",
+      "status": "translated"
+    },
+    "ending_staff:r_0267": {
+      "text": "Tomoichiro Tanaka / Hiroomi Tamaru",
+      "status": "translated"
+    },
+    "ending_staff:r_0268": {
+      "text": "Seido Nakamura / Toru Nara",
+      "status": "translated"
+    },
+    "ending_staff:r_0269": {
+      "text": "Taisuke Nishimura / Takashi Hikida",
+      "status": "translated"
+    },
+    "ending_staff:r_0270": {
+      "text": "Keisuke Fujii / Daisuke Fujita",
+      "status": "translated"
+    },
+    "ending_staff:r_0271": {
+      "text": "Mahito Funaki / Makoto Furukawa",
+      "status": "translated"
+    },
+    "ending_staff:r_0272": {
+      "text": "Toshiki Masuda / Kazunori Matsui",
+      "status": "translated"
+    },
+    "ending_staff:r_0273": {
+      "text": "Dai Matsumoto / Keigo Manaka",
+      "status": "translated"
+    },
+    "ending_staff:r_0274": {
+      "text": "Kozo Mito / Masahito Yabe",
+      "status": "translated"
+    },
+    "ending_staff:r_0275": {
+      "text": "Isao Yamagishi",
+      "status": "translated"
+    },
+    "ending_staff:r_0277": {
+      "text": "(In no particular order)",
+      "status": "translated"
+    },
+    "ending_staff:r_0280": {
+      "text": "Development",
+      "status": "translated"
+    },
+    "ending_staff:r_0281": {
+      "text": "B.B. Studio Co., Ltd.",
+      "status": "translated"
+    },
+    "ending_staff:r_0283": {
+      "text": "Planning",
+      "status": "translated"
+    },
+    "ending_staff:r_0284": {
+      "text": "Takanobu Terada",
+      "status": "translated"
+    },
+    "ending_staff:r_0285": {
+      "text": "Jippahitokarage",
+      "status": "translated"
+    },
+    "ending_staff:r_0286": {
+      "text": "Osamu Kunimasa",
+      "status": "translated"
+    },
+    "ending_staff:r_0288": {
+      "text": "Directors",
+      "status": "translated"
+    },
+    "ending_staff:r_0289": {
+      "text": "Masahiro Nagura",
+      "status": "translated"
+    },
+    "ending_staff:r_0290": {
+      "text": "Makoto Anzai",
+      "status": "translated"
+    },
+    "ending_staff:r_0292": {
+      "text": "Assistant Director",
+      "status": "translated"
+    },
+    "ending_staff:r_0293": {
+      "text": "Wataru Ogura",
+      "status": "translated"
+    },
+    "ending_staff:r_0295": {
+      "text": "Scenario",
+      "status": "translated"
+    },
+    "ending_staff:r_0298": {
+      "text": "Character and Mecha Encyclopedia",
+      "status": "translated"
+    },
+    "ending_staff:r_0299": {
+      "text": "Motoki Takahashi",
+      "status": "translated"
+    },
+    "ending_staff:r_0300": {
+      "text": "Naoto Nakagawa",
+      "status": "translated"
+    },
+    "ending_staff:r_0301": {
+      "text": "Keijiro Chonan",
+      "status": "translated"
+    },
+    "ending_staff:r_0302": {
+      "text": "Yasuharu Shimizu",
+      "status": "translated"
+    },
+    "ending_staff:r_0305": {
+      "text": "Programming Director",
+      "status": "translated"
+    },
+    "ending_staff:r_0306": {
+      "text": "Noriyuki Tabata",
+      "status": "translated"
+    },
+    "ending_staff:r_0308": {
+      "text": "Programming",
+      "status": "translated"
+    },
+    "ending_staff:r_0309": {
+      "text": "Katsuto Kuroiwa",
+      "status": "translated"
+    },
+    "ending_staff:r_0310": {
+      "text": "Akihiro Kano",
+      "status": "translated"
+    },
+    "ending_staff:r_0311": {
+      "text": "Toshihiro Suzuki",
+      "status": "translated"
+    },
+    "ending_staff:r_0312": {
+      "text": "Shotaro Matsumura",
+      "status": "translated"
+    },
+    "ending_staff:r_0313": {
+      "text": "Toshiyuki Mochizuki",
+      "status": "translated"
+    },
+    "ending_staff:r_0314": {
+      "text": "Tetsuichi Hiyama",
+      "status": "translated"
+    },
+    "ending_staff:r_0315": {
+      "text": "Hijiri Shiraishi",
+      "status": "translated"
+    },
+    "ending_staff:r_0316": {
+      "text": "Akira Onose (Anaheim Software Co., Ltd.)",
+      "status": "translated"
+    },
+    "ending_staff:r_0319": {
+      "text": "Graphics Director",
+      "status": "translated"
+    },
+    "ending_staff:r_0320": {
+      "text": "Naoto Obana",
+      "status": "translated"
+    },
+    "ending_staff:r_0322": {
+      "text": "Key Art and Supervision",
+      "status": "translated"
+    },
+    "ending_staff:r_0323": {
+      "text": "Toshiaki Sugiura",
+      "status": "translated"
+    },
+    "ending_staff:r_0325": {
+      "text": "Robot Key Art",
+      "status": "translated"
+    },
+    "ending_staff:r_0326": {
+      "text": "Hiroshi Ando / Mitsuharu Okamoto",
+      "status": "translated"
+    },
+    "ending_staff:r_0327": {
+      "text": "Seiji Ono / Hitoshi Kanemaru",
+      "status": "translated"
+    },
+    "ending_staff:r_0328": {
+      "text": "Hidehiro Tsuchiya / Seiya Fujita",
+      "status": "translated"
+    },
+    "ending_staff:r_0329": {
+      "text": "Norio Tamura / Toshiaki Sugiura",
+      "status": "translated"
+    },
+    "ending_staff:r_0331": {
+      "text": "System Graphics",
+      "status": "translated"
+    },
+    "ending_staff:r_0332": {
+      "text": "Junichi Sugawara",
+      "status": "translated"
+    },
+    "ending_staff:r_0333": {
+      "text": "Chieko Miyazaki / Kazue Nakajima",
+      "status": "translated"
+    },
+    "ending_staff:r_0334": {
+      "text": "Kyoko Muto / Tomomi Iwasaki",
+      "status": "translated"
+    },
+    "ending_staff:r_0335": {
+      "text": "Remi Ichinose",
+      "status": "translated"
+    },
+    "ending_staff:r_0337": {
+      "text": "Maps and Effects",
+      "status": "translated"
+    },
+    "ending_staff:r_0338": {
+      "text": "Chieko Miyazaki / Kenji Yamamoto",
+      "status": "translated"
+    },
+    "ending_staff:r_0339": {
+      "text": "Hitoshi Kanemaru",
+      "status": "translated"
+    },
+    "ending_staff:r_0341": {
+      "text": "Map Units",
+      "status": "translated"
+    },
+    "ending_staff:r_0342": {
+      "text": "Kenji Yamamoto",
+      "status": "translated"
+    },
+    "ending_staff:r_0344": {
+      "text": "Character Portraits",
+      "status": "translated"
+    },
+    "ending_staff:r_0345": {
+      "text": "Atsushi Kobayashi",
+      "status": "translated"
+    },
+    "ending_staff:r_0346": {
+      "text": "Yoko Kawamata / Remi Ichinose",
+      "status": "translated"
+    },
+    "ending_staff:r_0347": {
+      "text": "Takeshi Kato",
+      "status": "translated"
+    },
+    "ending_staff:r_0349": {
+      "text": "Battle Animation",
+      "status": "translated"
+    },
+    "ending_staff:r_0350": {
+      "text": "Hidehiro Tsuchiya",
+      "status": "translated"
+    },
+    "ending_staff:r_0351": {
+      "text": "Kendo Kumano / Satoshi Sato",
+      "status": "translated"
+    },
+    "ending_staff:r_0352": {
+      "text": "Seiya Fujita / Tsuyoshi Shimamura",
+      "status": "translated"
+    },
+    "ending_staff:r_0353": {
+      "text": "Kojiro Ozeki / Tomomi Maebayashi",
+      "status": "translated"
+    },
+    "ending_staff:r_0355": {
+      "text": "Akifumi Yama",
+      "status": "translated"
+    },
+    "ending_staff:r_0356": {
+      "text": "Mitsuharu Okamoto / Kazushige Uchida",
+      "status": "translated"
+    },
+    "ending_staff:r_0357": {
+      "text": "Hiroshi Ando / Seiji Ono",
+      "status": "translated"
+    },
+    "ending_staff:r_0358": {
+      "text": "Makoto Nobetani / Norio Tamura",
+      "status": "translated"
+    },
+    "ending_staff:r_0360": {
+      "text": "Nobuyuki Tanaka",
+      "status": "translated"
+    },
+    "ending_staff:r_0361": {
+      "text": "Takeaki Aoki / Yasushi Saito",
+      "status": "translated"
+    },
+    "ending_staff:r_0362": {
+      "text": "Toshiaki Sugiura / Naoto Obana",
+      "status": "translated"
+    },
+    "ending_staff:r_0364": {
+      "text": "Character Cut-ins",
+      "status": "translated"
+    },
+    "ending_staff:r_0365": {
+      "text": "Junichi Sugawara / Yoko Kawamata",
+      "status": "translated"
+    },
+    "ending_staff:r_0366": {
+      "text": "Atsushi Kobayashi / Kazue Nakajima",
+      "status": "translated"
+    },
+    "ending_staff:r_0369": {
+      "text": "Battle Backgrounds",
+      "status": "translated"
+    },
+    "ending_staff:r_0370": {
+      "text": "Kyoko Muto",
+      "status": "translated"
+    },
+    "ending_staff:r_0371": {
+      "text": "Kazue Nakajima / Tomomi Iwasaki",
+      "status": "translated"
+    },
+    "ending_staff:r_0373": {
+      "text": "Battle Animation Management and Support",
+      "status": "translated"
+    },
+    "ending_staff:r_0376": {
+      "text": "Original Mecha Design",
+      "status": "translated"
+    },
+    "ending_staff:r_0377": {
+      "text": "Mitsuharu Okamoto",
+      "status": "translated"
+    },
+    "ending_staff:r_0378": {
+      "text": "Seiji Ono",
+      "status": "translated"
+    },
+    "ending_staff:r_0379": {
+      "text": "Hitoshi Kanemaru",
+      "status": "translated"
+    },
+    "ending_staff:r_0380": {
+      "text": "Hidehiro Tsuchiya",
+      "status": "translated"
+    },
+    "ending_staff:r_0383": {
+      "text": "Sound Management",
+      "status": "translated"
+    },
+    "ending_staff:r_0384": {
+      "text": "Ayumi Uta",
+      "status": "translated"
+    },
+    "ending_staff:r_0385": {
+      "text": "Takanori Arima",
+      "status": "translated"
+    },
+    "ending_staff:r_0387": {
+      "text": "Voice and Sound Effects Management",
+      "status": "translated"
+    },
+    "ending_staff:r_0388": {
+      "text": "Shiori Ide",
+      "status": "translated"
+    },
+    "ending_staff:r_0390": {
+      "text": "CG Production Management",
+      "status": "translated"
+    },
+    "ending_staff:r_0391": {
+      "text": "Yasuhiko Kikuchi",
+      "status": "translated"
+    },
+    "ending_staff:r_0392": {
+      "text": "Mitsuru Hidaka",
+      "status": "translated"
+    },
+    "ending_staff:r_0393": {
+      "text": "Tatsuya Asai",
+      "status": "translated"
+    },
+    "ending_staff:r_0395": {
+      "text": "System Management",
+      "status": "translated"
+    },
+    "ending_staff:r_0398": {
+      "text": "Support Staff",
+      "status": "translated"
+    },
+    "ending_staff:r_0399": {
+      "text": "Nobuaki Tsukuda",
+      "status": "translated"
+    },
+    "ending_staff:r_0400": {
+      "text": "Hirotomo Morisada",
+      "status": "translated"
+    },
+    "ending_staff:r_0401": {
+      "text": "Takao Nagasawa",
+      "status": "translated"
+    },
+    "ending_staff:r_0402": {
+      "text": "Yuriko Yoshioka",
+      "status": "translated"
+    },
+    "ending_staff:r_0403": {
+      "text": "Akiko Wakabayashi",
+      "status": "translated"
+    },
+    "ending_staff:r_0406": {
+      "text": "Original Character Design",
+      "status": "translated"
+    },
+    "ending_staff:r_0407": {
+      "text": "STUDIO G-1 NEO",
+      "status": "translated"
+    },
+    "ending_staff:r_0408": {
+      "text": "Yukihito Ogomori",
+      "status": "translated"
+    },
+    "ending_staff:r_0410": {
+      "text": "Sachiko Kono",
+      "status": "translated"
+    },
+    "ending_staff:r_0413": {
+      "text": "Music",
+      "status": "translated"
+    },
+    "ending_staff:r_0414": {
+      "text": "Salamander Factory Co., Ltd.",
+      "status": "translated"
+    },
+    "ending_staff:r_0415": {
+      "text": "Naofumi Tsuruyama",
+      "status": "translated"
+    },
+    "ending_staff:r_0416": {
+      "text": "Takuya Hanaoka",
+      "status": "translated"
+    },
+    "ending_staff:r_0417": {
+      "text": "Kayoko Matsushima",
+      "status": "translated"
+    },
+    "ending_staff:r_0419": {
+      "text": "Kazumi Kijo",
+      "status": "translated"
+    },
+    "ending_staff:r_0420": {
+      "text": "Hiroshi Kijo",
+      "status": "translated"
+    },
+    "ending_staff:r_0422": {
+      "text": "Highwind Production",
+      "status": "translated"
+    },
+    "ending_staff:r_0425": {
+      "text": "Voice and Sound Effects",
+      "status": "translated"
+    },
+    "ending_staff:r_0431": {
+      "text": "B.B. Studio Co., Ltd. Sound Team",
+      "status": "translated"
+    },
+    "ending_staff:r_0432": {
+      "text": "Naoto Oba",
+      "status": "translated"
+    },
+    "ending_staff:r_0434": {
+      "text": "Koji Yamada",
+      "status": "translated"
+    },
+    "ending_staff:r_0435": {
+      "text": "Ryusuke Ubukata",
+      "status": "translated"
+    },
+    "ending_staff:r_0438": {
+      "text": "CG Movie Production",
+      "status": "translated"
+    },
+    "ending_staff:r_0440": {
+      "text": "3D Modeling",
+      "status": "translated"
+    },
+    "ending_staff:r_0441": {
+      "text": "Neuron-Age Co., Ltd.",
+      "status": "translated"
+    },
+    "ending_staff:r_0442": {
+      "text": "Masahiro Inoue",
+      "status": "translated"
+    },
+    "ending_staff:r_0443": {
+      "text": "Toru Mizomoto",
+      "status": "translated"
+    },
+    "ending_staff:r_0444": {
+      "text": "Anna Hashimoto",
+      "status": "translated"
+    },
+    "ending_staff:r_0445": {
+      "text": "Kazuho Shirasaka",
+      "status": "translated"
+    },
+    "ending_staff:r_0446": {
+      "text": "Tokio Fujisue",
+      "status": "translated"
+    },
+    "ending_staff:r_0447": {
+      "text": "Manabu Nikai",
+      "status": "translated"
+    },
+    "ending_staff:r_0449": {
+      "text": "Animation and Compositing",
+      "status": "translated"
+    },
+    "ending_staff:r_0450": {
+      "text": "B.B. Studio Co., Ltd. CG Team",
+      "status": "translated"
+    },
+    "ending_staff:r_0451": {
+      "text": "Yasuyuki Takahashi",
+      "status": "translated"
+    },
+    "ending_staff:r_0452": {
+      "text": "Shingo Tanaka",
+      "status": "translated"
+    },
+    "ending_staff:r_0453": {
+      "text": "Kim Gun Woo",
+      "status": "translated"
+    },
+    "ending_staff:r_0455": {
+      "text": "N-DESIGN",
+      "status": "translated"
+    },
+    "ending_staff:r_0456": {
+      "text": "Kazuya Sakagami",
+      "status": "translated"
+    },
+    "ending_staff:r_0457": {
+      "text": "Tomoaki Mori",
+      "status": "translated"
+    },
+    "ending_staff:r_0458": {
+      "text": "Soichiro Motoi",
+      "status": "translated"
+    },
+    "ending_staff:r_0459": {
+      "text": "Mio Sato",
+      "status": "translated"
+    },
+    "ending_staff:r_0460": {
+      "text": "Tomoya Okudaira",
+      "status": "translated"
+    },
+    "ending_staff:r_0461": {
+      "text": "Yasuko Nagata",
+      "status": "translated"
+    },
+    "ending_staff:r_0462": {
+      "text": "Kaori Fuwa",
+      "status": "translated"
+    },
+    "ending_staff:r_0463": {
+      "text": "Masahiko Takaramura",
+      "status": "translated"
+    },
+    "ending_staff:r_0464": {
+      "text": "Yoshihisa Okano",
+      "status": "translated"
+    },
+    "ending_staff:r_0465": {
+      "text": "Rintaro Fukuda",
+      "status": "translated"
+    },
+    "ending_staff:r_0466": {
+      "text": "Mami Itachi",
+      "status": "translated"
+    },
+    "ending_staff:r_0467": {
+      "text": "Ryuichi Suzuki",
+      "status": "translated"
+    },
+    "ending_staff:r_0468": {
+      "text": "Masahiko Kane",
+      "status": "translated"
+    },
+    "ending_staff:r_0469": {
+      "text": "Tomoaki Yamamoto",
+      "status": "translated"
+    },
+    "ending_staff:r_0470": {
+      "text": "Tomotaro Yasui",
+      "status": "translated"
+    },
+    "ending_staff:r_0471": {
+      "text": "Yoshifumi Tsuchiya",
+      "status": "translated"
+    },
+    "ending_staff:r_0472": {
+      "text": "Sohei Mita",
+      "status": "translated"
+    },
+    "ending_staff:r_0473": {
+      "text": "Misa Goto",
+      "status": "translated"
+    },
+    "ending_staff:r_0474": {
+      "text": "Sana Ochiai",
+      "status": "translated"
+    },
+    "ending_staff:r_0475": {
+      "text": "Hidetsugu Sugisaki",
+      "status": "translated"
+    },
+    "ending_staff:r_0476": {
+      "text": "Takuya Fujita",
+      "status": "translated"
+    },
+    "ending_staff:r_0477": {
+      "text": "Michael M. Acosta",
+      "status": "translated"
+    },
+    "ending_staff:r_0478": {
+      "text": "May John H. Amilano",
+      "status": "translated"
+    },
+    "ending_staff:r_0479": {
+      "text": "Kim Tiongkiao",
+      "status": "translated"
+    },
+    "ending_staff:r_0480": {
+      "text": "Rafael Palcon Jr.",
+      "status": "translated"
+    },
+    "ending_staff:r_0481": {
+      "text": "Levi Muring",
+      "status": "translated"
+    },
+    "ending_staff:r_0482": {
+      "text": "Leah Andrea B Merluza",
+      "status": "translated"
+    },
+    "ending_staff:r_0485": {
+      "text": "Scenario Background Art",
+      "status": "translated"
+    },
+    "ending_staff:r_0486": {
+      "text": "H.E.D. Works Co., Ltd.",
+      "status": "translated"
+    },
+    "ending_staff:r_0487": {
+      "text": "Masahiro Sato",
+      "status": "translated"
+    },
+    "ending_staff:r_0488": {
+      "text": "Kouki Nagayoshi",
+      "status": "translated"
+    },
+    "ending_staff:r_0489": {
+      "text": "Kaoru Chiba",
+      "status": "translated"
+    },
+    "ending_staff:r_0490": {
+      "text": "Hiroko Murai",
+      "status": "translated"
+    },
+    "ending_staff:r_0491": {
+      "text": "Yasuhito Wada",
+      "status": "translated"
+    },
+    "ending_staff:r_0492": {
+      "text": "Hiromi Bando",
+      "status": "translated"
+    },
+    "ending_staff:r_0493": {
+      "text": "Miku Iida",
+      "status": "translated"
+    },
+    "ending_staff:r_0494": {
+      "text": "Tomoyasu Fujise",
+      "status": "translated"
+    },
+    "ending_staff:r_0495": {
+      "text": "Mayuka Oota",
+      "status": "translated"
+    },
+    "ending_staff:r_0496": {
+      "text": "Natsuko Nakanishi",
+      "status": "translated"
+    },
+    "ending_staff:r_0497": {
+      "text": "Hiroshi Morikawa",
+      "status": "translated"
+    },
+    "ending_staff:r_0499": {
+      "text": "Naoko Osakabe",
+      "status": "translated"
+    },
+    "ending_staff:r_0501": {
+      "text": "Akihiro Hirasawa",
+      "status": "translated"
+    },
+    "ending_staff:r_0502": {
+      "text": "Yoshiro Kajiwara",
+      "status": "translated"
+    },
+    "ending_staff:r_0503": {
+      "text": "Hisae Saito",
+      "status": "translated"
+    },
+    "ending_staff:r_0505": {
+      "text": "Design Office Mecaman Co., Ltd.",
+      "status": "translated"
+    },
+    "ending_staff:r_0506": {
+      "text": "Yoshihiro Nakamura",
+      "status": "translated"
+    },
+    "ending_staff:r_0507": {
+      "text": "Eiji Takahashi",
+      "status": "translated"
+    },
+    "ending_staff:r_0508": {
+      "text": "Takashi Honda",
+      "status": "translated"
+    },
+    "ending_staff:r_0509": {
+      "text": "Rika Uehara",
+      "status": "translated"
+    },
+    "ending_staff:r_0510": {
+      "text": "Miki Tanaka",
+      "status": "translated"
+    },
+    "ending_staff:r_0511": {
+      "text": "Nobuaki Ishihara",
+      "status": "translated"
+    },
+    "ending_staff:r_0512": {
+      "text": "Shota Suzuki",
+      "status": "translated"
+    },
+    "ending_staff:r_0514": {
+      "text": "Tsuneo Ozeki",
+      "status": "translated"
+    },
+    "ending_staff:r_0515": {
+      "text": "Masami Ozeki",
+      "status": "translated"
+    },
+    "ending_staff:r_0518": {
+      "text": "Battle Cut-in Key Art Support",
+      "status": "translated"
+    },
+    "ending_staff:r_0519": {
+      "text": "Akira Amemiya",
+      "status": "translated"
+    },
+    "ending_staff:r_0520": {
+      "text": "Hiroki Mutaguchi",
+      "status": "translated"
+    },
+    "ending_staff:r_0523": {
+      "text": "Audio",
+      "status": "translated"
+    },
+    "ending_staff:r_0525": {
+      "text": "Audio Director",
+      "status": "translated"
+    },
+    "ending_staff:r_0526": {
+      "text": "Aya Mizoguchi",
+      "status": "translated"
+    },
+    "ending_staff:r_0528": {
+      "text": "Audio Production",
+      "status": "translated"
+    },
+    "ending_staff:r_0529": {
+      "text": "Arts Pro Co., Ltd.",
+      "status": "translated"
+    },
+    "ending_staff:r_0530": {
+      "text": "Keisuke Nakazato",
+      "status": "translated"
+    },
+    "ending_staff:r_0532": {
+      "text": "Recording Engineers",
+      "status": "translated"
+    },
+    "ending_staff:r_0533": {
+      "text": "STUDIO T&T",
+      "status": "translated"
+    },
+    "ending_staff:r_0534": {
+      "text": "Kohei Oishi",
+      "status": "translated"
+    },
+    "ending_staff:r_0535": {
+      "text": "Chiaki Sato",
+      "status": "translated"
+    },
+    "ending_staff:r_0536": {
+      "text": "Tomonari Tokuhisa",
+      "status": "translated"
+    },
+    "ending_staff:r_0537": {
+      "text": "Hideaki Kizawa",
+      "status": "translated"
+    },
+    "ending_staff:r_0538": {
+      "text": "Hiromi Yoshihara",
+      "status": "translated"
+    },
+    "ending_staff:r_0539": {
+      "text": "Sho Ogasawara",
+      "status": "translated"
+    },
+    "ending_staff:r_0540": {
+      "text": "Toru Mori",
+      "status": "translated"
+    },
+    "ending_staff:r_0541": {
+      "text": "Emi Ando",
+      "status": "translated"
+    },
+    "ending_staff:r_0543": {
+      "text": "AVACO Creative Studio",
+      "status": "translated"
+    },
+    "ending_staff:r_0544": {
+      "text": "Takahiko Kawamura",
+      "status": "translated"
+    },
+    "ending_staff:r_0546": {
+      "text": "Seion Studio",
+      "status": "translated"
+    },
+    "ending_staff:r_0547": {
+      "text": "Yasuaki Ota",
+      "status": "translated"
+    },
+    "ending_staff:r_0550": {
+      "text": "Opening Theme",
+      "status": "translated"
+    },
+    "ending_staff:r_0552": {
+      "text": "Rebellion - Warriors of Rebellion",
+      "status": "translated"
+    },
+    "ending_staff:r_0554": {
+      "text": "Lyrics: Hironobu Kageyama",
+      "status": "translated"
+    },
+    "ending_staff:r_0555": {
+      "text": "Music: Hironobu Kageyama",
+      "status": "translated"
+    },
+    "ending_staff:r_0556": {
+      "text": "Arrangement: Shiho Terada / Yoshichika Kuriyama",
+      "status": "translated"
+    },
+    "ending_staff:r_0557": {
+      "text": "Vocals: JAM Project",
+      "status": "translated"
+    },
+    "ending_staff:r_0558": {
+      "text": "(Hironobu Kageyama, Masaaki Endoh, Hiroshi Kitadani",
+      "status": "translated"
+    },
+    "ending_staff:r_0559": {
+      "text": "Masami Okui / Yoshiki Fukuyama)",
+      "status": "translated"
+    },
+    "ending_staff:r_0562": {
+      "text": "Ending Theme",
+      "status": "translated"
+    },
+    "ending_staff:r_0564": {
+      "text": "PRAY FOR YOU",
+      "status": "translated"
+    },
+    "ending_staff:r_0566": {
+      "text": "Lyrics: Masami Okui",
+      "status": "translated"
+    },
+    "ending_staff:r_0567": {
+      "text": "Music: Masami Okui",
+      "status": "translated"
+    },
+    "ending_staff:r_0568": {
+      "text": "Arrangement: Shiho Terada",
+      "status": "translated"
+    },
+    "ending_staff:r_0573": {
+      "text": "Released by: Lantis Co., Ltd.",
+      "status": "translated"
+    },
+    "ending_staff:r_0574": {
+      "text": "Distributed by: Bandai Visual Co., Ltd.",
+      "status": "translated"
+    },
+    "ending_staff:r_0577": {
+      "text": "Print Materials",
+      "status": "translated"
+    },
+    "ending_staff:r_0578": {
+      "text": "Layup Co., Ltd.",
+      "status": "translated"
+    },
+    "ending_staff:r_0580": {
+      "text": "Instruction Manual",
+      "status": "translated"
+    },
+    "ending_staff:r_0581": {
+      "text": "Kenji Nakamura",
+      "status": "translated"
+    },
+    "ending_staff:r_0582": {
+      "text": "Chie Higano",
+      "status": "translated"
+    },
+    "ending_staff:r_0583": {
+      "text": "Shinnosuke Kamo",
+      "status": "translated"
+    },
+    "ending_staff:r_0585": {
+      "text": "Package Illustration",
+      "status": "translated"
+    },
+    "ending_staff:r_0586": {
+      "text": "Ichiko Kageyama",
+      "status": "translated"
+    },
+    "ending_staff:r_0589": {
+      "text": "Development Support",
+      "status": "translated"
+    },
+    "ending_staff:r_0590": {
+      "text": "Kazuki Nakashima",
+      "status": "translated"
+    },
+    "ending_staff:r_0591": {
+      "text": "Hiroyuki Imaishi",
+      "status": "translated"
+    },
+    "ending_staff:r_0592": {
+      "text": "Kazuma Shudo",
+      "status": "translated"
+    },
+    "ending_staff:r_0593": {
+      "text": "Shoji Gatoh",
+      "status": "translated"
+    },
+    "ending_staff:r_0594": {
+      "text": "Masami Obari",
+      "status": "translated"
+    },
+    "ending_staff:r_0595": {
+      "text": "Shoji Kawamori",
+      "status": "translated"
+    },
+    "ending_staff:r_0598": {
+      "text": "Special Thanks",
+      "status": "translated"
+    },
+    "ending_staff:r_0600": {
+      "text": "Sony Computer Entertainment Inc.",
+      "status": "translated"
+    },
+    "ending_staff:r_0601": {
+      "text": "Norio Chiba",
+      "status": "translated"
+    },
+    "ending_staff:r_0602": {
+      "text": "Yoshiaki Oinuma",
+      "status": "translated"
+    },
+    "ending_staff:r_0603": {
+      "text": "Atsumi Fukuzawa",
+      "status": "translated"
+    },
+    "ending_staff:r_0605": {
+      "text": "Bandai Namco Games Inc.",
+      "status": "translated"
+    },
+    "ending_staff:r_0606": {
+      "text": "Hirofumi Inagaki",
+      "status": "translated"
+    },
+    "ending_staff:r_0607": {
+      "text": "Yoshitaka Goto",
+      "status": "translated"
+    },
+    "ending_staff:r_0609": {
+      "text": "Bandai Co., Ltd.",
+      "status": "translated"
+    },
+    "ending_staff:r_0610": {
+      "text": "Hiroaki Tanaka",
+      "status": "translated"
+    },
+    "ending_staff:r_0611": {
+      "text": "Keita Izumi",
+      "status": "translated"
+    },
+    "ending_staff:r_0612": {
+      "text": "Sadao Ueda",
+      "status": "translated"
+    },
+    "ending_staff:r_0613": {
+      "text": "Akira Terano",
+      "status": "translated"
+    },
+    "ending_staff:r_0614": {
+      "text": "Kenichiro Otsuka",
+      "status": "translated"
+    },
+    "ending_staff:r_0615": {
+      "text": "Yoshinari Kimura",
+      "status": "translated"
+    },
+    "ending_staff:r_0617": {
+      "text": "Nobuo Saima",
+      "status": "translated"
+    },
+    "ending_staff:r_0618": {
+      "text": "Keisuke Nakaishi",
+      "status": "translated"
+    },
+    "ending_staff:r_0619": {
+      "text": "Atsushi Moritaka",
+      "status": "translated"
+    },
+    "ending_staff:r_0621": {
+      "text": "Banpresto Co., Ltd.",
+      "status": "translated"
+    },
+    "ending_staff:r_0622": {
+      "text": "Hiroshi Matsumura",
+      "status": "translated"
+    },
+    "ending_staff:r_0623": {
+      "text": "Kensuke Usami",
+      "status": "translated"
+    },
+    "ending_staff:r_0624": {
+      "text": "Mitsuteru Takao",
+      "status": "translated"
+    },
+    "ending_staff:r_0626": {
+      "text": "Lantis Co., Ltd.",
+      "status": "translated"
+    },
+    "ending_staff:r_0627": {
+      "text": "Shunji Inoue",
+      "status": "translated"
+    },
+    "ending_staff:r_0628": {
+      "text": "Kiyoko Matsumura",
+      "status": "translated"
+    },
+    "ending_staff:r_0630": {
+      "text": "Arts Pro Co., Ltd.",
+      "status": "translated"
+    },
+    "ending_staff:r_0631": {
+      "text": "Yasunori Honda",
+      "status": "translated"
+    },
+    "ending_staff:r_0633": {
+      "text": "Studio Hercules",
+      "status": "translated"
+    },
+    "ending_staff:r_0634": {
+      "text": "Ken Otsuka",
+      "status": "translated"
+    },
+    "ending_staff:r_0636": {
+      "text": "Kadokawa Corporation",
+      "status": "translated"
+    },
+    "ending_staff:r_0637": {
+      "text": "ASCII Media Works BC",
+      "status": "translated"
+    },
+    "ending_staff:r_0638": {
+      "text": "Dengeki Hobby Magazine Editorial Team",
+      "status": "translated"
+    },
+    "ending_staff:r_0639": {
+      "text": "Manabu Kimura",
+      "status": "translated"
+    },
+    "ending_staff:r_0640": {
+      "text": "Naoki Saito",
+      "status": "translated"
+    },
+    "ending_staff:r_0642": {
+      "text": "Artpresto Co., Ltd.",
+      "status": "translated"
+    },
+    "ending_staff:r_0643": {
+      "text": "Takao Oshima",
+      "status": "translated"
+    },
+    "ending_staff:r_0644": {
+      "text": "Eiji Saito",
+      "status": "translated"
+    },
+    "ending_staff:r_0645": {
+      "text": "Haruhisa Iida",
+      "status": "translated"
+    },
+    "ending_staff:r_0646": {
+      "text": "Takashi Momoi",
+      "status": "translated"
+    },
+    "ending_staff:r_0648": {
+      "text": "Super Robot Wars OG Radio: Umasugi WAVE",
+      "status": "translated"
+    },
+    "ending_staff:r_0649": {
+      "text": "Masaaki Endoh",
+      "status": "translated"
+    },
+    "ending_staff:r_0650": {
+      "text": "Tomokazu Sugita",
+      "status": "translated"
+    },
+    "ending_staff:r_0651": {
+      "text": "Mai Aizawa",
+      "status": "translated"
+    },
+    "ending_staff:r_0652": {
+      "text": "Kentaro Nishihara",
+      "status": "translated"
+    },
+    "ending_staff:r_0653": {
+      "text": "Takaichi Nagahama",
+      "status": "translated"
+    },
+    "ending_staff:r_0655": {
+      "text": "Hironobu Kageyama",
+      "status": "translated"
+    },
+    "ending_staff:r_0656": {
+      "text": "Masaaki Endoh",
+      "status": "translated"
+    },
+    "ending_staff:r_0657": {
+      "text": "Hiroshi Kitadani",
+      "status": "translated"
+    },
+    "ending_staff:r_0658": {
+      "text": "Masami Okui",
+      "status": "translated"
+    },
+    "ending_staff:r_0659": {
+      "text": "Yoshiki Fukuyama",
+      "status": "translated"
+    },
+    "ending_staff:r_0661": {
+      "text": "Mitsunari Miyake",
+      "status": "translated"
+    },
+    "ending_staff:r_0662": {
+      "text": "Masumi Hayase",
+      "status": "translated"
+    },
+    "ending_staff:r_0663": {
+      "text": "Naoto Shimazaki",
+      "status": "translated"
+    },
+    "ending_staff:r_0665": {
+      "text": "Ichiro Mizuki",
+      "status": "translated"
+    },
+    "ending_staff:r_0668": {
+      "text": "Debugging",
+      "status": "translated"
+    },
+    "ending_staff:r_0669": {
+      "text": "Pole To Win Co., Ltd.",
+      "status": "translated"
+    },
+    "ending_staff:r_0670": {
+      "text": "Kazuhide Mukai",
+      "status": "translated"
+    },
+    "ending_staff:r_0671": {
+      "text": "Yosuke Ozaki",
+      "status": "translated"
+    },
+    "ending_staff:r_0672": {
+      "text": "Naohiro Hashiguchi",
+      "status": "translated"
+    },
+    "ending_staff:r_0673": {
+      "text": "Masanori Imai",
+      "status": "translated"
+    },
+    "ending_staff:r_0674": {
+      "text": "Koji Futamura",
+      "status": "translated"
+    },
+    "ending_staff:r_0675": {
+      "text": "Takaaki Kawakita",
+      "status": "translated"
+    },
+    "ending_staff:r_0676": {
+      "text": "Akihiro Kato",
+      "status": "translated"
+    },
+    "ending_staff:r_0677": {
+      "text": "Shinichiro Sekijima",
+      "status": "translated"
+    },
+    "ending_staff:r_0678": {
+      "text": "Hayato Horada",
+      "status": "translated"
+    },
+    "ending_staff:r_0679": {
+      "text": "Ryuji Ono",
+      "status": "translated"
+    },
+    "ending_staff:r_0681": {
+      "text": "Kazuyuki Miyazawa",
+      "status": "translated"
+    },
+    "ending_staff:r_0682": {
+      "text": "Takuya Komura",
+      "status": "translated"
+    },
+    "ending_staff:r_0685": {
+      "text": "Bandai Namco Games Inc.",
+      "status": "translated"
+    },
+    "ending_staff:r_0687": {
+      "text": "Quality Assurance",
+      "status": "translated"
+    },
+    "ending_staff:r_0688": {
+      "text": "Ryo Tanaka",
+      "status": "translated"
+    },
+    "ending_staff:r_0689": {
+      "text": "Ryuta Sano",
+      "status": "translated"
+    },
+    "ending_staff:r_0690": {
+      "text": "Makoto Kochiya",
+      "status": "translated"
+    },
+    "ending_staff:r_0692": {
+      "text": "Promotion",
+      "status": "translated"
+    },
+    "ending_staff:r_0693": {
+      "text": "Hirotaka Watanabe",
+      "status": "translated"
+    },
+    "ending_staff:r_0694": {
+      "text": "Taiki Yasuko",
+      "status": "translated"
+    },
+    "ending_staff:r_0695": {
+      "text": "Rie Yamamoto",
+      "status": "translated"
+    },
+    "ending_staff:r_0696": {
+      "text": "Hotaka Sudo",
+      "status": "translated"
+    },
+    "ending_staff:r_0698": {
+      "text": "Publicity",
+      "status": "translated"
+    },
+    "ending_staff:r_0699": {
+      "text": "Chikae Kimura",
+      "status": "translated"
+    },
+    "ending_staff:r_0701": {
+      "text": "Super Robot Wars Premium Members Club Operations",
+      "status": "translated"
+    },
+    "ending_staff:r_0702": {
+      "text": "Hironori Ikeda",
+      "status": "translated"
+    },
+    "ending_staff:r_0704": {
+      "text": "Sales",
+      "status": "translated"
+    },
+    "ending_staff:r_0705": {
+      "text": "Kazuhiro Takabayashi",
+      "status": "translated"
+    },
+    "ending_staff:r_0706": {
+      "text": "Naoki Kumada",
+      "status": "translated"
+    },
+    "ending_staff:r_0707": {
+      "text": "Keisuke Sakata",
+      "status": "translated"
+    },
+    "ending_staff:r_0708": {
+      "text": "Yumi Maiguma",
+      "status": "translated"
+    },
+    "ending_staff:r_0710": {
+      "text": "Production Management",
+      "status": "translated"
+    },
+    "ending_staff:r_0711": {
+      "text": "Momoko Suzuki",
+      "status": "translated"
+    },
+    "ending_staff:r_0713": {
+      "text": "Licensing Negotiation and Management",
+      "status": "translated"
+    },
+    "ending_staff:r_0714": {
+      "text": "Kuninori Yoshizaki",
+      "status": "translated"
+    },
+    "ending_staff:r_0715": {
+      "text": "Yasushi Ono",
+      "status": "translated"
+    },
+    "ending_staff:r_0716": {
+      "text": "Junko Higuchi",
+      "status": "translated"
+    },
+    "ending_staff:r_0717": {
+      "text": "Yuna Tezuka",
+      "status": "translated"
+    },
+    "ending_staff:r_0718": {
+      "text": "Shota Tsujimoto",
+      "status": "translated"
+    },
+    "ending_staff:r_0721": {
+      "text": "Production Support",
+      "status": "translated"
+    },
+    "ending_staff:r_0722": {
+      "text": "Gainax Co., Ltd.",
+      "status": "translated"
+    },
+    "ending_staff:r_0724": {
+      "text": "Satelight Inc.",
+      "status": "translated"
+    },
+    "ending_staff:r_0725": {
+      "text": "Sunrise Inc.",
+      "status": "translated"
+    },
+    "ending_staff:r_0726": {
+      "text": "Xebec Inc.",
+      "status": "translated"
+    },
+    "ending_staff:r_0727": {
+      "text": "Sotsu Co., Ltd.",
+      "status": "translated"
+    },
+    "ending_staff:r_0728": {
+      "text": "Dynamic Planning Inc.",
+      "status": "translated"
+    },
+    "ending_staff:r_0729": {
+      "text": "Hikari Production Co., Ltd.",
+      "status": "translated"
+    },
+    "ending_staff:r_0730": {
+      "text": "Big West Co., Ltd.",
+      "status": "translated"
+    },
+    "ending_staff:r_0731": {
+      "text": "Production Reed Co., Ltd.",
+      "status": "translated"
+    },
+    "ending_staff:r_0734": {
+      "text": "Production Partners",
+      "status": "translated"
+    },
+    "ending_staff:r_0738": {
+      "text": "CRI Middleware Co., Ltd.",
+      "status": "translated"
+    },
+    "ending_staff:r_0740": {
+      "text": "DynaComware Corporation",
+      "status": "translated"
+    },
+    "ending_staff:r_0741": {
+      "text": "Toho Eizo Bijutsu Co., Ltd.",
+      "status": "translated"
+    },
+    "ending_staff:r_0745": {
+      "text": "Morisawa Inc.",
+      "status": "translated"
+    },
+    "ending_staff:r_0746": {
+      "text": "(This product uses fonts by Morisawa.)",
+      "status": "translated"
+    },
+    "ending_staff:r_0749": {
+      "text": "Promotional Video Production",
+      "status": "translated"
+    },
+    "ending_staff:r_0751": {
+      "text": "Yukiya Hanawa",
+      "status": "translated"
+    },
+    "ending_staff:r_0752": {
+      "text": "Takashi Kanafusa",
+      "status": "translated"
+    },
+    "ending_staff:r_0754": {
+      "text": "Flower Lab",
+      "status": "translated"
+    },
+    "ending_staff:r_0755": {
+      "text": "Tomoyasu Sakita",
+      "status": "translated"
+    },
+    "ending_staff:r_0758": {
+      "text": "Official SRW Website Production and Management",
+      "status": "translated"
+    },
+    "ending_staff:r_0759": {
+      "text": "ENTACL GRAPHICXXX",
+      "status": "translated"
+    },
+    "ending_staff:r_0760": {
+      "text": "Masato Saito",
+      "status": "translated"
+    },
+    "ending_staff:r_0761": {
+      "text": "Joji Kabumoto",
+      "status": "translated"
+    },
+    "ending_staff:r_0762": {
+      "text": "Ken Yoshioka",
+      "status": "translated"
+    },
+    "ending_staff:r_0765": {
+      "text": "Taishi Takada",
+      "status": "translated"
+    },
+    "ending_staff:r_0766": {
+      "text": "Yoichi Kurashima",
+      "status": "translated"
+    },
+    "ending_staff:r_0769": {
+      "text": "B.B. Studio Co., Ltd.",
+      "status": "translated"
+    },
+    "ending_staff:r_0770": {
+      "text": "Producers",
+      "status": "translated"
+    },
+    "ending_staff:r_0776": {
+      "text": "General Producer",
+      "status": "translated"
+    },
+    "ending_staff:r_0777": {
+      "text": "Kazutoshi Yanagida",
+      "status": "translated"
+    },
+    "ending_staff:r_0783": {
+      "text": "Takashi Watanabe",
+      "status": "translated"
+    },
+    "ending_staff:r_0784": {
+      "text": "Masahiko Fujiyama",
+      "status": "translated"
+    },
+    "ending_staff:r_0786": {
+      "text": "Product Manager",
+      "status": "translated"
+    },
+    "ending_staff:r_0787": {
+      "text": "Yoshihisa Kanesaka",
+      "status": "translated"
+    },
+    "ending_staff:r_0790": {
+      "text": "Fumiya Takeno",
+      "status": "translated"
+    },
+    "ending_staff:r_0791": {
+      "text": "Hirotaka Reizei",
+      "status": "translated"
+    },
+    "ending_staff:r_0793": {
+      "text": "Kazunori Goka",
+      "status": "translated"
+    },
+    "ending_staff:r_0795": {
+      "text": "Executive Producers",
+      "status": "translated"
+    },
+    "ending_staff:r_0796": {
+      "text": "Satoshi Oshita",
+      "status": "translated"
+    },
+    "ending_staff:r_0797": {
+      "text": "Shin Unozawa",
+      "status": "translated"
+    },
+    "ending_staff:r_0798": {
+      "text": "Hitoshi Hagiwara",
+      "status": "translated"
+    },
+    "ending_staff:r_0799": {
+      "text": "Makoto Asanuma",
+      "status": "translated"
+    }
+  }
+}

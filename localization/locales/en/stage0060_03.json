@@ -315,8 +315,8 @@
       "status": "imported"
     },
     "stage0060_03:r_6a74519e1fc29c4b": {
-      "text": "$$甲児$$\n「Done! These are $$兜甲児$$'s special Rust Hurricane croquettes.」",
-      "status": "imported"
+      "text": "$$甲児$$\n「Done! These are $$兜甲児$$'s\n　special Rust Hurricane croquettes.」",
+      "status": "translated"
     },
     "stage0060_03:r_5b992878fee054b5": {
       "text": "$$さやか$$\n「They look big and delicious!\n　...But what about these is 'Rust Hurricane'?」",

@@ -112,12 +112,24 @@ BINDINGS = {
     'tf_update_hint_accent2': ('accent', (0xb20f4,)),
     'cb_got': ('accent_base', (0xaaa34,)),
     'cb_got_accent': ('accent', (0xaaa54,)),
+    # Full Upgrade Bonus screen: three variants of one widget family
+    'fu_header': ('label', (0xaa114,)),
+    'fu_left': ('label', (0xaaa74, 0xab0d4, 0xab7b4)),
+    'fu_right': ('label', (0xaaa94, 0xab0f4, 0xab7d4)),
+    'fu_barrier_a': ('accent_base', (0xaaab4,)),
+    'fu_barrier_a_accent': ('accent', (0xaaad4,)),
+    'fu_barrier_c': ('accent_base', (0xab7f4,)),
+    'fu_barrier_c_accent': ('accent', (0xab814,)),
+    'fu_barrier_b': ('label', (0xab114,)),
+    'fu_defer': ('label', (0xaaaf4, 0xab134, 0xab834)),
     'ab_got': ('accent_center', (0xaa814,)),
     'ab_got_accent': ('accent', (0xaa834,)),
 }
 # EBOOT-drawn copies and runtime messages, supplied to the exact draw hook
 RUNTIME = ('rt_renamed', 'rt_rename_marked', 'rt_balance_run', 'rt_grab', 'rt_place',
            'rt_switch', 'rt_to_swap', 'rt_to_move')
+# AIDDATA strings drawn by content on the Full Upgrade screen (no EBOOT copy)
+MEMBER_HOOKS = ('fu_wpn_range', 'fu_song_range', 'fu_confirm')
 # widths the English may take, in native 1280-wide pixels, where the family
 # has more room than its own Japanese: button columns sized for the longest
 # label, help bars ~900 px wide, and a badge column already holding "Kills"
@@ -130,6 +142,8 @@ BUDGET = {
     # key hints share the family's widest slot (：移動モードへ, 147 px), which
     # already holds the shipped ': Move mode'
     'tf_move_from': 147, 'tf_swap_from': 147,
+    # Full Upgrade labels have a ~315 px column before their values
+    'fu_left': 300, 'fu_right': 300,
 }
 
 
@@ -140,12 +154,12 @@ def base_of(key):
 def labels():
     cat = localization.english()
     return {key: (cat.definition(PREFIX + key)['source'], cat.text(PREFIX + key))
-            for key in list(BINDINGS) + list(RUNTIME)}
+            for key in list(BINDINGS) + list(RUNTIME) + list(MEMBER_HOOKS)}
 
 
 def hooks():
     names = labels()
-    return {names[k][0]: names[k][1] for k in RUNTIME}
+    return {names[k][0]: names[k][1] for k in RUNTIME + MEMBER_HOOKS}
 
 
 def _left(blob, row, jp_ink):
@@ -262,6 +276,9 @@ def check_hooks(entries, mapping):
     import eboot
     from pathlib import Path
     original = Path('work/EBOOT_dec.elf').read_bytes()
+    names = labels()
+    member = {names[k][0] for k in MEMBER_HOOKS}
     for jp, en in hooks().items():
-        assert jp.encode('cp932') + b'\0' in original, jp
+        if jp not in member:          # AIDDATA strings have no EBOOT copy
+            assert jp.encode('cp932') + b'\0' in original, jp
         assert entries[jp.encode('cp932')] == (0, eboot._encode_marked(en, mapping)), jp

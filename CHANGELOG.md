@@ -1,5 +1,333 @@
 # Changelog
 
+## Release preparation - 0.9.0 (2026-10-09)
+
+- User explicitly requested release after completion of the staff-roll work.
+  Added a guarded `--version` override for a fresh complete build: numeric,
+  strictly newer than all issued versions, checked under the numbering lock,
+  and consumed only after validation. Existing default incrementing remains.
+  Added four synthetic version-override regression tests.
+- Publication will use the existing public patch destination, without pushing
+  new private source changes or changing visibility. Build provenance will
+  identify the local source commit; no game files will be uploaded.
+## Unbuilt source changes - complete staff-roll translation (2026-10-09)
+
+- Expanded the earlier 18-row screenshot fix to all 646 nonblank rows in
+  the 802-row PS3 staff roll: cast, additional voices, development staff,
+  songs, companies and acknowledgments. All 156 blank spacing records and
+  native scrolling metadata remain untouched. The 617 distinct exact draw
+  keys relocate English without overwriting the original fixed-size slots.
+- Added 397 canonical `ending_staff` messages and a repeatable, dry-run-first
+  source registration tool. Cast names and series titles continue to resolve
+  from shared catalogs. Japanese definitions stay local-only. A credit-only
+  article omission in the long Gurren Lagann movie title and comma-separated
+  JAM Project names bring every row within the 40px/1100-unit width check;
+  no person or title subtitle was dropped.
+- User approved provisional romanizations. The separate English-only review
+  audit flags 101 entries containing unverified readings/spellings; these are
+  translated, not independently reviewed, and no review labels appear in-game.
+  Cross-reference sources are recorded in that audit. English coverage is
+  complete, but this is not a claim that every personal-name reading is verified.
+- Full in-memory executable composition/readback passes with 25,904 bytes
+  remaining in the unchanged extension. Focused checks cover source identity,
+  every credit key, blank rows, canonical bindings, provisional audit and widths.
+  All five ending-report tests and three chapter-hook regression tests pass.
+  Catalog and all 543 compatibility views pass; sync changes zero views.
+  No complete game build, installation, tag or upload performed. Live credit
+  scrolling/layout still requires testing. Release 0.9.0 remains deferred
+  until this staff-roll-first work is handed off.
+
+## Release request - 0.9.0 and playtesting credit (2026-10-09)
+
+- Added GethN7 to the README Playtesting credits at the user's request.
+- User requested a GitHub release numbered0.9.0. This is the intended next
+  release, not a relabeling of immutable0.6.25 artifacts. The last successful
+  build remains0.6.25; no counter, tag, release or published asset changed.
+  The user subsequently approved a fresh complete build, then prioritized
+  translating the staff roll first. Build/publication are deferred, not done.
+
+## Unbuilt source fixes - ending screenshot batch (2026-10-09)
+
+- Rechecked the four reported dialogue rows: Sumeragi and Gamlin in the
+  departure briefing, Ren's school duties (stage0098a_03), and Zero's reply
+  to Anti-Spiral (stage0099_04). The existing pending overflow sweep already
+  shortened/wrapped them without dropping their endings. Added exact-ID
+  source-structure and 1070-unit width regression checks; no duplicate edits.
+- **Pictured cast credits:** `ending_cast` translates the opening Trider G7,
+  Tetsujin-28 Go and Godmars sections (18 rows, including all six Godmars
+  cast rows). Character names, series titles and actors resolve from their
+  existing canonical catalogs. English cast rows use `character / voice actor`
+  rather than Japanese full-width padding. Exact whole-row draw hooks relocate
+  text; source AIDDATAPACK member16, fixed-stride slots and scrolling metadata
+  remain untouched. Source hash, complete names, hook readback and conservative
+  40px/1100px width checks guard the adapter. Build/readback paths include it.
+  This initial scoped fix covered only 18 rows; the later complete staff-roll
+  entry above supersedes that limit. Credits still need in-game renderer testing.
+- **Two-Earths teaser:** registered two canonical English image-text messages:
+  “The blue planet and the green planet...” and “What fate awaits the two
+  Earths?” Native ScAnime_YOKOKU_2=325 resolves to EFFPS3 member326, not325.
+  `ending_teaser` replaces the vertical letter composition with two horizontal
+  two-line blocks. Each block inherits its first glyph's frame presence and
+  vertex colours/fades (432 and231 occurrences); remaining glyph quads are
+  made transparent. The original per-letter wobble is intentionally replaced
+  by stationary English blocks. Frame/event tables, audio, original texture0,
+  and other EFF members stay unchanged; only selected quad fields and texture1
+  are edited. Guarded against the full source hash and all7286 matching quads.
+  Integrated into EFF packaging and both relevant archive/readback checks.
+- Four focused ending tests and three chapter-hook regression tests pass;
+  both complete scene-member checks pass (1364 records), as do the English
+  catalog and543 compatibility views. Sync dry-run/write changed0 views.
+  A native-size static teaser preview was inspected under
+  `work/ending_report_20261009/teaser_english_preview.png`; it is not a live
+  gameplay capture. No full build, installation, publication or runtime claim.
+
+## Unbuilt source fixes - PS3 equipped-parts footer and screenshot regression checks (2026-10-09)
+
+- **Equipped Power Parts**: the shared `ui.parts_network:equipped` translation
+  already existed for Vita, but the PS3 0.6.25 footer still drew Japanese.
+  `parts_menu_followup` now binds all three independently verified PS3 FSSA
+  records (0xaf5d4, 0xb3294, 0xb3514). Only text pointers and appended strings
+  change; native position, size, colour, flags and neighboring widgets stay
+  intact. The English heading measures 271.875px at the original 25px size,
+  within its 400px allowance. Existing build and readback paths already call
+  this adapter; no new executable hook or Vita change is needed.
+- Rechecked the pending **Scott Lab** card and both Traia biographies, plus
+  the existing three-line Frontal fixes in stage0096_03:r_d36072babd12aeb4 and
+  stage0096_04:r_4ae9c4bd77494c4a against Japanese. The complete endings are
+  retained; these earlier source fixes have not yet shipped. Added focused
+  regression coverage rather than rewriting their translations again.
+- The supplied fourth screenshot duplicates the third: a separate clipped
+  Char quote cannot be identified. Checked all 77 Char records in these two
+  scene members plus the two reported Frontal records against the calibrated
+  1070-unit width limit; all pass. The actual Char screenshot is still needed
+  to identify that specific report, not claimed visually verified.
+- Validation: five parts-menu tests and three screenshot regression tests
+  pass. In-memory application to the released 0.6.25 UI passes; all three
+  original footer records were confirmed Japanese there. Stage0094_03,
+  stage0096_03 and stage0096_04 pass structural/font-width checks for all
+  1170 records. English catalog and 543 compatibility views pass unchanged.
+  No full build, installation, release or new runtime verification.
+
+## Unbuilt source fixes - two-line shot-down quotes, dialogue overflow, Luna, Mikage Towano (2026-10-09)
+
+- **Two-line shot-down quotes drew in Japanese** (destroy_quotes, eboot):
+  with battle animation off, a map shot-down quote shows in the map dialogue
+  window, which draws a multi-line string one line per call. The hooks added
+  for 0.6.22 matched whole strings only (`no_line_pairs`), so 111 of the 146
+  quotes, every two-line one, stayed Japanese (screenshot: Alto's
+  「駄目か…！／スカル４、離脱する！」). Michel's originally reported quote is one
+  line, which is why it worked.
+  - `destroy_quotes.line_hooks()` registers each line as its own exact key
+    (continuation lines with and without the leading 　: 307 keys). It
+    asserts that every quote keeps the Japanese line count and that a shared
+    Japanese line has one English line.
+  - Catalog: the Ra Cailum quote is split into two lines to match its
+    Japanese. Four shared lines are unified: "Can't take any more!",
+    "E-ejecting!", "Daaamn it!" and "So this is it...!". 11 quotes changed.
+  - `test_destroy_quotes` now checks the line keys (it used to assert there
+    were none). Readback: 146 quotes and 307 lines hooked exactly.
+- **Hook string tail sharing** (`eboot.name_hook`): the extension had only
+  14,242 bytes free in 0.6.25, and the line keys needed about 25 KB. English
+  strings are now placed longest first, and a string equal to the tail of
+  one already placed points into it (even offsets only, so pointers stay
+  halfword aligned). A quote's second line is exactly the tail of the whole
+  quote.
+  - This saves 39,698 bytes on the existing hooks. With the line keys,
+    50,668 bytes remain after the hook strings (was 30,534 without them),
+    before the UTF-8 labels and notices that follow.
+  - Checked in memory against the HEAD writer on the 0.6.25 EBOOT: all
+    5,657 entries draw byte-identical English with the same flags, the
+    table order is unchanged, and the 23 colour-marked tutorial lines still
+    have their trailing "." after them.
+- **Dialogue lines overflowing the box** (142 story records): Hades's
+  「神々の戦場に…」 (stage0093a_04) ran past the right edge. Calibrated on that
+  screenshot (0.82 screen px per VWF unit; the box holds about 1,070
+  units), 142 records had a longer line, mostly in stages 85-100.
+  - 122 were split at word boundaries with balanced breaks, keeping the 「
+    opener and the 　 indent. Six of them are location-card lines, which
+    were re-centred with less padding instead of split.
+  - The other 20 already used all three lines, so they were reworded to fit
+    (Hades's line among them).
+  - The sweep now finds 0 records over the limit, and all 269 story members
+    pass `check_stage`.
+- **Luna, not Ruuna** (library.pt_040/080/160, rt_040/240): ルナ had been
+  romanised "Ruuna". Now Luna Two, Lunar War and Vector Luna. Lunamaria
+  Hawke is literal in her two library name records and `$$ルナマリア$$` in
+  prose; message tokens were updated. The glossary already said Lunamaria.
+- **Mikage Towano** (name_pieces トワノ): Pilot Info showed "Mikage
+  Mikage". His record stores ミカゲ as both short name and surname, with
+  トワノ as the given name, and the fallback piece map had トワノ as
+  "Mikage". It is now "Towano", so the screen reads "Mikage Towano".
+- Pending, not changed: the battle-preview weapon name panel clips long
+  names (screenshot: "Infinite Palm of the Buddha"). Calibrated, 125 of 469
+  weapon names are too wide for it; the fix needs a decision (shorter names
+  or a layout change).
+
+## Unbuilt source fixes - Yasu, Garadoublas, Kallen's mask line (2026-10-08)
+
+- **Yasu the Weasel** (glossary 安, library.pt_200, stage0070_03,
+  stage0071_04): 安 shipped as "An". It is now "Yasu" in the glossary, his
+  library name and bio ("known as 'Yasu the Weasel'"). It is also "Yasu" in
+  Ankokuji's two bio records and Kouji's "Really, Yasu!?" line, both of which
+  now use the `$$安$$` token (message tokens updated), and in Yasu's own
+  "Yasu the Weasel's bombs" line. His battle voice line already read "Yasu
+  the Weasel".
+- **Garadoublas** (glossary ガラダブラ, library.pt_200, voice_058): shipped as
+  "Garadabura". The robot entry 勇者ガラダブラ was already "Hero
+  Garadoublas"; the short name, both library name records ("Garadabura the
+  Brave" is now "Hero Garadoublas") and six battle voice lines now match.
+- **Kallen's mask line** (stage0074_03): あんた…何で仮面を…！？ shipped as
+  "why are you wearing a mask...!?", which is backwards: Zero has just taken
+  his mask off. Now "You...why did you take off / your mask...!?".
+
+## Unbuilt source fixes - Mithril, Quent, battle-preview pilot names (2026-10-06)
+
+- **Vita test-17 build unblocked** (requested Vita build, 2026-10-07).
+  Text changed since test16 had blocked six story records on Vita; each was
+  reworded in the shared English, so PS3 gets the same text:
+  - stage0077_04 (two copies of Zero's line): "Simon's fiancée" is now
+    "Simon's bride-to-be". The Vita encoder is cp932 and has no é.
+  - stage0098a_03, stage0098b_03 and stage0700_01: one line each for
+    Sumeragi, Ren, the Anti-Spiral and Noriko went over the 960px Vita line
+    budget. Each was tightened without changing its meaning.
+  - The Vita `suspend` port (`category_port.py`) now defers to
+    stage0700_01, which already writes STG0700 member 1 as a full stage
+    (as on PS3). Running the old 16-record partial patch as well failed the
+    build as a duplicate member write.
+  - `build_vwf_zip.py`: the package is now named test-17, and the report's
+    limits line handles the superseded suspend patch.
+  - Built `work/vita/english_vwf_test_17/SRW-Z3-Vita-English-VWF-test-17.zip`
+    (1,872,566,909 bytes, SHA256 cb2b920c9b2e8fc1728b885c7f478553fc3d7cc9dd946b24ff4c63d1d61b0604).
+    151 rebuilt CPKs, 62,772 story records and 3,810 UI keys; all 589 files
+    were read back. Not installed and not runtime-tested. VWF_TEST_ZIP.md
+    (copied as README-TEST.md) now describes test17.
+  - issue_hook `：スロット決定` now uses the same ": Select Slot" text as
+    `ui.parts_network:slot`; the Vita UI table rejected the earlier
+    fullwidth-colon variant as a conflicting key.
+- **Kuento Sensor in the D-Trader list**: no separate fix needed. The shop
+  reads the same parts name that the Quent fix below already changed.
+- **Curse of Geass** (skills, bonus_descriptions): the ギアスの呪い skill
+  shipped as "Geass Curse"; now "Curse of Geass" in the skill list, its
+  level variant and the bonus description that names it.
+- **Her Excellency** (stage0055_04, Alec): 閣下を収容しました shipped as
+  "We've recovered His Excellency!"; the person recovered is a woman.
+- **Anbrorn Jeus** (glossary): アンブローン・ジウス shipped as "Ambrone
+  Zius"; every `$$アンブローン・ジウス$$` line follows.
+- **Parts screen runtime strings** (issue_hook, plus two bindings in the
+  local PS3 legacy template): the top-left hint ：スロット決定 and the
+  Sp. Effect value あり are EBOOT runtime strings next to the already hooked
+  ：パーツ決定 and なし, and still drew in Japanese. The AIDDATA copies
+  that training_help_layout rewrites are not what this screen draws. They
+  are now hooked as ": Select Slot" and "Yes".
+- **Spacequake at sentence start** (stage0052_03, Alto): the line opened
+  with the `$$時空震動|lc$$` lowercase form and shipped as "spacequakes
+  apparently come from Dimensional Power too". Now `$$時空震動$$s`, so it
+  reads "Spacequakes..." (message tokens updated).
+- **Virgola Glory and Li Brasta** (stage0052_03, Kira's Sphere list):
+  shipped as "Balgora Glory" and "Li Vrasta"; now the official romanisations
+  バルゴラ・グローリー → Virgola Glory and リ・ブラスタ → Li Brasta.
+- **Z-BLUE is an organisation, not an officer** (stage0053_03, Commander
+  Tanaka): 連邦軍に属する$c shipped as "a Federation officer like $c". Now
+  "$c is part of the Federation Forces, / so it seems they can't leave us
+  alone."
+- **Igor Konzern → Igor Concern** (Dancouga Nova's company), six library
+  bios in library.pt_280. The name also appears this way in references.
+- **Vladimir is a woman** (Dancouga Nova's R-Daigun developer at Zolbrain;
+  NamuWiki calls her a female engineer). Her library bio used he/his
+  throughout and now uses she/her. Jonny's line in stage0045_03 ("we left
+  this one in his hands", about Vladimir's event company) now says "her
+  hands". No other he/him appears near a Vladimir mention.
+
+- **Scoat Lab → Scott Lab** (スコート・ラボ): Traia's two library bios and
+  the stage0094_03 location caption. The corpus already had one "Scott Lab";
+  it is now consistent. There is no glossary entry, so it was fixed as
+  literal text.
+- **Xenity → Zenitory** (ゼニトリー / ゼニトリー・マッセ): both glossary entries,
+  so every tokenised mention follows, plus the library name fields and the
+  name piece. Catalog 0 issues; 4 views regenerated; 543 compatibility
+  views.
+
+- Kurz (stage0048_03): 「てめえはミスリルの…$cの隊員だ…！」 said "a member of
+  Mithril's... $c" and now says "a member of Mithril... $c". The full-width
+  Ｚ－ＢＬＵＥ on screen is `$c`, the force name the game reads from the
+  save (the user's save holds the Japanese default). That is not
+  translation text.
+- **Kuent → Quent** (`$$クエント$$` where the Japanese has クエント): Gauron
+  (stage0048_03), the spectator (stage0021_04), two library bios
+  (library.pt_000; plain "Quent" where the key is absent), and the part
+  クエント製センサー, which shipped as "Kuento Sensor" and is now "Quent
+  Sensor". Token lists were updated.
+- **Battle-preview enemy name covering "Foc 110".** The four battle
+  pilot-name templates (AIDDATA 0x9d914..0x9d974, placeholder
+  ビッグボルフォッグ, the same style as that Lv/Foc row) were centred natively
+  by counting one full cell per letter. "Firebug Trooper" was therefore
+  centred as about 375 px instead of its real ~190 px and started over the
+  Focus value.
+  - They now use the measured-centre path that unit names and the Spirit
+    card already use (`pilot_name_layout.BATTLE`).
+  - The 0x400 search cave was full (1,024 code bytes), so the eight
+    contiguous unit-name templates (references 0x4b3e..0x4c1e) now share
+    one unsigned range test instead of eight compares, and the four pilot
+    templates (0x4cc6..0x4d02) use another. Stub: 920 bytes.
+  - Both `check_ui`s assert that each range holds nothing but its
+    placeholder copies.
+  - `tools/test_battle_pilot_name_center.py` (3 tests) runs the emulated
+    stub: each template is centred by rendered width, and the weapon
+    template just past the range keeps the native path.
+    test_battle_unit_name_layout (6) and test_pilot_report_fixes (5) pass.
+  - The templates were identified by their style and placeholder; this
+    needs a check in-game.
+
+## Unbuilt source fixes - Mel/mail, Rezin, Lange Bruno, Londenion (2026-10-06)
+
+- **Full Upgrade Bonus screen translated.** It was Japanese except for the
+  unit name.
+  - The widget family in AIDDATA member 0 (three screen variants) is bound
+    in `team_order_labels.py`: header `: Full Upg. Bonus` (the plate holds
+    225 px; the full phrase measured 261), the terrain / Move / Part Slots
+    label blocks, "Barrier/Armor EN cost", and "Halves Barrier/Armor EN
+    cost" with the cyan 半減 accent moved onto "Halves".
+  - The "bonus can be deferred" notice is translated.
+  - `：確認
+` (with a trailing newline, which is why the existing `：確認`
+    hook never matched), `武器射程＋１` and `歌射程＋１` are AIDDATA strings
+    drawn by content. They are hooked as `MEMBER_HOOKS`, the only hooks
+    with no EBOOT copy, and the check and test know that.
+  - The screen's 15 EBOOT descriptions and notices
+    (0x70c508..0x70c758, just past the earlier bonus table) are added to
+    `bonus_descriptions`. The sentence fragments 程＋１, 』で and 」を得ます。
+    are left alone.
+  - 102 widgets pass. 5,653 hook entries, 30,704 bytes free.
+- **Ruo → Luo** (ルオ商会, the Luo Company): two lines in stage0037_03.
+- **Eklubis → Ecrevisse**: the glossary entry エクルビス, plus the library
+  name field that held it as plain text.
+- **MIX is female**: Andy's 「…あいつはまだ現地で活動中だ」 (stage0070_03),
+  answering "where's MIX?", said "He's still out there" and now says
+  "She's". A scan of he/him/his near MIX mentions found no other
+  misgendering; "that boy was MIX" refers to her disguise.
+- **Pen Pen** is an adult male penguin. Tessa's 「その子…可愛いですね、葛城一佐」
+  (stage0070_03) said "That child's adorable, isn't she" and now says
+  "That one... he's adorable". その子 for an animal is affectionate and
+  implies neither age nor sex. It was the only such reference;
+  CONVENTIONS.md now carries the animal rule.
+- The Alto "by Mel" screenshot shows the fix already listed above.
+
+- メール: the glossary keyword "Mel" (Mel Beater, Land's partner) is marked
+  `ambiguous`, "also the ordinary word". Two lines used the token for plain
+  mail: Misato in stage0031b_03 ("There's Mel addressed to me" → "There's
+  mail addressed to me") and Alto in stage0047_03 ("found out by Mel" →
+  "by mail"). The stage 52 lines and the keyword entry, which really mean
+  Mel, are unchanged.
+- Rezin Schnyder (Char's Counterattack) is a woman. Both of her library bio
+  records (library.pt_040) used he/his; they now use she/her. "Gyla Dogas"
+  became the glossary token `$$ギラ・ドーガ$$s` (Geara Doga).
+- Geara Zulu library bio (library.rt_080): "Runge Bruno Cannon Kai" →
+  "Lange Bruno Cannon Kai" (the Unicorn spelling).
+- Banagher, stage0036_03: "Rondenion" → "Londenion", matching the corpus's
+  18 other uses.
+- The catalog's recorded token lists were updated for the four changed
+  messages. Catalog 0 issues; 5 views regenerated; 543 compatibility views.
+
 ## 0.6.25 released (2026-10-03)
 
 - User explicitly approved building the pending fixes and publishing the

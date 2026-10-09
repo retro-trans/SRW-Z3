@@ -39,7 +39,14 @@ def build(out, font_path, title_version=None):
     footer_original = k.read(next(f for f in k.files if f['id']==title_footer.MEMBER))
     import berserk_banner
     berserk_original = k.read(next(f for f in k.files if f['id']==berserk_banner.MEMBER))
+    import ending_teaser
+    teaser_original = k.read(next(f for f in k.files if f['id']==ending_teaser.MEMBER))
     del k
+    teaser_built = ending_teaser.apply(teaser_original,font_path)
+    ending_teaser.verify(teaser_original,teaser_built,font_path)
+    teaser_temp = Path(out)/'ending_teaser.member'
+    teaser_temp.write_bytes(teaser_built)
+    replacements[ending_teaser.MEMBER] = str(teaser_temp)
     berserk_built = berserk_banner.apply(berserk_original,font_path)
     berserk_banner.verify(berserk_original,berserk_built,font_path)
     berserk_temp = Path(out)/'berserk_banner.member'

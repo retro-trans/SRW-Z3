@@ -92,9 +92,14 @@ class TeamOrderTests(unittest.TestCase):
         trdata.use_glossary('analysis/glossary.json')
         loaded = eboot.load_ui_hook()
         original = Path('work/EBOOT_dec.elf').read_bytes()
+        names = t.labels()
+        member = {names[k][0] for k in t.MEMBER_HOOKS}
+        aid = Path('work/aid_unpack/00000.bin').read_bytes()
         for jp, en in t.hooks().items():
             self.assertEqual(loaded[jp], en)
-            self.assertIn(jp.encode('cp932') + b'\0', original)
+            # EBOOT runtime strings live in the ELF; the Full Upgrade content
+            # hooks are AIDDATA member-0 strings instead
+            self.assertIn(b'\0' + jp.encode('cp932') + b'\0', aid if jp in member else original)
             self.assertNotIn(jp, eboot.UI_PREFIX)
             self.assertNotIn(jp, eboot.UI_JOINED)
 

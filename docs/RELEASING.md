@@ -141,6 +141,12 @@ number: **0.6.1, 0.6.2, 0.6.3**, including local builds not yet published.
 Failed builds do not consume a number. Do not reset the counter or reuse a
 number for different output.
 
+When the user explicitly chooses a higher numeric version, pass `--version`
+to the complete VWF/executable build (for example `--version 0.9.0`). The
+override must exceed every issued build and release; the builder checks it
+again under the numbering lock after validation. Dry-run does not reserve it.
+Default builds still increment the last successful version's final number.
+
 `tools/build_project.py` assigns the number only after the complete build,
 regression checks and file hashing succeed. It records the version in
 `build_manifest.json` and advances the tracked `build_version.json` counter.

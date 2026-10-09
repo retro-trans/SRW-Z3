@@ -8,7 +8,9 @@ import digraph as dg
 import command_layout as L
 import parts_menu_followup as P
 import menu_followup as M
-from intermission_layout import ink
+from intermission_layout import ink, text
+import aiddata
+import localization
 from check_command_layout import check_blank_cells, check_prep_references
 from check_confirmation_tabs import execute
 
@@ -39,6 +41,28 @@ class PartsMenuFollowup(unittest.TestCase):
         prior=M.apply(self.ui,self.mapping,self.widths,self.ui)
         out=P.apply(prior,self.mapping,self.widths,self.ui)
         M.check(out,self.mapping,self.widths,self.ui)
+
+    def test_equipped_footer_covers_all_ps3_source_records(self):
+        refs=aiddata.refs(self.ui)
+        found={r for off,jp,_,_ in aiddata.strings(self.ui)
+               if jp=='装備中の強化パーツ' for r in refs.get(off,[])}
+        self.assertEqual(found,set(P.EQUIPPED_ROWS))
+        out=P.apply(self.ui,self.mapping,self.widths,self.ui)
+        en=localization.message('ui.parts_network:equipped')
+        self.assertEqual(en,'Equipped Power Parts')
+        for r in found:
+            self.assertEqual(text(out,r),dg.encode_mixed(en,self.mapping))
+            # All positions, colour, font size, flags and neighboring widgets
+            # remain native; only the text reference changes.
+            self.assertEqual(out[r+4:r+32],self.ui[r+4:r+32])
+            self.assertLess(ink(en,self.mapping,self.widths,out[r+20]),400)
+
+    def test_equipped_footer_rejects_wrong_source(self):
+        bad=bytearray(self.ui)
+        p=struct.unpack_from('>I',bad,P.EQUIPPED_ROWS[0])[0]+aiddata.STR_BASE
+        bad[p]=0
+        with self.assertRaises(AssertionError):
+            P.apply(self.ui,self.mapping,self.widths,bad)
 
     def test_utf8_popup_references_and_scope(self):
         b,segs=self.prepared_elf()

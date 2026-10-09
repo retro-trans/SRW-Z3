@@ -1,4 +1,4 @@
-"""Read-only: shot-down quote hooks load exactly, point at the ELF, no line pairs."""
+"""Read-only: shot-down quote hooks load exactly, point at the ELF, explicit line keys."""
 from pathlib import Path
 import unittest
 import eboot
@@ -27,12 +27,18 @@ class DestroyQuoteTests(unittest.TestCase):
             self.assertIn(b'\0' + jp.encode('cp932') + b'\0', self.elf)
             self.assertIn(jp, eboot.UI_ELF_RESIDENT)
 
-    def test_no_per_line_pairs(self):
-        for jp in self.hooks:
-            for line in jp.split('\n')[1:] if '\n' in jp else ():
-                line = line.strip('　 ')
-                if line and line not in self.hooks:
-                    self.assertNotIn(line, self.loaded, line)
+    def test_two_line_quotes_have_line_keys(self):
+        # the map dialogue window draws one line per call (0.6.25 showed
+        # Alto's two-line quote in Japanese); lines are own copies, not resident
+        lines = b.line_hooks()
+        for jp, en in lines.items():
+            self.assertEqual(self.loaded[jp], en)
+            self.assertNotIn(jp, eboot.UI_ELF_RESIDENT)
+        self.assertEqual(lines['「駄目か…！'], '「No good...!')
+        self.assertEqual(lines['　スカル４、離脱する！」'], '　Skull 4, disengaging!」')
+        self.assertEqual(lines['スカル４、離脱する！」'], 'Skull 4, disengaging!」')
+        for jp, en in self.hooks.items():
+            self.assertEqual(jp.count('\n'), en.count('\n'), jp)
 
     def test_michel_is_translated(self):
         self.assertEqual(self.hooks['「ミスった…！　スカル２、撤退する！」'],

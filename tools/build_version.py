@@ -13,12 +13,16 @@ def version_key(version):
     return tuple(map(int, version.split('.')))
 
 
-def next_version(root=ROOT):
+def next_version(root=ROOT, requested_version=None):
     root = Path(root)
     state = json.loads((root / 'build_version.json').read_text(encoding='utf-8'))
     versions = [state['last_successful_build']]
     versions.extend(p.stem for p in (root / 'releases').glob('*.json'))
     major, minor, build = max(map(version_key, versions))
+    if requested_version is not None:
+        if version_key(requested_version) <= (major, minor, build):
+            raise ValueError('requested version must be greater than every issued build')
+        return requested_version
     return '%d.%d.%d' % (major, minor, build + 1)
 
 
@@ -33,7 +37,7 @@ def write_json(path, data):
             temp.unlink()
 
 
-def stamp(outdir, manifest, root=ROOT, expected_version=None):
+def stamp(outdir, manifest, root=ROOT, expected_version=None, requested_version=None):
     """Called only after all build/regression checks and file hashing pass."""
     if manifest.get('schema') != 1 or not manifest.get('ui_regression_checks') or not manifest.get('files'):
         raise ValueError('refusing to number an unvalidated build')
@@ -46,7 +50,7 @@ def stamp(outdir, manifest, root=ROOT, expected_version=None):
     except FileExistsError:
         raise RuntimeError('another build is being numbered; retry after it finishes')
     try:
-        version = next_version(root)
+        version = next_version(root, requested_version=requested_version)
         if expected_version is not None and version != expected_version:
             raise RuntimeError('build version changed from %s to %s; rebuild to refresh the title footer'
                                % (expected_version, version))

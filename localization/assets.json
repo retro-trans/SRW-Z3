@@ -3,6 +3,22 @@
   "policy": "Text sprites are catalog messages; raster logos require separately approved localized art. Audio is not converted into a dub by translating subtitles.",
   "assets": [
     {
+      "id": "ending.two_earths_teaser",
+      "kind": "text_rasterization",
+      "message_groups": ["ui.ending_teaser"],
+      "ps3_adapter": "tools/ending_teaser.py; EFFPS3 member326, horizontal blocks replace the two vertical columns with original anchor fades",
+      "vita_adapter": "Not source-mapped; do not reuse PS3 offsets",
+      "other_languages": "Validate font coverage and two-line bounds for each block. English source-only; runtime verification pending."
+    },
+    {
+      "id": "ending.opening_cast_sections",
+      "kind": "text_relocation",
+      "message_groups": ["glossary", "library_voice_actors", "ending_staff"],
+      "ps3_adapter": "tools/ending_cast.py; exact whole-row hooks cover all 646 nonblank rows in AIDDATAPACK member16, preserving 156 blank scroll rows. Includes cast, staff, songs and company credits. The original asset ID is retained for compatibility.",
+      "vita_adapter": "Not source-mapped; do not reuse PS3 offsets",
+      "other_languages": "Resolve canonical character/actor names; validate font coverage, credit width and draw-hook behavior. English provisional staff readings are tracked in reviews/ending_staff_romanizations.json; live scrolling remains unverified."
+    },
+    {
       "id": "demo.series_titles",
       "kind": "text_rasterization",
       "message_groups": ["glossary"],

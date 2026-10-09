@@ -439,7 +439,7 @@
       "status": "translated"
     },
     "bonus_descriptions:va_70ac98": {
-      "text": "Geass Curse is always\nactive.",
+      "text": "Curse of Geass is always\nactive.",
       "status": "translated"
     },
     "bonus_descriptions:va_70acc0": {
@@ -944,6 +944,66 @@
     },
     "bonus_descriptions:va_70c4c8": {
       "text": "Unit/wpn terrain: Space S",
+      "status": "translated"
+    },
+    "bonus_descriptions:va_70c508": {
+      "text": "Barrier/Armor EN cost 50%",
+      "status": "translated"
+    },
+    "bonus_descriptions:va_70c530": {
+      "text": "Part Slots +1",
+      "status": "translated"
+    },
+    "bonus_descriptions:va_70c560": {
+      "text": "Song Range +1",
+      "status": "translated"
+    },
+    "bonus_descriptions:va_70c5a0": {
+      "text": ": Take Bonus",
+      "status": "translated"
+    },
+    "bonus_descriptions:va_70c5b0": {
+      "text": "Re-enter the upgrade screen",
+      "status": "translated"
+    },
+    "bonus_descriptions:va_70c5d0": {
+      "text": "to claim the Full Upgrade Bonus.",
+      "status": "translated"
+    },
+    "bonus_descriptions:va_70c610": {
+      "text": "Sets unit and weapon Air terrain to S.",
+      "status": "translated"
+    },
+    "bonus_descriptions:va_70c638": {
+      "text": "Sets unit and weapon Land terrain to S.",
+      "status": "translated"
+    },
+    "bonus_descriptions:va_70c660": {
+      "text": "Move +1.",
+      "status": "translated"
+    },
+    "bonus_descriptions:va_70c678": {
+      "text": "Barrier/Armor EN cost becomes 50%.",
+      "status": "translated"
+    },
+    "bonus_descriptions:va_70c6b0": {
+      "text": "Sets unit and weapon Sea terrain to S.",
+      "status": "translated"
+    },
+    "bonus_descriptions:va_70c6d8": {
+      "text": "Sets unit and weapon Space terrain to S.",
+      "status": "translated"
+    },
+    "bonus_descriptions:va_70c700": {
+      "text": "All weapon range +1, except MAP and range-1.",
+      "status": "translated"
+    },
+    "bonus_descriptions:va_70c738": {
+      "text": "Part Slots +1.",
+      "status": "translated"
+    },
+    "bonus_descriptions:va_70c758": {
+      "text": "All song range +1, except MAP and range-1.",
       "status": "translated"
     }
   }

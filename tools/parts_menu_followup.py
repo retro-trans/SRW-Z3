@@ -10,6 +10,11 @@ ROWS.update({r: ('個数', 'Qty.') for r in (0xae514,0xb5754,0xb66b4)})
 ROWS.update({r: ('選択Ｎｏ．', 'Select No.') for r in (0xa9694,0xaf9b4,0xb3bb4)})
 ROWS.update({0xb6a94: ('パイロット','Pilot'),
              0xae4b4: ('パイ','Pilot'),0xae4d4: ('ロット','')})
+# Independently matched against the pristine PS3 FSSA references. Reuse the
+# shared translation already used by Vita, but keep this adapter big-endian.
+EQUIPPED_ROWS = (0xaf5d4, 0xb3294, 0xb3514)
+ROWS.update({r: ('装備中の強化パーツ', _l10n.message('ui.parts_network:equipped'))
+             for r in EQUIPPED_ROWS})
 
 
 def apply(blob,mapping,widths,pristine):
@@ -33,6 +38,6 @@ def check(blob,mapping,widths,pristine=None):
         assert text(blob,r)==dg.encode_mixed(en,mapping),(hex(r),en)
         assert blob[r+4:r+32]==pristine[r+4:r+32],hex(r)
         # Selection heading originally has five full-width characters.
-        budget=140 if en=='Select No.' else 160 if en==': Remove' else 100
+        budget=400 if r in EQUIPPED_ROWS else 140 if en=='Select No.' else 160 if en==': Remove' else 100
         assert ink(en,mapping,widths,blob[r+20])<=budget,(hex(r),en)
-    print('PASS: 11 parts removal, quantity, pilot and selection-number records.')
+    print('PASS: %d parts footer, removal, quantity, pilot and selection-number records.' % len(ROWS))

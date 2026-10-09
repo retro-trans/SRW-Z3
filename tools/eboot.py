@@ -286,6 +286,12 @@ def load_ui_hook(paths=UI_HOOK_FILES):
             raise ValueError('Conflicting chapter narration: ' + jp)
         out[jp] = en
         no_line_pairs.add(jp)
+    import ending_cast
+    for jp, en in ending_cast.hooks().items():
+        if jp in out and out[jp] != en:
+            raise ValueError('Conflicting ending cast: ' + jp)
+        out[jp] = en
+        no_line_pairs.add(jp)
     import name_entry_labels
     out.update(name_entry_labels.hooks())
     import team_order_labels
@@ -335,7 +341,14 @@ def load_ui_hook(paths=UI_HOOK_FILES):
         if jp in out and out[jp] != en:
             raise ValueError('Conflicting shot-down quote: ' + jp)
         out[jp] = en
-        UI_ELF_RESIDENT.add(jp)     # same table kind: resident keys, drawn whole
+        UI_ELF_RESIDENT.add(jp)     # same table kind: resident keys
+        no_line_pairs.add(jp)
+    # ...but the map dialogue window (battle animation off) draws them one
+    # line per call: explicit line keys, own copies (not NUL-delimited in ELF)
+    for jp, en in destroy_quotes.line_hooks().items():
+        if jp in out and out[jp] != en:
+            raise ValueError('Conflicting shot-down quote line: ' + jp)
+        out[jp] = en
         no_line_pairs.add(jp)
     import trade_list_flavor,record_screen_labels
     out.update(trade_list_flavor.hooks())
@@ -782,10 +795,9 @@ def name_hook(b, segs, names, mapping):
     cur = strings_at
     limit = _off(segs, EXT_VA) + EXT_SIZE
     entries, undrawable, n_ui = [], 0, 0
-    # Many source/numbering variants have identical immutable output. Own
-    # each exact encoded English string once; lookup keys remain separate.
-    # Include padding and the tutorial's adjacent punctuation in the key.
-    english_at = {}
+    # Pass 1, in table order: encode each English and copy in the Japanese
+    # keys the ELF does not hold.
+    rows = []
     for jp in sorted(jp_at, key=lambda k: (k not in ui, k)):   # UI first: first match wins
         try:
             import command_layout
@@ -805,22 +817,36 @@ def name_hook(b, segs, names, mapping):
             if cur + len(nb) > limit:
                 raise SystemExit('name-hook Japanese does not fit the EXT segment '
                                  '(%d entries emitted, needs %d bytes beyond the limit)'
-                                 % (len(entries), cur + len(nb) - limit))
+                                 % (len(rows), cur + len(nb) - limit))
             b[cur:cur + len(nb)] = nb
             jva = _va(segs, cur)
             cur = (cur + len(nb) + 1) & ~1
-        eva = english_at.get(enc)
+        rows.append((jp, jva, enc))
+    # Pass 2: place each distinct English once (source/numbering variants
+    # share output), longest first. A string equal to the tail of one already
+    # placed points into it, at even offsets only so pointers stay halfword
+    # aligned: a two-line shot-down quote's second line, which the map
+    # dialogue window draws alone, IS the tail of the whole quote's English.
+    # A pointer reads only up to its NUL, so a shared tail draws exactly its
+    # own bytes. The tutorial's trailing "." stays part of its own enc.
+    english_at, tail_at = {}, {}
+    for enc in sorted({enc for _, _, enc in rows}, key=lambda e: (-len(e), e)):
+        eva = tail_at.get(enc)
         if eva is None:
             if cur + len(enc) > limit:
                 raise SystemExit('name-hook English does not fit the EXT segment '
-                                 '(%d entries emitted, needs %d bytes beyond the limit)'
-                                 % (len(entries), cur + len(enc) - limit))
+                                 '(%d strings placed, needs %d bytes beyond the limit)'
+                                 % (len(english_at), cur + len(enc) - limit))
             b[cur:cur + len(enc)] = enc
             eva = _va(segs, cur)
-            english_at[enc] = eva
+            for i in range(2, len(enc) - 1, 2):
+                tail_at.setdefault(enc[i:], eva + i)
             cur = (cur + len(enc) + 1) & ~1
+        english_at[enc] = eva
+    # Pass 3: the table, in the original order.
+    for jp, jva, enc in rows:
         flags = (0x80000000 if jp in UI_PREFIX else 0) | (0x40000000 if jp in UI_JOINED else 0)
-        entries.append((jva, eva | flags))
+        entries.append((jva, english_at[enc] | flags))
         n_ui += jp in ui
     t = _off(segs, NAME_TBL)
     if t + 8 * (len(entries) + 1) > strings_at:

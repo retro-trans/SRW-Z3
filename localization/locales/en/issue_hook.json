@@ -285,6 +285,14 @@
     "issue_hook:r_7d724dbcc4451e10": {
       "text": "Robot Mafia",
       "status": "imported"
+    },
+    "issue_hook:parts_select_slot": {
+      "text": ": Select Slot",
+      "status": "translated"
+    },
+    "issue_hook:parts_effect_yes": {
+      "text": "Yes",
+      "status": "translated"
     }
   }
 }

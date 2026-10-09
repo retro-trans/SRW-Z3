@@ -206,6 +206,8 @@ def main():
     import chapter_narration
     chapter_narration.check_source()
     chapter_narration.check_hooks(entries,mapping,narration_widths)
+    import ending_cast
+    ending_cast.check_hooks(entries,mapping,narration_widths)
     import backlog_layout
     backlog_layout.check(hooks, mapping, narration_widths)
     import terrain_labels
@@ -302,8 +304,11 @@ def main():
     import map_locations
     import title_footer
     import berserk_banner
+    import ending_teaser
     map_locations.verify_archive(source_effects,built_effects,dg.LETTER_FACE.path,
-                                 tuple(scenario_title.EFFECTS)+(title_footer.MEMBER,berserk_banner.MEMBER))
+                                 tuple(scenario_title.EFFECTS)+(title_footer.MEMBER,berserk_banner.MEMBER,ending_teaser.MEMBER))
+    ending_teaser.verify(member(source_effects,ending_teaser.MEMBER),
+                        member(built_effects,ending_teaser.MEMBER),dg.LETTER_FACE.path)
     berserk_banner.verify(member(source_effects,berserk_banner.MEMBER),
                          member(built_effects,berserk_banner.MEMBER),dg.LETTER_FACE.path)
     for ident in scenario_title.EFFECTS:

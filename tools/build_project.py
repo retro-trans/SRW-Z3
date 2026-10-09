@@ -70,7 +70,7 @@ def load_labels():
     return out
 
 
-def write_build_manifest(outdir, expected_version):
+def write_build_manifest(outdir, expected_version, requested_version=None):
     """Record the complete validated set so deployment can detect mixed files."""
     from deploy import LAYOUT
     files = {}
@@ -92,7 +92,8 @@ def write_build_manifest(outdir, expected_version):
                                   'translation_complete': coverage['complete'],
                                   'untranslated_mission_variants': coverage['missing_count'],
                                   'title_footer_version': expected_version, 'files': files},
-                                  expected_version=expected_version)
+                                  expected_version=expected_version,
+                                  requested_version=requested_version)
     print('  [build] successful build %s' % version)
 
 
@@ -101,6 +102,9 @@ def main(argv):
         print(__doc__.strip())
         return 2
     manifest, tpack, outdir = argv[1], argv[2], argv[3]
+    requested_version = argv[argv.index('--version') + 1] if '--version' in argv else None
+    if requested_version and not ('--vwf' in argv and '--eboot' in argv):
+        raise SystemExit('--version requires a complete VWF/executable build')
     import localization
     localization.ensure_compatible()
     if '--dry-run' in argv:
@@ -131,7 +135,8 @@ def main(argv):
             load(library['trans'], 'ENTRIES')
         print('DRY RUN: %d stage containers, %d dialogue records, %d checked paths'
               % (len(config.STAGES), count, len(paths)))
-        print('Next successful build: %s; output: %s' % (build_version.next_version(), outdir))
+        print('Next successful build: %s; output: %s' % (
+            build_version.next_version(requested_version=requested_version), outdir))
         print('Partial translation allowed: %s' % ('--partial-translation' in argv))
         print('No output, counter, installation or release modified.')
         return 0
@@ -146,7 +151,7 @@ def main(argv):
     # checks this expectation under the exclusive lock. A concurrent build
     # can never silently publish a different number from the visible footer.
     import build_version
-    title_version = build_version.next_version() if vwf and '--eboot' in argv else None
+    title_version = build_version.next_version(requested_version=requested_version) if vwf and '--eboot' in argv else None
     if vwf:
         # one letter per cell at natural width; the EBOOT advance patch reads
         # a per-cell width table (tools/eboot.py). Needs a TTF for the letters.
@@ -743,7 +748,7 @@ def main(argv):
             subprocess.run([sys.executable, os.path.join(here, "check_issue_fixes.py"),
                             "--out", outdir, '--version', title_version]
                            + (['--partial-translation'] if '--partial-translation' in argv else []), check=True)
-            write_build_manifest(outdir, title_version)
+            write_build_manifest(outdir, title_version, requested_version=requested_version)
     return 0
 
 
