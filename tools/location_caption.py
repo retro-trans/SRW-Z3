@@ -41,7 +41,16 @@ def build(out, font_path, title_version=None):
     berserk_original = k.read(next(f for f in k.files if f['id']==berserk_banner.MEMBER))
     import ending_teaser
     teaser_original = k.read(next(f for f in k.files if f['id']==ending_teaser.MEMBER))
+    import ending_cards
+    card_originals = {i:k.read(next(f for f in k.files if f['id']==i))
+                      for i in ending_cards.SOURCES}
     del k
+    for ident,original in card_originals.items():
+        built = ending_cards.apply(original,font_path,ident)
+        ending_cards.verify(original,built,font_path,ident)
+        temp = Path(out)/('ending_card_%d.member' % ident)
+        temp.write_bytes(built)
+        replacements[ident] = str(temp)
     teaser_built = ending_teaser.apply(teaser_original,font_path)
     ending_teaser.verify(teaser_original,teaser_built,font_path)
     teaser_temp = Path(out)/'ending_teaser.member'

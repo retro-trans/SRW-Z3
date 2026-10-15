@@ -7,6 +7,7 @@ silent partial rebuild. Known untranslated categories remain documented.
 import argparse
 from collections import defaultdict
 import json
+import re
 from pathlib import Path
 import sys
 
@@ -26,9 +27,13 @@ import opening_narration
 import ui_layout
 import scene_art
 import library_chart
+import ending_port
+import battle_art
+import demo_berserk_art
 
-NAME='SRW-Z3-Vita-English-VWF-test-16.zip'
-DEFAULT=ROOT/'work/vita/english_vwf_test_16'
+NAME='SRW-Z3-Vita-English-VWF-test-18.zip'
+BUILD_LABEL='vita-english-vwf-test-18'
+DEFAULT=ROOT/'work/vita/english_vwf_test_18'
 CATEGORIES=('stages','suspend','library','keywords','gameplay_terms','voices')
 
 
@@ -71,6 +76,8 @@ def plan(license_path):
     require(port.voice_tables is not None and 'DATA/BTLC/SRVC.BIN' in replacements.files,
             'Missing matched voice data/table pair')
     executable,ui=ui_text.prepare(port);categories['ui_text']=ui
+    require(categories['gameplay_terms']['deferred_battle_names']==ui['battle_names']['deferred_records'],
+            'Battle nickname RPW aliases and executable draw table disagree')
     categories['ui_layout']=ui_layout.prepare(port)
     check_report(categories['ui_layout'])
     print('Preparing native Vita scene artwork',flush=True)
@@ -78,6 +85,12 @@ def plan(license_path):
     check_report(categories['scene_art'])
     categories['library_chart']=library_chart.prepare(port)
     check_report(categories['library_chart'])
+    categories['ending_art']=ending_port.prepare(port)
+    check_report(categories['ending_art'])
+    categories['battle_art']=battle_art.prepare(port)
+    check_report(categories['battle_art'])
+    categories['demo_berserk_art']=demo_berserk_art.prepare(port)
+    check_report(categories['demo_berserk_art'])
     categories['title_art']=title_art.prepare(port)
     check_report(categories['title_art'])
     categories['menu_followup_art']=menu_followup_art.prepare(port)
@@ -105,15 +118,18 @@ def plan(license_path):
     sources,inventory,executables=package.prepare(license_path,include_pilot=False)
     require(digest(sources['eboot.bin'])==digest(ui_text.load()[0]),'Base EBOOT differs from hook source')
     require(shared_content.revision()==revision,'Shared catalog changed during preparation')
-    report=dict(schema=1,build='vita-english-vwf-test-16',title_id='PCSG00264',app_version='01.00',
+    report=dict(schema=1,build=BUILD_LABEL,title_id='PCSG00264',app_version='01.00',
                 shared_content=revision,categories=categories,source_hashes=port.checked,
                 runtime_tested=False,full_english_port=False,latin_cells=95,semantic_cells=len(port.coverage)-95,
                 executable_sha256=digest(combined),font_mapping=port.mapping,
                 converted_modules=executables,
                 limits=['Vita3K boot, rendering and later gameplay need testing',
+                        'New Vita staff-roll and ending-teaser adapters need live scroll/animation testing',
                         'Centered labels and keyword highlight/hit boxes need live checks',
                         'Screenshot fixes, composed UI and scene art need live-game checks',
-                        str(categories['suspend']['remaining'])+' suspend records and unresolved source terms remain Japanese',
+                        (str(categories['suspend']['remaining'])+' suspend records and unresolved source terms remain Japanese'
+                         if 'remaining' in categories['suspend'] else
+                         'Post-save scenes ship as stage0700_01; unresolved source terms remain Japanese'),
                         'Physical Vita compatibility unverified'])
     print('PLAN:',len(replacements.archives),'CPKs;',len(replacements.files),
           'direct files;',report['categories']['stages']['source_matched'],'story records;',ui['entries'],'UI keys',flush=True)
@@ -167,16 +183,28 @@ def write(output,replacements,sources,inventory,report):
                   no_license_or_key_in_package=True)
     (output/'BUILD_AUDIT.json').write_text(json.dumps(report,ensure_ascii=True,indent=2)+'\n',encoding='utf-8')
     (output/(NAME+'.sha256')).write_text(sha+'  '+NAME+'\n',encoding='ascii')
-    (output/'README-TEST.md').write_text((ROOT/'platforms/vita/VWF_TEST_ZIP.md').read_text(encoding='utf-8'),encoding='utf-8')
+    guide = ((ROOT/'platforms/vita/VWF_TEST_ZIP.md').read_text(encoding='utf-8')
+             if BUILD_LABEL == 'vita-english-vwf-test-18' else
+             '# Private Vita development intermediate\n\nBuild: '+BUILD_LABEL+'\n\n'
+             'Contains complete game files: do not upload or distribute this ZIP.\n'
+             'Use the source-pinned hardware packager and patch-only release tool.\n'
+             'See BUILD_AUDIT.json for actual coverage and verification limits.\n')
+    (output/'README-TEST.md').write_text(guide,encoding='utf-8')
     print('VERIFIED TEST ZIP:',final,flush=True)
     print('Bytes:',size,'SHA256:',sha,flush=True)
 
 
 def main():
+    global NAME, BUILD_LABEL
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--license',type=Path,default=Path('E:/SRWZ3/iso/work.bin'))
     ap.add_argument('--output',type=Path,default=DEFAULT)
+    ap.add_argument('--version', help='Numeric release label for a NEW private build intermediate')
     ap.add_argument('--write',action='store_true');args=ap.parse_args()
+    if args.version is not None:
+        require(re.fullmatch(r'0\.\d+\.\d+', args.version), 'Invalid release version')
+        NAME='SRW-Z3-Vita-English-'+args.version+'-local.zip'
+        BUILD_LABEL='vita-english-'+args.version
     output=package.check_output(args.output)
     replacements,sources,inventory,report=plan(args.license)
     if args.write:write(output,replacements,sources,inventory,report)

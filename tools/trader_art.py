@@ -1,6 +1,7 @@
 """Translate shared UI word sprites without modifying neighboring artwork."""
 import localization as _l10n
 import struct
+import hashlib
 from PIL import Image,ImageDraw,ImageFont
 from attack_heading import morton
 
@@ -33,25 +34,46 @@ CELLS = (
     (2,(56,352,88,384),'',26),
 )
 
+# Native 出撃 / 不可 words are independently reused. Keep each cell's meaning
+# and their order instead of painting "Cannot Deploy" across the split.
+SORTIE_WORDS=_l10n.message('ui.trader_art:deployment_status').split()
+assert len(SORTIE_WORDS)==2, 'Deployment badge requires two independent words'
+SORTIE_RECTS=((296,88,368,128),(368,88,440,128))
+SORTIE_HASHES=('0613690c44192a8a2afa6631da9c03f7d52f9d3ef38c012808a77384d62c78f8',
+               '33d41411173b21169c44f151a5ec974291504093f017abcd1a53ef09d4775879')
+CELLS+=tuple((0,rect,word,30) for rect,word in zip(SORTIE_RECTS,SORTIE_WORDS))
+
+
+def validate_sortie_source(blob):
+    start=struct.unpack_from('>I',blob,16)[0]
+    for (x0,y0,x1,y1),expected in zip(SORTIE_RECTS,SORTIE_HASHES):
+        pixels=b''.join(blob[start+4*morton(x,y):start+4*morton(x,y)+4]
+                        for y in range(y0,y1) for x in range(x0,x1))
+        assert hashlib.sha256(pixels).hexdigest()==expected, 'Deployment word source changed'
+
 def tile(text,width,height,size,font_path):
     if not text:return Image.new('RGBA',(width,height))
     font=ImageFont.truetype(font_path,size*4)
-    l,t,r,b=font.getbbox(text)
+    stroke=4 if text in SORTIE_WORDS else 0
+    l,t,r,b=font.getbbox(text,stroke_width=stroke)
     ink=Image.new('RGBA',(r-l,b-t))
-    ImageDraw.Draw(ink).text((-l,-t),text,font=font,fill='white')
+    ImageDraw.Draw(ink).text((-l,-t),text,font=font,fill='white',
+                           stroke_width=stroke,stroke_fill='black')
     # These words have enlarged native quads in support_popup_layout. Keep
     # one point size/baseline (including Support's descender), rather than
     # stretching every word to the same height as well as squeezing its width.
-    word_height=round(ink.height/4) if text in ('Support','Attack','Defend','Re-') else 29
+    word_height=round(ink.height/4) if text in ('Support','Attack','Defend','Re-',*SORTIE_WORDS) else 29
     ink=ink.resize((min(width-8,round(ink.width/4)),min(word_height,height-6)),Image.Resampling.LANCZOS)
     result=Image.new('RGBA',(width,height))
     x=width-ink.width if text=='Mobi' else 0 if text=='lity' else (width-ink.width)//2
+    if text==SORTIE_WORDS[1]:x=width-ink.width-4  # Keep a gap across overlapping native quads.
     result.alpha_composite(ink,(x,4))
     return result
 
 def apply(blob,font_path):
     result=bytearray(blob)
     assert struct.unpack_from('>I',blob,8)[0]==4
+    validate_sortie_source(blob)
     for texture,(x0,y0,x1,y1),text,size in CELLS:
         p=12+texture*36
         assert blob[p+12]==0x85 and struct.unpack_from('>HH',blob,p+20)==(512,512)

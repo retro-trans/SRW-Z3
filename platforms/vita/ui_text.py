@@ -37,6 +37,41 @@ GROUPS=('ui_hook','ui_utf8','ui_eboot','abilities','spirit_hook','skill_hook',
         'scenario_titles','ui.episode_heading_hooks','ui_aiddata','ui.runtime_names','date_cards',
         'ui.map_popup_layout','ui.command_layout','ui.storage',
         'ui.search_list_headers','ui.deployment_menu_text','ui.library_list_labels','glossary')
+# PS3's later shared UI additions were never enrolled in the Vita reader.
+# Enrollment is discovery, not unconditional replacement: prepare still requires
+# a complete, bounded native source key and rejects conflicts/control formats.
+PARITY_GROUPS=('bonus_descriptions','battle_effect_labels','command_swap_labels',
+        'map_weapon_info','song_deployment_labels','activation_prompts',
+        'trader_upgrade_text','trader_spirit_prompts','weapon_requirement_runtime',
+        'destroy_quotes','ui.ending_teaser','ui.aboard_order_labels',
+        'ui.battle_reports','ui.combat_record_links','ui.deployment_layout',
+        'ui.gift_reports','ui.intermission_layout','ui.mech_info_layout',
+        'ui.menu_followup','ui.naming_search_layout','ui.parts_menu_followup',
+        'ui.record_screen_labels','ui.roster_settings_layout','ui.save_prompt_layout',
+        'ui.search_layout','ui.tag_reward_layout','ui.team_roster_layout',
+        'ui.trade_list_flavor','ui.trader_ui','ui.training_help_layout',
+        'ui.ui_followup_layout','ui.unlock_reports','ui.upgrade_list_labels',
+        'ui.weapon_effect_labels','ui.weapon_info_layout','ui.weapon_requirements')
+GROUPS += PARITY_GROUPS
+# These PS3 entries are widget-local fragments or concatenation operands,
+# not globally interchangeable captions. Native adapters own their complete
+# groups; discovering the short source in a Vita string pool is insufficient.
+SCOPED_PARITY_IDS={
+    'ui.intermission_layout:r_dc40ee474ab3c2e6',
+    'ui.intermission_layout:r_6aaa67570d5bd88b',
+    'ui.trader_ui:r_52bc45333fa7a37b',
+    'ui.roster_settings_layout:repair_compact',
+    'ui.roster_settings_layout:resupply_compact',
+}
+
+
+def scoped_parity(group,mid,row):
+    return (mid in SCOPED_PARITY_IDS or
+            (group in ('song_deployment_labels','command_swap_labels') and
+             row.get('context',{}).get('hook') is False) or
+            (group=='trader_spirit_prompts' and mid.rsplit(':',1)[1]!='sp_cost'))
+
+
 FORMAT=re.compile(r'%(?:[-+0 #]*\d*(?:\.\d+)?[hl]*[diuoxXfFeEgGcsnp])')
 
 
@@ -445,6 +480,8 @@ def prepare(port):
         if group not in port.catalog.manifest['groups']:continue
         defs=port.catalog.document('localization/messages/'+group+'.json')['messages']
         for mid,row in defs.items():
+            if scoped_parity(group,mid,row):
+                skipped['requires_scoped_native_binding']+=1;continue
             # Only the unambiguous library term/series display names. Pilot
             # short names can belong to different people and stay ID-scoped.
             if group=='glossary' and row.get('context',{}).get('kind') not in ('keyword','series'):continue
@@ -487,6 +524,13 @@ def prepare(port):
             except (ValueError,UnicodeError):skipped['unsupported_encoding']+=1
     rows={};groups=Counter()
     for key,choices in candidates.items():
+        # Adding a group must not withdraw a previously unambiguous Vita key.
+        # Existing context adapters below still own their scoped overrides.
+        legacy=[(v,mid) for v,mid in choices if mid.split(':',1)[0] not in PARITY_GROUPS]
+        if len({v for v,mid in choices})!=1 and legacy and len({v for v,mid in legacy})==1:
+            details.append(dict(status='existing_vita_binding_preserved',
+                                messages=[mid for v,mid in choices]))
+            choices=legacy
         if len({v for v,mid in choices})!=1:
             # These are the shared PS3 widget captions, not the longer key-help
             # or episode headings. Prefer them ONLY for a proven native widget
@@ -527,6 +571,11 @@ def prepare(port):
         require(len(source.split('\n'))==len(english.split('\n')),'Widget line count changed')
         for jp,en in zip(source.split('\n'),english.split('\n')):
             if jp:rows[jp.encode('cp932')]=encoded(en,port.mapping)
+    import parity_text
+    extra,parity=parity_text.hooks(port,executable,info,regions,native_widgets,rows,
+                                 {key for key in candidates if key not in rows})
+    require(all(k not in rows or rows[k]==v for k,v in extra.items()),'PS3 parity key conflict')
+    rows.update(extra);groups['parity_native_keys']=len(extra)
     import runtime_headings
     headings=runtime_headings.hooks(executable,info,port.catalog) if 'scenario_titles' in port.catalog.manifest['groups'] else {}
     for source,en in headings.items():
@@ -584,7 +633,23 @@ def prepare(port):
         extra=menu_followup_text.hooks(port,executable,info)
         require(all(k not in rows or rows[k]==v for k,v in extra.items()),'Clear footer key conflict')
         rows.update(extra);groups['menu_followup']=len(extra)
+        import parity_widgets
+        extra=parity_widgets.hooks(port,executable,info,regions)
+        require(not set(extra).intersection(rows),'Parity widget alias conflict')
+        rows.update(extra);groups['parity_widget_aliases']=len(extra)
+        import report_layout
+        archive=port.cpk('DATA/AIDDATA/AIDDataPack.cpk')
+        resource=archive.read(next(e for e in archive.files if e['id']==0))
+        extra=report_layout.hooks(port,resource,rows)
+        rows.update(extra);groups['report_menu']=len(extra)
+    battle_name_audit={}
+    if hasattr(port,'gameplay_plan'):
+        import battle_names
+        extra,battle_name_audit=battle_names.hooks(port,executable,info,regions)
+        require(not set(extra).intersection(rows),'Battle nickname alias conflict')
+        rows.update(extra);groups['battle_name_aliases']=len(extra)
     original,_=load();candidate,audit=patch(original,port.width_bank,rows,birthday=birthday,literal_edits=literals,name_rows=names)
+    audit['battle_names']=battle_name_audit
     if 'date_cards' in port.catalog.manifest['groups']:
         import date_card_centering
         definitions=port.catalog.document('localization/messages/date_cards.json')['messages']
@@ -605,5 +670,6 @@ def prepare(port):
         audit['sha256']=digest(candidate)
     audit.update(native_widget_records=widget_count,native_preset_squad_names=len(getattr(port,'native_squad_names',())),
         skipped=dict(skipped),groups=dict(groups),bindings=details,
+        ps3_parity=parity,
         warning='Exact full strings only; dynamic fragments, centering, widths and in-game paths remain unverified')
     return candidate,audit

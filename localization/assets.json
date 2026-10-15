@@ -6,16 +6,16 @@
       "id": "ending.two_earths_teaser",
       "kind": "text_rasterization",
       "message_groups": ["ui.ending_teaser"],
-      "ps3_adapter": "tools/ending_teaser.py; EFFPS3 member326, horizontal blocks replace the two vertical columns with original anchor fades",
-      "vita_adapter": "Not source-mapped; do not reuse PS3 offsets",
+      "ps3_adapter": "tools/ending_teaser.py and tools/ending_cards.py; EFFPS3 members325-328, 16 horizontal English blocks replace Japanese glyph composition with original anchor fades. The original asset ID is retained for compatibility.",
+      "vita_adapter": "platforms/vita/ending_port.py; independently pinned native P8 effvita members325-328, 16 blocks with original anchor fades. Source-only; runtime unverified.",
       "other_languages": "Validate font coverage and two-line bounds for each block. English source-only; runtime verification pending."
     },
     {
       "id": "ending.opening_cast_sections",
       "kind": "text_relocation",
-      "message_groups": ["glossary", "library_voice_actors", "ending_staff"],
-      "ps3_adapter": "tools/ending_cast.py; exact whole-row hooks cover all 646 nonblank rows in AIDDATAPACK member16, preserving 156 blank scroll rows. Includes cast, staff, songs and company credits. The original asset ID is retained for compatibility.",
-      "vita_adapter": "Not source-mapped; do not reuse PS3 offsets",
+      "message_groups": ["glossary", "library_voice_actors", "ending_staff", "ui.ending_teaser"],
+      "ps3_adapter": "tools/ending_cast.py; original-byte whole-row hooks cover all 646 nonblank rows in AIDDATAPACK member16, including duplicate CP932 encodings, preserving 156 blank scroll rows. Includes cast, staff, songs and company credits. Separate production credit uses the guarded native UTF-8 executable slot. The original asset ID is retained for compatibility.",
+      "vita_adapter": "platforms/vita/ending_port.py; original-byte keys for all646 native AID member16 nonblank rows, unchanged scroll data. Separate production label uses ui_text exact UTF-8/native-converted keys. Source-only; runtime unverified.",
       "other_languages": "Resolve canonical character/actor names; validate font coverage, credit width and draw-hook behavior. English provisional staff readings are tracked in reviews/ending_staff_romanizations.json; live scrolling remains unverified."
     },
     {
@@ -23,7 +23,7 @@
       "kind": "text_rasterization",
       "message_groups": ["glossary"],
       "ps3_adapter": "tools/demo_series_titles.py: 24 glossary message IDs mapped to OP.CPK members 0-3, textures 0-5",
-      "vita_adapter": "Not source-mapped; do not reuse PS3 offsets",
+      "vita_adapter": "platforms/vita/demo_berserk_art.py; all24 visually mapped native OP.cpk captions rerasterized into original P8 textures. Palettes and demo timing unchanged. Source-only; runtime unverified.",
       "other_languages": "Resolve canonical series titles and validate font coverage and 1280x64 strip fit. English adapter currently requires ASCII."
     },
     {
@@ -31,7 +31,7 @@
       "kind": "text_rasterization",
       "message_id": "abilities:r_3633df5b7b8f47fa",
       "ps3_adapter": "tools/berserk_banner.py; EFFPS3 member 307, texture 0 solid/outline word sprites",
-      "vita_adapter": "Not yet source-mapped; do not reuse PS3 offsets",
+      "vita_adapter": "platforms/vita/demo_berserk_art.py; independently pinned effvita member307 P8 solid/outline lettering. Native UVs, palettes, tint and wave unchanged. Source-only; runtime unverified.",
       "other_languages": "Use canonical ability text and validate font coverage and sprite width."
     },
     {
@@ -63,7 +63,7 @@
       "kind": "text_rasterization",
       "message_groups": ["map_locations", "scenario_titles", "ui.trader_art", "ui.maximum_break_art", "ui.title_library_buttons", "ui_aiddata"],
       "ps3_adapter": "Existing guarded font/sprite rasterizers",
-      "vita_adapter": "platforms/vita/title_art.py covers ui.title_library_buttons; platforms/vita/startup_art.py covers the two ui_aiddata startup heading messages; other sprite families still need native mappings"
+      "vita_adapter": "platforms/vita/title_art.py covers Library/title; startup_art.py covers startup headings; scene_art.py covers episode/location cards; menu_followup_art.py covers shared menu/map word cells including the independently reused Deploy / N/A status cells; battle_art.py covers native Maximum Break/action badges. Source-guarded native rasterization, runtime verification required."
     }
   ]
 }

@@ -1,5 +1,45 @@
 # Vita category port — development test, not a completed release
 
+## PS3 parity source pass — 2026-10-10 (unbuilt)
+
+The incoming `untranslated.zip` contains 50 Vita screenshots; all were reviewed
+against existing PS3/shared English first. The following native source adapters
+are now connected to the next Vita pipeline, not the published test18 files:
+
+| Shared PS3 content | Vita source coverage |
+| --- | --- |
+| Credits and production label | All 646 nonblank native staff rows, 617 original-byte keys including CP932 aliases; separate production UTF-8 key |
+| Ending teaser | All 16 blocks in effvita members325–328; native palettes, frame data and anchor fades preserved |
+| Later narration | 13 timed rows across four native chapter pages; exact keys, no timing edits |
+| Demo series titles | All 24 titles in OP.cpk members0–3, visually matched to canonical series names |
+| Berserk cut-in | Native member307 solid/outline lettering; palettes, UVs, tint, transparent-black background and wave preserved |
+| Battle/map word sprites | Maximum Break nine-piece banner, action badges, and 27 shared menu/map word cells |
+| UI text and conditions | Later PS3 groups, 180 proven mission messages and 106 complete composed Spirit-target/unlock messages |
+| Split captions | Scoped training PP/stat/skill labels, DEF, and all ten Team Setup title variants; values and controls unchanged |
+
+The port reuses canonical English, not PS3 executable code, texture bytes or
+unverified offsets. Existing Vita text keys are regression-compared against the
+pre-parity reader: all 3,810 prior keys are preserved in the 6,554-key reader.
+162 tests pass across 23 isolated Vita modules; catalog/543 compatibility views
+pass. Ambiguous global labels, private control codes, printf strings
+and context-only fragments remain excluded unless a native binding handles them.
+Exact-key discovery is not proof that every live draw path uses that key.
+
+Already-supported items such as CQB/RNG semantic cells are preserved and tested,
+not replaced by wider text. The screenshot reports still need retesting after
+an explicitly requested build. In particular, colored emphasis overlays, compact
+menu positioning, dynamic prompts, help text and scenario summaries must not be
+marked fixed merely because a related catalog entry exists. Text that is also
+untranslated on PS3 remains a separate translation task; this pass adds no new
+Vita-only English catalog.
+
+All new art has source-hash, pixel-mask and metadata-preservation tests. Native
+ARM lookup tests cover the complete enlarged table and an unmatched key. Offline
+previews were checked for all teaser/demo blocks and battle/Berserk lettering.
+No complete build, game installation, release or upload was performed.
+
+## Historical baseline
+
 Updated 2026-09-14. All wording comes from the canonical English locale and
 shared glossary. No second Vita translation set was created. The existing
 fixed-cell pilot ZIP and VWF development candidates are unchanged.

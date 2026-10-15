@@ -2,6 +2,10 @@
   "schema": 1,
   "language": "en",
   "messages": {
+    "glossary:reccoa": {"text":"Reccoa","status":"translated"},
+    "glossary:reccoa_londe": {"text":"Reccoa Londe","status":"translated"},
+    "glossary:qant_short": {"text":"Qan[T]","status":"translated"},
+    "glossary:pollon": {"text":"Pollon","status":"translated"},
     "glossary:ecoas": {"text":"ECOAS","status":"translated"},
     "glossary:quarreling_twins": {
       "text": "Quarreling Twins",
@@ -196,11 +200,11 @@
       "status": "imported"
     },
     "glossary:r_05c85897e66f2fef": {
-      "text": "Fallen Wing",
+      "text": "Shadow Angel",
       "status": "imported"
     },
     "glossary:r_71a8de131958c7c4": {
-      "text": "Head Wing",
+      "text": "Toma",
       "status": "imported"
     },
     "glossary:r_bd20d9ec67ba2e39": {
@@ -3360,8 +3364,8 @@
       "status": "imported"
     },
     "glossary:r_c80e9c2d2b34271f": {
-      "text": "Gou",
-      "status": "imported"
+      "text": "Go",
+      "status": "translated"
     },
     "glossary:r_71a2aab517c29677": {
       "text": "Benkei Kurama",
@@ -4324,8 +4328,8 @@
       "status": "imported"
     },
     "glossary:r_77f78c4cac06681f": {
-      "text": "Shambro",
-      "status": "imported"
+      "text": "Shamblo",
+      "status": "translated"
     },
     "glossary:r_7bc1f9221e0fcc30": {
       "text": "Juaggu",

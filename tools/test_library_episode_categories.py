@@ -9,8 +9,24 @@ import eboot
 import episode_heading_hooks as episode
 import library_list_labels as library
 import trdata
+from intermission_layout import ink
 
 class Categories(unittest.TestCase):
+    def test_character_face_hint_fits_ps3_and_keeps_native_controls(self):
+        root=Path('work/build_0.6.18_english_20260923_r2')
+        m=json.loads((root/'pairs.json').read_text())
+        w={int(k):v for k,v in json.loads((root/'widths.json').read_text()).items()}
+        c=CPK('work/orig/AIDDATAPACK.CPK');b=c.read(next(f for f in c.files if f['id']==0))
+        new=library.apply(b,m,w,b)
+        trdata.use_glossary('analysis/glossary.json');hooks=eboot.load_ui_hook()
+        self.assertEqual(hooks['：表情'],'：Face')
+        self.assertEqual(hooks['：台詞'],'：Lines')
+        r=0xa5434;left=640+struct.unpack_from('>f',b,r+4)[0]*640
+        self.assertGreater(left+ink('：Expression',m,w,21),1280)
+        self.assertLessEqual(left+ink(hooks['：表情'],m,w,21),1264)
+        for off in library.HINTS:
+            self.assertEqual(new[off:off+32],b[off:off+32])
+
     def test_episode_inventory_and_composed_heading(self):
         titles,records=episode.catalog();hooks=episode.hooks()
         self.assertEqual(len(titles),159)

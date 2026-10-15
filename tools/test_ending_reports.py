@@ -9,6 +9,7 @@ import build_project
 import eboot
 import ending_cast
 import ending_teaser
+import ending_cards
 from cpk import CPK
 import localization
 import terms
@@ -77,6 +78,19 @@ class EndingReports(unittest.TestCase):
         for mid, spelling in audit.items():
             self.assertEqual(cat.text(mid), spelling, mid)
 
+    def test_credit_keys_preserve_duplicate_cp932_encodings(self):
+        keys = ending_cast.source_keys()
+        affected = [(off - 20) // ending_cast.STRIDE
+                    for off, jp in ending_cast.rows()
+                    if keys[jp] != jp.encode('cp932')]
+        self.assertEqual(affected, [106, 264])
+        by_row = {(off - 20) // ending_cast.STRIDE: jp
+                  for off, jp in ending_cast.rows()}
+        self.assertIn(bytes.fromhex('fbfc'), keys[by_row[106]])
+        self.assertIn(bytes.fromhex('faba'), keys[by_row[264]])
+        self.assertEqual(ending_cast.hooks()[by_row[106]], 'Noriko Takaya / Noriko Hidaka')
+        self.assertEqual(ending_cast.hooks()[by_row[264]], 'Kanji Suzumori / Yoshinori Sonobe')
+
     def test_relocated_cast_hook_table(self):
         original = Path('work/EBOOT_dec.elf').read_bytes()
         glossary = json.loads(Path('analysis/glossary.json').read_text(encoding='utf-8'))
@@ -109,6 +123,7 @@ class EndingReports(unittest.TestCase):
                 bytes(eboot._cstr(blob, eboot._off(segs, value & 0x3fffffff))))
             pos += 8
         ending_cast.check_hooks(entries, self.mapping, self.widths)
+        ending_cast.check_production(original,blob,self.mapping,self.widths)
 
     def test_teaser_source_quads_and_edit_isolation(self):
         cpk = CPK('work/orig/EFFPS3.CPK')
@@ -119,6 +134,19 @@ class EndingReports(unittest.TestCase):
         self.assertNotEqual(original, built)
         with self.assertRaises(AssertionError):
             ending_teaser.apply(built, font)
+
+    def test_remaining_teaser_cards_and_wrong_source_rejection(self):
+        cpk = CPK('work/orig/EFFPS3.CPK')
+        font = 'E:/RPCS3/dev_flash/data/font/SCE-PS3-RD-B-LATIN.TTF'
+        self.assertEqual(set(ending_cards.SOURCES), {325,327,328})
+        self.assertEqual(sum(map(len,ending_cards.BLOCKS.values())),14)
+        for ident in ending_cards.SOURCES:
+            with self.subTest(member=ident):
+                original=cpk.read(next(f for f in cpk.files if f['id']==ident))
+                built=ending_cards.apply(original,font,ident)
+                ending_cards.verify(original,built,font,ident)
+                with self.assertRaises(AssertionError):
+                    ending_cards.apply(built,font,ident)
 
 
 if __name__ == '__main__':

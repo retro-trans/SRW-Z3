@@ -47,6 +47,34 @@ def require(ok, why):
     if not ok: raise ValueError(why)
 
 
+def stage_records(raw, group):
+    """Preserve legacy identities except the reviewed Ray header correction.
+
+    luarec's multiline header search can choose the preceding short line's
+    speaker. Changing that parser globally would invalidate historical IDs.
+    This single native-byte-pinned repair reads Ray's immediate header instead.
+    """
+    text = raw.decode('cp932')
+    records = luarec.records(text)
+    if group != 'stage0078_03':
+        return records
+    require(digest(raw) == '0bde59a5b6b101a2dfd04baf4042c7b4d8fbe8f63865be58f969b75d2c849587',
+            'Reviewed stage78 native source changed')
+    targets = [(index, row) for index, row in enumerate(records)
+               if (row['event'], row['n']) == ('t_10', 41)]
+    require(len(targets) == 1, 'Reviewed Ray record missing or ambiguous')
+    index, row = targets[0]
+    require(row['pid'] == 'pid_SINZI' and row['sha'] == 'a69e084eb9'
+            and row['jp'].replace('\r\n', '\n') == 'レイ\n「呼んだか、シンジ？」',
+            'Reviewed Ray legacy identity changed')
+    block = list(luarec.BLOCK.finditer(text))[index]
+    require(re.search(r'\{WPos_B,\s*0,\s*FDMode_Normal,\s*pid_RAYM,\s*\Z',
+                      text[max(0, block.start()-120):block.start()]) is not None,
+            'Reviewed Ray immediate native header differs')
+    row['pid'] = 'pid_RAYM'
+    return records
+
+
 def wrap(text, widths, limit=960):
     """Reflow at spaces, never shorten text or break a keyword-link span."""
     out=[]
@@ -260,7 +288,7 @@ class Port:
                 row=dict(group=group,archive=relative,member=member['id'],source_sha256=digest(raw),
                          status='blocked',issues=[])
                 try:
-                    records=match_records(trdata.shared_records(group),luarec.records(raw.decode('cp932')))
+                    records=match_records(trdata.shared_records(group),stage_records(raw,group))
                     row['source_matched']=len(records)
                     rendered=[]
                     for index,record in enumerate(records):
@@ -325,6 +353,13 @@ class Port:
     def suspend(self):
         relative='DATA/STAGE/STG0700.cpk';cpk=self.cpk(relative)
         raw=cpk.read(next(e for e in cpk.files if e['id']==1))
+        # STG0700 member 1 is an ordinary manifest stage now (stage0700_01,
+        # the full post-save scenes), as on PS3; the stages port emits it and
+        # this 16-record partial patch would only duplicate that member.
+        configuration=runpy.run_path(str(ROOT/'platforms/ps3/manifest.py'))['STAGES']
+        if any(Path(m['trans']).stem=='stage0700_01' for s in configuration for m in s['members']):
+            return dict(status='superseded_by_stage',archive=relative,member=1,group='stage0700_01',
+                        source_sha256=digest(raw))
         translations=trdata.shared_records('suspend_scene')+trdata.shared_records('suspend_scene_dancouga')
         patched,total,count=patch_subset(raw,translations,self.mapping,self.widths)
         self.emit(relative,1,patched)
@@ -332,7 +367,8 @@ class Port:
                     source_records=total,translated=count,remaining=total-count,
                     unrelated_bytes_unchanged=True,source_sha256=digest(raw),patched_sha256=digest(patched))
 
-    def gameplay_terms(self):
+    def gameplay_plan(self):
+        """Shared in-memory plan for RPW output and its draw-time name keys."""
         relative='CommonData/MtData/rpw_data.cpk'
         cpk=self.cpk(relative,'work/lib/RPW_DATA.CPK');raw=cpk.read(cpk.files[0])
         names={}
@@ -348,11 +384,21 @@ class Port:
         overrides.update(rpw.name_overrides(raw,self.glossary['terms']))
         overrides.update(rpw.spirit_name_overrides(raw,self.english('spirits')))
         over={k:encoded(v,self.mapping) for k,v in overrides.items()}
+        return raw,swap,over,unresolved
+
+    def gameplay_terms(self):
+        relative='CommonData/MtData/rpw_data.cpk'
+        cpk=self.cpk(relative,'work/lib/RPW_DATA.CPK')
+        raw,swap,over,unresolved=self.gameplay_plan()
+        import battle_names
+        deferred=battle_names.bindings(raw,swap,over)
+        over.update({r['slot']:r['alias'] for r in deferred})
         new,appended=rpw.build_grown(raw,swap,over)
         checked=verify_rpw(raw,new,swap,over)
         self.emit(relative,cpk.files[0]['id'],new)
         return dict(archive=relative,source_equals_ps3=True,status='loose_member_verified',
-                    translated_strings=len(swap),original_strings=len(js),overrides=len(over),
+                    translated_strings=len(swap),original_strings=len(rpw.jstrings(raw)),overrides=len(over),
+                    deferred_battle_names=len(deferred),
                     appended=appended,verified_pointer_targets=checked,
                     unresolved_name_records=unresolved,patched_sha256=digest(new),
                     protected='boost-p description columns 3..8 unchanged; no memory-unsafe description replacements')

@@ -2,7 +2,22 @@
   "schema": 1,
   "language": "en",
   "messages": {
+    "ui.ending_teaser:production": {"text": "Produced by Bandai Namco Games Inc.", "status": "translated"},
     "ui.ending_teaser:planets": {"text": "The blue planet and\nthe green planet...", "status": "translated"},
-    "ui.ending_teaser:fate": {"text": "What fate awaits\nthe two Earths?", "status": "translated"}
+    "ui.ending_teaser:fate": {"text": "What fate awaits\nthe two Earths?", "status": "translated"},
+    "ui.ending_teaser:preview": {"text": "Preview", "status": "translated"},
+    "ui.ending_teaser:prison": {"text": "The prison of time, destroyed.", "status": "translated"},
+    "ui.ending_teaser:emerges": {"text": "There emerges...", "status": "translated"},
+    "ui.ending_teaser:another_earth": {"text": "another Earth.", "status": "translated"},
+    "ui.ending_teaser:saga": {"text": "The Super Robot Wars Z Saga", "status": "translated"},
+    "ui.ending_teaser:final_chapter": {"text": "The Final Chapter", "status": "translated"},
+    "ui.ending_teaser:enemy": {"text": "The multiverse's greatest,\nmost powerful enemy...", "status": "translated"},
+    "ui.ending_teaser:identity": {"text": "What is its true identity?", "status": "translated"},
+    "ui.ending_teaser:beyond": {"text": "Beyond Time Prison\nlies Heaven Prison...", "status": "translated"},
+    "ui.ending_teaser:doors": {"text": "Now, its doors open.", "status": "translated"},
+    "ui.ending_teaser:title": {"text": "Super Robot Wars Z3", "status": "translated"},
+    "ui.ending_teaser:subtitle": {"text": "Heaven Prison Chapter", "status": "translated"},
+    "ui.ending_teaser:myth": {"text": "At the end of the myth...", "status": "translated"},
+    "ui.ending_teaser:humanity": {"text": "what will humanity see?", "status": "translated"}
   }
 }

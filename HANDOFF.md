@@ -1,5 +1,521 @@
 # Handoff
 
+**2026-10-15 v0.9.2 release preparation IN PROGRESS:** user requested both
+platforms and public patch-only publication. PS3 strict dry-run passed:143
+containers,62772 records,693 paths. Vita dry-run blocked in stages; diagnostic
+report is being prepared under work/vita/release_0.9.2_stage_preflight.json.
+Do not bypass it or reuse test18. New numeric-label support and pinned
+tools/prepare_vita_release.py support current-source preparation, not publication.
+User approved sibling Retro Trans catalog validator update and its source push;
+260 tests pass (4 platform skips), including14 catalog tests. Existing game
+downloads/routes remain untouched. Full builds/publication gates not complete.
+
+**2026-10-15 combination + six teaser screenshots SOURCE COVERAGE, UNBUILT:**
+Added3 ui_utf8 strings for combination confirmation (start, shared no-return
+warning, question). tools/combine_prompt.py pins native PS3 strings/pointers
+and verifies rendered text/widths; wired into eboot source guard and issue gate.
+Vita exact UTF-8 keys independently found at0x81259aac/0x81259a44/0x81259ac8;
+existing shared group includes them. No form-change or Yes/No logic changes.
+Six teaser screenshots match existing10 captions / members325,327,328;
+English and both source adapters already present, still awaiting build/runtime.
+Local beyond-source transcription corrected 待つのは -> 待つは from screenshots,
+no English change. New test_combine_prompt.py; review evidence under
+work/mqm/oct15-combine-teaser-*. No build/install/release/publication.
+Independent review/challenge/postfix cover13 targets/23 examined rows and all7
+screenshots; no established linguistic defect. PS3 teaser14-block and Vita
+16-block isolation/source-guard tests pass. Both-platform runtime untested.
+All4 combination tests pass after ui_utf8 compatibility sync (one changed
+view), including actual loader/relocation. Six focused tests pass in total.
+Catalog/all543 compatibility views and whitespace checks pass.
+
+**2026-10-15 four screenshot reports SOURCE FIXES, UNBUILT:** five dialogue
+rows changed. stage0094_03 Advent loses article and clarifies plural 彼等 as
+"He and his companions..." per user follow-up; Banagher "drop Fifth Luna".
+Two Recoa strays in stage0096_04/stage0055_04 use new Reccoa/Reccoa Londe
+glossary tokens (local source definitions and legacy bindings updated).
+Shiro stage0096_03:r_47ddabb7b60131c2 now "Big Bro!!". No global pronoun,
+article or Aniki replacement. BASE_RULES protects Reccoa spelling.
+Independent review/challenge cover5 targets, not all1478 frozen rows;
+work/mqm/oct15-* preserves before/report/postfix evidence and uncertainty.
+Four tools/test_oct15_dialogue_reports.py tests pass (native text, names,
+meaning, structure and PS3 widths). No build/install/release/publication;
+Vita rendering and both-platform runtime remain untested.
+Five compatibility views synchronized; affected-stage name check0. Fresh
+postfix evidence reassesses5 targets/38 context rows without a remaining
+established target defect; prior contextual uncertainties remain recorded.
+Catalog and all543 compatibility views pass with zero issues.
+
+**2026-10-13 Qan[T] SOURCE FIX / Zero REVIEW, UNBUILT:** six Quanta strays
+corrected via new glossary:qant_short (クアンタ -> Qan[T]). Sixteen literal
+stage/voice mentions now use short/full tokens; full00 Qan[T], Library and
+Quantum Burst unchanged. BASE_RULES protects spelling; no gameplay edits.
+Zero stage0087_04:r_124591cb154fae64 / stage0091_04:r_d441e6cc908ac01b
+retained after independent review/challenge of native Japanese and both full
+scenes: "It" is Black Wisdom, existing across all parallel worlds beyond
+dimensional boundaries. Literal wording is not an established mistranslation;
+cropped screenshot does not prove clipping. Private work/mqm/qant-zero-*.
+Four test_qant_zero_reports regressions pass, including14 stage lines' widths,
+structure and bracket encoding; native scripts verified. Name checker0.
+Seven compatibility views synced; no build/install/release or runtime claim.
+
+**2026-10-13 COMPLETE weapon-effect help category SOURCE FIXES, UNBUILT:**
+User requested all text in same category. Native table refs0x858bf8..0x858c1c
+has10 effect descriptions; added9 missing ui_utf8:*_effect_help entries,
+preserving existing Disabled and all10 translated effect names. Adjacent
+Unit/icon explanations are not part of this weapon-effect category.
+SP10, Mobility30/1turn, Focus5, Armor200/1turn, six pilot stats halved/1turn,
+EN30, Sight30/1turn, Barrier Pierce, Ignore Size are faithfully covered;
+zero-damage exceptions retained, no invented expiry for SP/Focus/EN reductions.
+weapon_effect_labels.HELP_BINDINGS pins all10 native identities; source and
+future-build checks now cover every body. Eight category tests pass including
+in-memory text isolation/widths and independent native Vita matches.
+Shared catalog and one ui_utf8 compatibility view; no build/install/release.
+Review evidence work/mqm/weapon-help-*; runtime rendering unverified.
+Fresh review + independent challenge cover10/10 category bodies with no
+linguistic defect found; keep turn-boundary/runtime uncertainties. Catalog,
+all543 compatibility views and whitespace checks pass.
+
+**2026-10-13 Disabled weapon-effect help SOURCE FIX, UNBUILT:** screenshot
+Data Help - Weapon had a translated Disabled label but uncataloged UTF-8 body.
+Added ui_utf8:disabled_effect_help; PS3 source VA0x7204e0 / ref0x858c14,
+Vita exact native text0x81284b14 (shared UI group, no copied PS3 addresses).
+English retains pilot scope, all4 disabled actions,1 turn and barrier/etc
+zero-damage exception. Uses existing UTF-8 relocation path; no combat changes.
+weapon_effect_labels now gates source/pointer identity, built text and font
+fit. Four focused test_disabled_effect_help tests pass; conservative28px
+max956.375/963,3 lines. In-memory relocation preserves original source and
+all unrelated original bytes. One compatibility view changed (ui_utf8).
+Private review packet work/mqm/disabled-help-*; no runtime validation,
+full build/install/release/publication. Vita match is eligibility, not proof
+of installed hook output.
+Translator self-check + independent1-row challenge pass; report preserved.
+Catalog/543 compatibility views and whitespace checks pass.
+
+**2026-10-13 Aquarion / Minmay SOURCE FIXES, UNBUILT:** shared glossary now
+uses Shadow Angel (plural prose Shadow Angels), Toma and user-confirmed Pollon.
+All12 literal Polon occurrences tokenized after source identity checks;
+Gadlight stage0083_04:r_79c90de32a79212d uses Quarreling Twins. Preserve
+Suzune's generic stage0097 simile; title allusion remains an uncertainty.
+Sheryl stage0085a:r_ffe0fca26da5cd38 / stage0089a:r_0c18da7b3a37825d use
+"You're quite the Lynn Minmay..." with links: deliberate Kagura comparison.
+Native KW members6/7 restored as source with raw-member hashes. Toma's three
+unsupported she references replaced with name. Crea two branches now appose
+"the Shadow Angel, Toma" as one creator; Advent three variants gain article.
+Meaning review/challenge five initial + five supplementary targets, not all
+2159 frozen rows. Private evidence work/mqm/aquarion-minmay-*; fresh postfix
+snapshot preserved. Six tests in tools/test_aquarion_minmay_reports.py pass,
+including native sources and56 affected stage-term PS3 font/structure checks.
+Name check zero; catalog/543 compatibility views pass,16 synchronized.
+Postfix evidence freshly rechecks13 targets with context; no remaining
+established target defect, with simile/gender/tone uncertainties retained.
+No build/install/publication; Vita rendering and both-platform runtime untested.
+Official identity: https://aquarion.info/chara_mecha/shadow/chara01.html .
+
+**2026-10-13 screenshot dialogue SOURCE FIXES, UNBUILT:** stage0078_03
+r_de3cc1f733dcb073 replaces unexplained Ore with "That tough-guy talk doesn't
+suit you one bit!"; r_9f17991d2b19374c uses $$レイ#168$$ (Ray Lovelock).
+Raw work/lua78/STG0078_00003.lua t_10 header confirms pid_RAYM; repaired local
+definition pid/token, preserving Japanese/IDs. Shinji's preceding Rei#333 call
+and Ray's spoken reply unchanged. Two independent passes assess9 target rows.
+Both stage0083 Watta "Nice to meet me too!" rows retained: intentional passive
+greeting joke, not a proven error; smooth alternative rejected as preference.
+Private evidence under work/mqm/screenshots-20261013-*; no whole-game rating.
+Image1 confirmed PS3: 合体攻撃 = existing ui_hook:r_faae935cca0edc72 Combo Attack.
+User explicitly deferred identification until full screenshot arrives. Native
+AID widget B1454 contains exact source; atlas0 also has separate 合体 word, but
+no rendering cause established. No speculative graphics fix. New regression:
+tools/test_oct13_dialogue_reports.py. No build/install/publication.
+Validation: four focused tests, stage78 structure/widths, names, catalog/543views
+and whitespace checks pass. Exactly2 canonical text rows changed against frozen
+scope; only stage0078_03 compatibility output changed. Postfix snapshot and
+screenshots-20261013-postfix-evidence.json recheck9 targets with context/native
+Ray header. No runtime claim. Review also flags unrelated stale glossary #333
+source-series metadata (Macross7 despite correct Rei note); not used as identity
+evidence and not changed in this scoped fix.
+
+**2026-10-10 Shamblo SOURCE FIX, UNBUILT:** user correction シャンブロ is
+Shamblo, not Shambro. Updated 21 source-verified canonical entries: glossary,
+Library rt_080 name and 19 battle subtitles in voice084/085/171. Existing
+mission tokens fix Episode48 victory/defeat labels without changing objectives
+or gameplay. Shared PS3/Vita text; voice171/172 unit metadata now binds glossary.
+Historical notes preserved. BASE_RULES protects spelling; new mission regression
+checks objective expansion, names, metadata and canonical old-spelling absence.
+No build/install/publication; running game and release artifacts unchanged.
+Validation: two focused tests pass, including 2119 mission variants across144
+archives; catalog/543 views and whitespace checks pass. Six views synchronized.
+
+**2026-10-10 Go / deployment-status SOURCE FIXES, UNBUILT:** user confirms
+Getter Armageddon 號 spelling Go. Changed23 source-verified explicit entries
+(glossary, two Library name mappings,20 battle subtitles); no remaining Gou
+whole-word spelling in canonical English. Existing $$號$$ references inherit
+new spelling. Voice210 pilot metadata now binds glossary rather than stale
+literal; BASE_RULES protects user choice. Preserve all other names/ordinary go.
+出撃不可 is a split native atlas label, not a missing runtime string. Shared
+ui.trader_art:deployment_status is "Deploy N/A", preserving each reused cell's
+meaning. trader_art adds texture0 rectangles(296,88,72,40)/(368,88,72,40), pinned
+original PS3 pixel hashes, outline and natural glyph heights for both words.
+Existing Vita menu_followup_art consumes these shared cells with native P8
+palette conversion; no PS3 texture bytes copied. Source quads0x4b5f8/0x4b648
+checked independently on both platforms. No UI/UV/gameplay fields changed.
+Focused wording consultation supports Deploy N/A under native split constraint;
+N/A can mean not applicable, retained as minor wording qualification. New test
+tools/test_go_sortie.py checks spelling and native PS3/Vita source/art isolation.
+Offline preview at work/reports/go_sortie_20261010/deployment_native_quads.png.
+No build/install/version/publication; live retest remains pending.
+Five focused tests pass (Go/sortie3, Vita menu followup2); catalog/543 views
+and whitespace checks pass. Five generated views changed: pt_160,rt_120,
+voice207,voice210,glossary. Final outlined native-quad preview inspected.
+
+**2026-10-10 Player Phase / Quent Sensor SOURCE FIXES, UNBUILT:** shared
+mission_conditions_all:r_bd8bf2ce839f1ef4 spells out Player Phase (formerly PP).
+Final wording: "Player Phase 2 turns after the Mycenaean God appears."
+Initial "Reach Player Phase..." was895.125px and failed; final numbered line
+is802.375px/850 with both platform metrics. Revised review/challenge/postfix
+evidence uses v2 suffix; preserve initial failed proposal's frozen evidence.
+Japanese: ミケーネ神登場から２ターン後の味方フェイズを迎える。
+No turn-count/gameplay change. One-row independent review/challenge and fresh
+postfix evidence: work/mqm/episode44-pp-*; not whole-catalog certification.
+PS3 build_project.load_labels now uses trdata._load and trdata._ex instead of
+raw JSON values, resolving $$クエント$$ Sensor before RPW encodability filtering
+and EBOOT hook encoding. Glossary must be initialized, fail closed if absent.
+Vita Port.gameplay_plan already expands the same canonical text. Native RPW
+index1101, boost-p record7 columns1/2 both plan Quent Sensor. Local test18's
+member0 has translated bytes at index4918 for both slots, not Japanese; the
+report was subsequently confirmed by the user as PS3, matching the fixed
+loader bug; not a confirmed Vita report. Added test_quent_sensor (3), mission condition
+and Vita parity regressions. Protected boost-p description columns3..8 unchanged.
+No full build/install/version/publication. Retest both screenshots after an
+explicitly authorized build; existing game and release artifacts unchanged.
+Validation: all16 focused tests pass (3 Quent Sensor,12 mission,1 combined
+Vita parity lookup). Mission audit covers2119 source variants/144 archives;
+6581 PS3 hook entries fit,25324 bytes remain in tested extension. Catalog and
+543 views pass; no generated-view content changes (mission is direct-catalog).
+Final postfix linguistic review passed. No live rendering verified.
+
+**2026-10-10 contextual Ashura review SOURCE FIX, UNBUILT:** no blanket pronoun
+replacement. Tanaka's he/his screenshot is acceptable and unchanged. Library
+DSC2 `r_eabd4c855c146340` now attributes the remembered loss of body halves to
+Tristan and Isolde individually; surrounding generic Ashura pronouns stay.
+Independent challenge rejected an unnecessary opening-biography rewrite.
+Both existing Ashura definitions in library.pt_200 now carry native Japanese
+from MTZKN_PT.CPK member214 with source hash, preserving stable IDs. Definitions
+remain local-only. BASE_RULES records the user policy; test_ashura_context.py
+guards native sources and singular/plural distinctions. Private frozen review
+and challenge evidence is under work/mqm/ashura-*-20261010-v1; library postfix
+review passed, retaining the unrelated 生身 / Even unarmed nuance as uncertainty.
+No build, installation, version change or publication. Shared source only.
+Dialogue first/challenge passes assess261 targeted rows (236 named+25 nearby),
+with611/633 unique rows examined for context respectively; 22 stage groups,
+34 reviewed batches. Four stage0018_04 corrections accepted and applied:
+r_d1ec2522c87c361d, r_3bc7834a5bf3ee76, r_366814efdc8b5800,
+r_9be1a4c10bb62515. Only neutral it references -> he/him; question-tag and
+couple plurals untouched. Three appearance/contempt usages remain uncertain.
+No Isolde-only she change supported. Reports remain provisional, not whole-game
+certification. Four tests, stage18 widths/structure, names, catalog/543 views
+and CRLF-aware diff checks pass. Exactly five translation rows changed against
+frozen review scope, preserving every glossary token. Compatibility sync changed
+only library/pt_200 and stage0018_04. Private evidence is not for publication.
+Fresh postfix packets: ashura-library-postfix-20261010-v1 and
+ashura-stage18-postfix-20261010-v1. Separate evidence JSONs in work/mqm
+confirm both biographies and 34 scene rows re-read (10 focused stage rows
+assessed), no further pronoun findings; uncertainties retained, no new score.
+
+**2026-10-10 Custom Bonus / Expression screenshots SOURCE FIXES, UNBUILT:**
+Vita `report_layout.py` now aligns native AAA34/AAA54 Custom Bonus sentence
+and yellow prefix at the original Japanese sentence's left edge, clears both
+center flags, preserves colors/styles/baseline and everything else. Existing
+parity hook supplies Genion's "Move +1, gains EN Regen (S)." effect.
+Shared `ui_hook:r_19631c3492e99773` changes Expression -> Face for BOTH PS3
+and Vita, fitting native right-side A5434 hint without moving either button.
+Face/Lines native style/safe-right-edge guards added in Vita report adapter
+and PS3 library_list_labels.check (already invoked by build/verification).
+Regression coverage added in test_vita_report_batch and
+test_library_episode_categories. No build, install or publication authorized.
+All 42 focused tests pass: Vita report batch (9), Vita screenshots (21),
+PS3 Library categories (4), PS3 Team/Custom Bonus (8). Catalog validation and
+all 543 compatibility views pass; only ui_hook compatibility output changed.
+CRLF-aware diff whitespace check passes (locale retains original line endings).
+
+**2026-10-10 six Vita screenshots SOURCE FIXES, UNBUILT:** `report_layout.py`
+centers the two Ally/Enemy split states (native A8DF4..A8E54, both style1/28px,
+color nibble preserved), reuses PS3 compact Voice wording around separate Play
+controls, left-anchors selected settings themes A61D4/A6234, and centers both
+Weapon Info titles A0674/BA094 at x400. No gameplay/selection edits.
+
+`battle_names.py` defers 73 oversized RPW pilot-nw column0 nicknames via stable
+8-byte per-record aliases; `ui_text.py` expands at drawing only. Full/status
+names and other RPW columns stay unchanged. Native Vita 31-byte clear at
+8107ABDE, three unbounded copies AE48/AFF2/B0C0 (8107xxxx), and adjacency
+F94/FB3 are independently guarded. No new executable stub/reservation needed.
+`Port.gameplay_plan()` is shared by RPW output and lookup generation; full
+planner checks matching deferred counts. Custom names outside RPW are not
+covered by this source adapter. Test exercises all three native copy calls,
+dialogue overwrite and a 31-byte snapshot, then actual English draw expansion.
+
+Support Defend/Assist Attack raster labels and Tactical Combo MAX / D-Extractor S
+report (original and mixed encoded keys) already work in pending parity source;
+do not duplicate translations. New `test_vita_report_batch.py` covers all six
+reports. No complete build, install, version, commit or publication; retest
+these exact screenshots after the next explicitly requested Vita build.
+All 67 focused tests pass: report_batch (7), screenshot_fixes (21), ui_text
+(17), categories (11), vwf_zip (5), parity (6). `git diff --check` passes.
+
+**2026-10-10 Vita Search tabs FIXED IN SOURCE, UNBUILT:** user screenshots show
+inactive Spirit/Skills shifted while highlighted labels center correctly.
+`ui_layout.py` clears only +23 bit0 on records0xA87F4/0xA8814 (0x7f ->0x7e).
+Verified native ASSF setup0x8101bd12 uses this bit for alternate font mode;
+native center0x81007982 bypasses the Latin width hook in that mode. Other
+seven tab records already use normal mode. Coordinates, colors, alignment,
+captions, other flags and neighboring filters are preserved. No executable
+hook edits. Regression uses actual native font setup/centering/glyph drawing
+for all9 native CP932 records and three style widths, reproduces old offsets;
+pending live verification. UTF-8 variants are not these ASSF source keys.
+All43 tests pass: `test_vita_screenshot_fixes` (21), `test_vita_ui_text` (17),
+`test_vita_date_centering` (5). `git diff --check` passes.
+Do not build/install/publish automatically; existing test18 artifacts unchanged.
+
+**2026-10-10 PS3-to-Vita parity SOURCE PASS, UNBUILT:** user asked to inspect
+incoming untranslated Vita screenshots, check PS3 first, then port PS3 work.
+Reviewed all50 PNGs in `work/incoming/untranslated.zip`; safe flat extraction is
+`work/incoming/vita_untranslated_20261010`. Do not rebuild/publish automatically.
+
+New adapters: `platforms/vita/ending_port.py` (646 staff rows/617 original-byte
+keys, all16 teaser blocks), `narration_parity.py` (13 rows/four later pages),
+`battle_art.py` (native Maximum Break/action textures), `demo_berserk_art.py`
+(all24 OP.cpk titles and native effvita307 Berserk). Source hashes, native
+palettes, pixel-edit masks and timing/metadata guards are independently checked;
+no PS3 executable/texture bytes copied. Shared asset registry now names these
+Vita adapters. Full planner registers new art categories but was NOT run.
+
+`ui_text.py` enrolls later shared PS3 groups; `parity_text.py` adds only native-
+proven complete strings/aligned lines, 180 mission messages, 106 composed Spirit
+targets/unlock reports, and source-bound legacy text pairs. Existing Vita keys
+and values are regression-compared against the old group set. Context-only
+fragments, conflicting keys and runtime formats remain guarded. `parity_widgets.py`
+uses native unique-slot aliases for split training captions/DEF and all10 Team
+Setup titles. Existing compact CQB/RNG glyphs already work in source and remain
+unchanged. `menu_followup_art.py` now covers27 word cells plus existing startup.
+
+Review evidence: `work/vita/parity_review_20261010/` contains focused tests,
+source-only UI audits and native before/after artwork previews. Initial combined
+test run exhausted Unicorn's translator buffer; tests were rerun per module.
+Final `ui-audit-verified.json`: 6,554 keys /726,814 table bytes, 2,334 additional
+parity keys including credits/mission/composed/narration lines. All prior3,810
+Vita keys retain wording. Discovery exclusions (342 not located,49 no source,
+26 scoped-only,26 conflicting) are per-catalog-row diagnostics, not confirmed
+counts of remaining untranslated screen lines. 162 tests across23 modules pass;
+`berserk-final-tests.log` separately retests transparent-black additive layers.
+Catalog validation and all543 compatibility views pass; no English edits made.
+All screenshots still require next-build retesting, especially emphasis overlays,
+compact UI placement, dynamic prompts/help and scenario summaries. Do not claim
+100% runtime parity or translate source-unmatched text without checking PS3.
+See `platforms/vita/COVERAGE.md` for the current coverage/qualification matrix.
+Installed games, existing test18 build/patch files, versions and releases are
+unchanged. No complete build, installation, commit, push, tag or publication.
+
+**2026-10-09 remaining ending Japanese FIXED IN SOURCE, UNBUILT:** seven user
+screenshots reveal uncovered teaser assets, two CP932 alias credit rows and
+the separate production label. `ending_cards.py` adds 14 English blocks for
+EFFPS3 members325/327/328; existing member326 keeps its two blocks. Source
+hash/quad/anchor guards, measured lettering and byte-isolation checks pass.
+Horizontal blocks preserve anchor presence/fades, not per-letter movement.
+Noriko/Hidaka row106 uses source fbfc versus Python eee0; Suzumori/Sonobe row264
+uses faba versus ed9e. These are the only two non-roundtripping CP932 rows.
+`ending_cast.source_keys()` now supplies actual raw keys to hooks and checks;
+English was already present. Production credit is native UTF-8 at EBOOT
+0x6d5a68, slot88, not part of the staff table; translated without relocation.
+Canonical `ui.ending_teaser` has17 messages (16 cards + production). Build and
+deployment gates cover new members. All16 focused ending/hardware/permission
+tests pass: work/ending_report_20261009/remaining_tests_final.log. Catalog and
+543 compatibility views pass; no view changes. Visually inspected14 text strips
+in remaining_english_cards.png; live animations/scrolling remain unverified.
+No new build/install/version/publication. Installed0.9.1 and ISO below do NOT
+contain these fixes. Await explicit build request; no Vita port implied.
+
+**2026-10-09 local PS3 hardware ISO 0.9.1 COMPLETE:** explicitly requested by
+the user; no publication authorized. Strict current-source build:
+`work/build_0.9.1_ps3_20261009` (full log with matching `.log` suffix).
+Localization compatibility and integrated build checks pass; 42 focused tests
+pass in `work/tests_0.9.1_ps3_20261009_r2.log` after correcting the initial test
+runner's import path. Source fingerprint remains
+`c73f12f8d40750ae3c32de990ffce2be20e2c73e341370a94506869b50a5028e`
+(1,219 inputs); no translation source edits. Build counter/title footer now 0.9.1.
+Hardware packaging dry-run/write used `--fresh-layout`, the method of the
+user-confirmed 0.6.15 baseline, not the unconfirmed preserved layout. Output:
+`work/ps3_hardware_0.9.1_fresh_20261009/SRW-Z3-English-0.9.1-hardware-test1.iso`,
+4,766,760,960 bytes, SHA256
+`e74e59b552041ae9bee101f7e269c20f4d2ac0f019a20f02939780a5b908addf`.
+All 554 files verified in both trees; guarded two-LOAD and 304 branch/1,142
+instruction permission checks pass. Wrapped SELF remains SHA256
+`4f1fede0b38e34991ffbe3c1f2e4b701a79d6fa42a6e091957165549191bed22`.
+Installed this package's `snapshot/` to `game/` after dry-run with RPCS3 closed;
+all 220 deployed hashes and all 32 protected saves verified. Backup and install
+receipt: `work/install_backups/0.9.1_20261009_180028`. Package audit's
+`installed: false` is immutable packaging-time state; separate installer receipt
+records deployment. Exact-build PS3/RPCS3 runtime still untested. ISO is unsplit
+and over FAT32's limit; use the existing modified-console setup and transfer to
+`/dev_hdd0/PS3ISO/`. Older outputs preserved; no publication or source push.
+
+**2026-10-09 ZIP-only migration COMPLETE:** user requested removing app
+0.5.2 and fixing 0.5.3's remaining bare-asset checks, then explicitly approved
+withdrawing all 153 individual Vita assets AFTER the new app is verified.
+Removed only app 0.5.2 release/three assets; retained its source tag and verified
+local recovery copies plus release metadata under sibling .integration/.
+Preparing immutable app 0.5.4, not overwriting 0.5.3. New app ignores bare
+release listings when ZIP exists; catalog accepts complete ZIP-only bundles
+and records minimum app0.5.4. Full188 tests/one opt-in skipped pass; real public
+ZIP with bare listings hidden reproduces154 payloads. Windows check37912704001
+and pre-removal catalog37912804851/360960b pass. Tagv0.5.4=8edfb2e published
+09:44:59 UTC after release37913041790 passed all gates. Actual public app
+downloads/startup/update verified. Removed153 bare assets, preserving all seven
+remaining asset IDs/sizes/hashes and game tag. Post-removal public PKG/work.bin
+flow verifies154 payloads and preserves inputs; catalog37913522760 and old PS3
+cached refresh/parser checks pass. Public game README-only69067342 and release
+instructions require0.5.4. App0.5.3 notes have a migration warning, not new binaries.
+Keep both PS3 patches, all protocol metadata, ZIP/profile bytes and game tag.
+Old0.5.2/0.5.3 online Vita clients must update (explicitly approved migration).
+Do not remove app0.5.3. Local recovery ZIP and withdrawal metadata are retained.
+See sibling docs/releases/v0.5.4-validation.md and .integration/vita-zip-054/.
+
+**2026-10-09 single Vita ZIP / Retro Trans 0.5.3 publication COMPLETE:**
+User explicitly requested the ZIP, then updating the release and Retro Trans.
+Published `SRW-Z3-v0.9.0-Vita-patches.zip` (15,141,769 bytes; SHA256
+3427f86b1e0647a74a877564399d63a175c446994e9b4b2ef898f22badfced0f).
+All 159 prior game-release assets retain IDs/sizes/hashes; no bare deltas removed,
+so 0.5.2 clients remain supported. ZIP has only existing deltas and reviewed
+metadata. No game build, licenses or private game source published. Sibling
+0.5.3 accepts local ZIPs and prefers the ZIP online; 186 tests (one opt-in online
+skipped) pass. Full actual-public-ZIP PKG/work.bin test reproduces all 154
+payloads, preserves inputs and cleans temporary installation. First probe safely
+refused low disk space on E:, successful output uses C: Temp. Catalog workflow
+37910512885/commit3ea470d passes; old 0.5.1/0.5.2 cached refresh/parsers and
+PS3 routes unchanged; actual 0.5.2 Vita reader accepts old extras. Windows CI,
+local standalone health and packaged next-launch update pass. App tag v0.5.3
+is d83c504. Published at 09:25:02 UTC after release run37910890752 passed all
+gates. Actual public EXE/ZIP/UPDATE hashes, downloaded health and isolated
+0.5.2-to-0.5.3 update staging pass. Public game README-only commit918e07f9 and
+existing v0.9.0 release notes now explain single-ZIP download/selection and link
+the work.bin guide. No new game build/install or private source push. See sibling
+docs/releases/v0.5.3-validation.md and .integration/vita-zip-053/ for evidence.
+
+**2026-10-09 PKG -> rePatch and Retro Trans 0.5.2 COMPLETE:** sibling tools now
+accepts original PKG + matching NoNpDrm work.bin. Uses the official unmodified
+Vita3K download in an isolated portable temporary directory; the custom PFS
+helper is not redistributed. Full end-to-end validation matches all 154 test18
+payloads, preserves inputs and cleans temporary installation. Evidence:
+C:/Users/Binh/AppData/Local/Temp/RetroTrans-rePatch-PKG-verified-20261009/PKG-VALIDATION.json.
+181 app tests run: 180 pass, one opt-in online skipped. User explicitly
+approved publishing bare Vita deltas and metadata (including sanitized fixed
+executable permission fields with shared-secret fields zeroed) to v0.9.0.
+No raw license/auth/game files may be uploaded. Published 153 bare deltas and
+VITA-REPATCH.json to v0.9.0, preserving five PS3 asset IDs/hashes and game tag.
+Actual public downloads reproduce all 154 target hashes. Public README-only
+commit a22db2ae and release notes explain the complete workflow. Catalog run
+37907498783/commit61aadb6 passes; pre-Vita/pre-0.9.0 cached refreshes and prior
+v0.5.1 parser preserve original/.21/.22/.23/.24/.25 PS3 routes. No cache reset.
+App v0.5.2 published 2026-10-09T08:55:32Z at
+https://github.com/retro-trans/retro-trans-tools/releases/tag/v0.5.2 from7a0039f;
+release run37907763867 passed all tests/build/health/update gates. Actual public
+EXE/ZIP/UPDATE hashes and downloaded EXE health/public update staging pass.
+EXE13646456bytes SHA256 a15e99fce8eef3012e81186444aeaa2c403183220be885c2181cba610e19594c.
+Details: docs/validation/vita-retro-trans-0.9.0.md and sibling
+docs/releases/v0.5.2-validation.md. This supersedes the held/folder-only status
+below. Original standalone probes were retained after cleanup was
+denied; no user files deleted. Physical runtime and Vita3K PKG patch remain
+unverified/unimplemented respectively. No new game build or private source push.
+
+**2026-10-09 Retro Trans app release requested, HELD:** user asked to update
+and release the sibling app after confirming PKG + work.bin -> rePatch flow.
+That flow is still NOT implemented. Reviewed the working local offline PFS
+helper as a potential engine, but redistribution permission is unverified:
+Vita3K/psvpfsparser has no license declaration in its pinned tree/API, nor did
+review find one in upstream motoharu-gosuto/psvpfstools. Public availability
+alone is not a license grant. Do not bundle that helper as a release dependency
+without resolving this or selecting a distributable alternative. No files or
+licenses were uploaded, no version/tag/push/release created. Sibling checkout
+was fast-forwarded from 491df9b to 33718ba (catalog-only upstream updates),
+preserving local Vita changes. Need user direction whether to release the
+already-tested decrypted-folder workflow now or hold for PKG workflow.
+
+**2026-10-09 Retro Trans rePatch integration LOCAL:** user authorized adding
+the simplified workflow and confirmed the actual sibling checkout location.
+Changes are in `E:/Projects/retro-trans-tools` (base 491df9b), which was clean
+before this work. New native Vita rePatch tab/backend supports safe nested
+patching and reviewed sanitized auth metadata, preserving existing catalog
+schema/PS3 workflows. `tools/prepare_retro_trans_vita.py` prepares the existing
+test18 deltas without a game rebuild or ZIP; dry-run/write pass. Local profile
+folder: work/vita/retro_trans_repatch_test18_20261009. Real engine output:
+work/vita/retro_trans_repatch_verified_20261009, all 154 hardware payloads match
+the prior build exactly. Full app suite: 172 tests, one online opt-in skipped.
+No install/publication/push/version tag. Online optional profile downloader is
+implemented but assets are unpublished; do not claim catalog enrollment or a
+publicly available app update. Sanitized auth includes only authority and
+capability/attribute data, not console identity or shared secrets; prior demand
+that every user dump their own auth was unnecessarily restrictive. Any public
+auth metadata still needs review against current publication rules. Runtime
+compatibility of this exact build remains separate from byte verification.
+Standalone EXE: work/vita/retro_trans_repatch_test18_20261009/Retro-Trans-Vita-Test.exe.
+Its APP-HEALTH.json passes (four tabs, bundled engines, offline startup), and
+README-LOCAL-TEST.txt explains usage. Keep adjacent metadata/deltas with it.
+No extra ZIP generated. Changes in both worktrees are uncommitted/local.
+
+**2026-10-09 Vita3K distribution clarification, NOT COMPLETE:** user wants one
+bare `.xdelta` taking the original retail PKG as input, not the per-file ZIP.
+Do not publish the 17 MB Vita3K folder-patch ZIP as satisfying that request.
+Existing test18 target is a decrypted installer ZIP, not a rebuilt PKG. The
+local tooling extracts/decrypts PKG/PFS; no verified Vita PKG/PFS repacker was
+found. Current Vita3K packages/src/pkg.cpp also runs PFS processing after PKG
+extraction, so wrapping plaintext files in a PKG is not a validated solution.
+A direct encrypted-PKG to decrypted-ZIP delta is expected to embed most target
+content and is not approved for upload under the no-game-files rule. No such
+delta was generated or measured; do not claim an exact size or impossibility
+of a future PKG-preserving implementation. Need a rebuilt, independently
+verified/install-tested target PKG before a distributable PKG-to-PKG patch.
+No release assets, public README, game files or prior patches changed.
+
+**2026-10-09 both Vita xdelta targets COMPLETE, local only:** user superseded
+the unfinished combined full-game ZIP idea with "create xdelta for both version".
+Created work/vita/test18_xdelta_20261009/SRW-Z3-Vita-test18-Both-xdelta.zip,
+32,231,224 bytes, SHA256 7574b584d464c2c872bd61aef783ccf28b2b8ceafeaad371f2c7d41d338846eb.
+Separate Vita3K/physical downloads are 17,072,057 / 15,152,827 bytes. Combined
+ZIP contains Vita3K and PhysicalVita folders, each with manifest, appliers,
+guide and per-file xdelta patches, NOT a directly installable game ZIP.
+158 Vita3K / 153 physical deltas all round-trip verified. Exact source is
+original PFS-decrypted PCSG00264 v01.00; no original game/auth/license files
+in downloads. Physical users supply their own matching auth dump locally.
+Both bundled tools passed dry-run/write against original input, then full
+589-file Vita3K ZIP and 154-payload hardware read-back matched verified test18.
+Eleven updated applier tests pass; old 0.6.14 defaults remain. Verification
+outputs are work/vita/test18_delta_verify_vita3k_20261009 and
+work/vita/test18_delta_verify_hardware_20261009; originals and saves unchanged.
+See platforms/vita/DELTAS_TEST18.md, package_vita_test18_deltas.py and the
+PATCH_AUDIT/END_TO_END_VALIDATION JSON next to downloads. No new game build,
+PS3 changes, install, publication or catalog enrollment. These Vita folder
+patches are not Retro Trans Automatic whole-image patches. Runtime and staff
+roll/ending-teaser coverage limits from test18 below remain unchanged.
+
+**2026-10-09 physical Vita test18 BUILT, local only:** user requested a Vita
+build and explicitly selected physical PS Vita. Ready package:
+work/vita/english_repatch_test18_20261009/SRW-Z3-Vita-rePatch-test18-hardware-test.zip
+(96,109,264 bytes; SHA256 2827ae3c1e8173d2046892763d2d40847d16bcdc354a1279f5b1029a61f60afa).
+Target PCSG00264 v01.00 with compatible rePatch. Dry-run/write and all 156 ZIP
+entries pass size/SHA256/CRC: 153 changed game files + sanitized self_auth.bin
++ guide/manifest, 220,427,482 payload bytes, missing_files empty. No raw
+authentication secrets/licenses, modules, unchanged files, firmware or saves.
+Source intermediate work/vita/english_vwf_test_18_20261009 passed 151 CPK and
+589-file checks; 62,772 story rows/269 members, 31,666 battle records, 3,810 UI
+keys. Shared fingerprint c73f12f8... matches PS3 0.9.0, NOT feature parity:
+PS3 staff-roll/ending-teaser adapters are not ported and those Vita screens
+remain unchanged. All 131 focused tests pass after repairing the stale startup
+mock/count. Older test17 and earlier outputs preserved; pre-existing Vita
+source changes retained. No device/emulator install, saves, PS3 build/version,
+GitHub release/upload or catalog changes. Physical boot/save/load/layout remain
+unverified. Guide platforms/vita/REPATCH_TEST18.md; exact source pins in
+platforms/vita/profiles/repatch-test18.json. Rebuild hardware wrapper with
+build_repatch.py --source-profile platforms/vita/profiles/repatch-test18.json
+--self-auth self_auth.bin --output work/vita/NEW_FOLDER, dry-run before --write.
+The default unprofiled rePatch builder intentionally retains historical test16.
+
 **2026-10-09 release 0.9.0 COMPLETE:** published latest at
 2026-10-09T04:32:58Z, https://github.com/retro-trans/SRW-Z3/releases/tag/v0.9.0.
 Includes full staff roll, ending teaser, pending PS3 corrections and GethN7

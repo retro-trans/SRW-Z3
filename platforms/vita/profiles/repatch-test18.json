@@ -1,0 +1,11 @@
+{
+  "source": "work/vita/english_vwf_test_18_20261009",
+  "zip_name": "SRW-Z3-Vita-English-VWF-test-18.zip",
+  "zip_bytes": 1872566721,
+  "zip_sha256": "fc006e3b65e060eb25b20e39c728d2ad1ec5fdda47cffa4c1b2dbb05466b7f10",
+  "audit_sha256": "35eb70a52b3d39172c998a368842794fda1cc2d589b8cafee8fcb7e82c193a42",
+  "game_files": 153,
+  "label": "test18",
+  "build": "vita-repatch-test18-20261009",
+  "guide": "platforms/vita/REPATCH_TEST18.md"
+}

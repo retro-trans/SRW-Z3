@@ -43,12 +43,40 @@ class MissionConditionsTests(unittest.TestCase):
                                   ('倒\\す', '倒す'), ('竹\\尾', '竹尾'), ('Ｚｙ－\\９８', 'Ｚｙ－９８')]:
             self.assertEqual(mission.displayed_variants(source), {source, displayed})
 
+    def test_episode44_player_phase_is_spelled_out(self):
+        source='ミケーネ神登場から２ターン後の味方フェイズを迎える。'
+        expected='Player Phase 2 turns after the Mycenaean God appears.'
+        for number,prefix in enumerate(('', '１．', '２．', '３．')):
+            self.assertEqual(self.hooks[prefix+source],
+                             (str(number)+'. ' if number else '')+expected)
+
     def test_new_catalog_line_counts_and_no_unexpanded_markers(self):
         rows = mission.additional_lines()
         self.assertEqual(len(rows), 180)
         for row in rows:
             self.assertEqual(row['jp'].count('\n'), row['en'].count('\n'), row)
             self.assertNotIn('$', row['en'], row)
+
+    def test_episode48_shamblo_spelling_and_shared_references(self):
+        import localization
+        import re
+        cat = localization.Catalog()
+        for mid in ('glossary:r_77f78c4cac06681f',
+                    'library.rt_080:r_60544dd5e125f214'):
+            self.assertEqual(cat.definition(mid)['source'], 'シャンブロ')
+            self.assertEqual(cat.text(mid), 'Shamblo')
+        for section in (171, 172):
+            self.assertEqual(cat.legacy(f'translation/voice_{section}.json')['unit'],
+                             'Shamblo')
+        expected = {
+            '１．シャンブロの撃墜。': '1. Shoot down Shamblo.',
+            '２．シャンブロの議事堂突入。': '2. Shamblo enters the assembly building.',
+        }
+        for jp, en in expected.items():
+            self.assertEqual(self.hooks[jp], en)
+        for path in (audit.ROOT / 'localization/locales/en').glob('*.json'):
+            for mid, row in json.loads(path.read_text('utf-8'))['messages'].items():
+                self.assertIsNone(re.search(r'\bShambro\b', row.get('text') or ''), mid)
 
     def test_shared_fragments_retain_their_meaning(self):
         fragments = mission.line_hooks(mission.additional_lines())

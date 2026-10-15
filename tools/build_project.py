@@ -58,14 +58,17 @@ def load(path, attr):
 
 
 def load_labels():
-    """translation/spirits.json + skills.json: {jp: en}, keys starting with
-    '_' are notes. Spirit command and pilot skill names, swapped in RPW and
-    hooked in the EBOOT alongside weapons."""
+    """Shared Spirit, skill and part labels, expanded for RPW and EBOOT.
+
+    Resolve glossary tokens before encodability checks; otherwise tokenized
+    names such as Quent Sensor are silently left in Japanese. The glossary
+    must already be initialized, as for the other trdata readers.
+    """
     out = {}
     for f in ("spirits.json", "skills.json", "parts.json"):
         p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "translation", f)
         if os.path.exists(p):
-            out.update({k: v for k, v in json.load(open(p, encoding="utf-8")).items()
+            out.update({k: trdata._ex(v, p) for k, v in trdata._load(p).items()
                         if not k.startswith("_") and v})
     return out
 

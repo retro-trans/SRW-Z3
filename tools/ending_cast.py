@@ -18,6 +18,33 @@ MEMBER = 16
 SOURCE_HASH = '2801680034f44d3e6b05bd71c2cb1d7914a733c74eb81d64f5ba227b1a21c0a6'
 ROW_COUNT = 802
 STRIDE = 110
+PRODUCTION_ID = 'ui.ending_teaser:production'
+PRODUCTION_OFFSET = 0x6d5a68
+PRODUCTION_SLOT = 88
+
+
+def production_labels():
+    cat = localization.english()
+    return {cat.definition(PRODUCTION_ID)['source']: cat.text(PRODUCTION_ID)}
+
+
+def check_production(original, built, mapping, widths):
+    """Separate UTF-8 literal, outside the scrolling AIDDATAPACK rows."""
+    import eboot
+    import struct
+    jp,en = next(iter(production_labels().items()))
+    start,end = PRODUCTION_OFFSET,PRODUCTION_OFFSET+PRODUCTION_SLOT
+    assert original[start:end] == jp.encode('utf-8').ljust(PRODUCTION_SLOT,b'\0')
+    assert en and en.isascii() and ink(en,mapping,widths,32) <= 1000
+    expected = ''.join(chr(eboot.VWF_CP_BASE+ord(c)) for c in en).encode('utf-8')
+    assert len(expected) < PRODUCTION_SLOT
+    assert built[start:end] == expected.ljust(PRODUCTION_SLOT,b'\0')
+    assert built[start-16:start] == original[start-16:start]
+    assert built[end:end+16] == original[end:end+16]
+    table = eboot.unicode_table(built,eboot._segments(built))
+    for c in en:
+        assert struct.unpack_from('>H',built,table+2*(eboot.VWF_CP_BASE+ord(c)))[0] == mapping[c]
+    print('PASS: full production credit in native UTF-8 slot; adjacent data and font mappings preserved.')
 
 
 def rows(blob=None):
@@ -84,10 +111,28 @@ def hooks():
     return result
 
 
+def source_keys():
+    """Retain the game's CP932 bytes, including duplicate IBM/NEC mappings.
+
+    Decoding and re-encoding is not byte-preserving for 髙 and 德. Exact
+    draw-time matching must use the original bytes, not Python's preferred
+    encoding of the same Unicode character.
+    """
+    cpk = CPK(SOURCE)
+    blob = cpk.read(next(f for f in cpk.files if f['id'] == MEMBER))
+    result = {}
+    for off, jp in rows(blob):
+        raw = blob[off:off + 80].split(b'\0')[0]
+        assert jp not in result or result[jp] == raw, jp
+        result[jp] = raw
+    return result
+
+
 def check_hooks(entries, mapping, widths):
     import eboot
+    keys = source_keys()
     for jp, en in hooks().items():
         # Conservative 40px font across the full-screen credit safe area.
         assert ink(en, mapping, widths, 40) <= 1100, en
-        assert entries[jp.encode('cp932')] == (0, eboot._encode_marked(en, mapping)), jp
-    print('PASS: %d credit rows; exact hooks and measured widths.' % len(rows()))
+        assert entries[keys[jp]] == (0, eboot._encode_marked(en, mapping)), jp
+    print('PASS: %d credit rows; original-byte hooks (including CP932 aliases) and measured widths.' % len(rows()))

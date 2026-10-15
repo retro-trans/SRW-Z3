@@ -11,7 +11,7 @@ import struct
 import subprocess
 import zipfile
 
-from apply_vita_release import matches, safe, sha
+from apply_vita_release import matches, safe, sha, output_zip_name
 from repatch_auth import require, sanitize_auth
 
 TITLE = 'PCSG00264'
@@ -35,7 +35,11 @@ def read_manifest(package):
             and manifest['title_id'] == TITLE and manifest['app_version'] == '01.00',
             'Unsupported hardware patch manifest')
     records = manifest['files']
-    require('eboot.bin' in records and len(records) == 120, 'Incomplete hardware patch inventory')
+    expected_count = manifest.get('expected_file_count', 120)
+    require(type(expected_count) is int and 1 <= expected_count <= 589 and
+            'eboot.bin' in records and len(records) == expected_count,
+            'Incomplete hardware patch inventory')
+    output_zip_name(manifest, 'SRW-Z3-Vita-rePatch-0.6.14-hardware-test.zip')
     require(len({n.lower() for n in records}) == len(records), 'Case-colliding files')
     patch_names = set()
     for name, record in records.items():
@@ -71,8 +75,9 @@ def apply(package, source, output, self_auth, xdelta, write=False):
     raw_auth = self_auth.read_bytes()
     auth, auth_info = sanitize_auth(raw_auth, manifest['program_authority_id'])
     guide = (package / 'README.md').read_bytes()
-    print('Verified 120 original files and 120 hardware deltas; authentication structure matches.', flush=True)
-    print('Output: rePatch/PCSG00264 with 120 patched files plus sanitized self_auth.bin.', flush=True)
+    print('Verified %d original files and %d hardware deltas; authentication structure matches.' %
+          (len(records), len(records)), flush=True)
+    print('Output: rePatch/PCSG00264 with %d patched files plus sanitized self_auth.bin.' % len(records), flush=True)
     print('Excludes emulator modules, unchanged game data, licenses, firmware and saves.', flush=True)
     print('Hardware test candidate: this exact build still needs a real-Vita load/save test.', flush=True)
     if not write:
@@ -87,7 +92,7 @@ def apply(package, source, output, self_auth, xdelta, write=False):
                         str(safe(package, record['patch']['name'])), str(dest)], check=True)
         require(matches(dest, record['target']), 'Output mismatch; do NOT use this output: ' + name)
         if index % 25 == 0:
-            print('Verified patched files:', index, '/ 120', flush=True)
+            print('Verified patched files:', index, '/', len(records), flush=True)
     require(executable_authid((tree / 'eboot.bin').read_bytes()) == manifest['program_authority_id'],
             'Output executable and authentication do not match')
     with (tree / 'self_auth.bin').open('xb') as stream:
@@ -99,7 +104,7 @@ def apply(package, source, output, self_auth, xdelta, write=False):
         require(matches(safe(source, name), record['source']), 'Source changed; do NOT use output')
     files = {name: record['target'] for name, record in records.items()}
     files['self_auth.bin'] = dict(bytes=len(auth), sha256=hashlib.sha256(auth).hexdigest())
-    report = dict(title_id=TITLE, app_version='01.00', release='0.6.14',
+    report = dict(title_id=TITLE, app_version='01.00', release=manifest.get('target_version', '0.6.14'),
                   status='hardware_test_candidate', physical_vita_tested=False,
                   destination='ux0:rePatch/PCSG00264/', missing_files=[],
                   authentication=auth_info, files=files, originals_unchanged=True)
@@ -108,7 +113,7 @@ def apply(package, source, output, self_auth, xdelta, write=False):
     for name, data in extras.items():
         with (output / name).open('xb') as stream:
             stream.write(data)
-    zpath = output / 'SRW-Z3-Vita-rePatch-0.6.14-hardware-test.zip'
+    zpath = output / output_zip_name(manifest, 'SRW-Z3-Vita-rePatch-0.6.14-hardware-test.zip')
     with zipfile.ZipFile(str(zpath), 'x', zipfile.ZIP_DEFLATED) as archive:
         for name in files:
             archive.write(str(safe(tree, name)), 'rePatch/' + TITLE + '/' + name)
@@ -122,7 +127,7 @@ def apply(package, source, output, self_auth, xdelta, write=False):
                     'ZIP content/hash mismatch')
         for name, data in extras.items():
             require(archive.read(name) == data, 'ZIP instructions/manifest mismatch')
-    print('SUCCESS: all 121 payloads and ZIP hashes verified. Original inputs unchanged.', flush=True)
+    print('SUCCESS: all %d payloads and ZIP hashes verified. Original inputs unchanged.' % len(files), flush=True)
     print('Copy the generated rePatch/PCSG00264 folder with VitaShell; do not install as a VPK.', flush=True)
     print('Completed local hardware ZIP:', zpath, flush=True)
     return report

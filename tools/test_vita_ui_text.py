@@ -318,7 +318,8 @@ class UiExecutableTests(unittest.TestCase):
         p=struct.unpack('<I',u.mem_read(u.reg_read(UC_ARM_REG_SP)+0x14,4))[0]
         self.assertEqual(bytes(u.mem_read(p,len(value)+1)),value+b'\0')
 
-    def draw(self,source,mode,expected=None,font=24,origin_x=100):
+    def draw(self,source,mode,expected=None,font=24,origin_x=100,
+             centered=False,widget=None):
         # Unicorn owns large native translation buffers behind small Python
         # callback cycles. Collect previous machines before the next case,
         # especially with the 32-bit Python runtime used by this workspace.
@@ -336,15 +337,33 @@ class UiExecutableTests(unittest.TestCase):
         state=0x8138AA58;u.mem_write(state,bytes(0x78));quads=[]
         for off,value in ((0x14,font),(0x18,font),(0x1C,31),(0x20,32)):
             u.mem_write(state+off,struct.pack('<f',value))
+        if widget is not None:
+            # Execute the real ASSF font setup, including +23 mode flags,
+            # style-table dimensions, scale and native font setters. Stop
+            # before unrelated color/animation setup; do not simulate mode.
+            self.assertEqual(len(widget),32)
+            u.mem_write(0x203000,widget)
+            u.mem_write(0x204520,struct.pack('<I',0x205000))
+            u.mem_write(0x20452c,struct.pack('<f',1))
+            u.mem_write(0x205000,struct.pack('<8h',*([font]*8))*16)
+            u.reg_write(UC_ARM_REG_R5,0x204000)
+            u.reg_write(UC_ARM_REG_R6,0x203000)
+            u.emu_start(0x8101bcff,0x8101bebe,count=300)
+            self.assertEqual(u.reg_read(UC_ARM_REG_PC),0x8101bebe)
         noops={0x8100985E,0x810095D0,0x8100986A,0x81009DA8,0x81009776,0x81008F64}
         def gpu(cpu,address,size,data):
-            if address==0x8121DA90:
+            if address==0x8121DC30:
+                p=cpu.reg_read(UC_ARM_REG_R0);n=0
+                while bytes(cpu.mem_read(p+n,1))!=b'\0':n+=1
+                cpu.reg_write(UC_ARM_REG_R0,n)
+            elif address==0x8121DA90:
                 # Imported UTF-8 -> UCS2 routine only. The original game's
                 # UCS2 -> native font lookup/converter below runs untouched.
                 p=cpu.reg_read(UC_ARM_REG_R1);s=bytearray()
                 while bytes(cpu.mem_read(p+len(s),1))!=b'\0':s+=cpu.mem_read(p+len(s),1)
                 text=bytes(s).decode('utf-8')
-                cpu.mem_write(cpu.reg_read(UC_ARM_REG_R0),text.encode('utf-16le')+b'\0\0')
+                dest=cpu.reg_read(UC_ARM_REG_R0)
+                if dest:cpu.mem_write(dest,text.encode('utf-16le')+b'\0\0')
                 cpu.reg_write(UC_ARM_REG_R0,len(text))
             elif address==0x8100970A:cpu.reg_write(UC_ARM_REG_R0,0x202000)
             elif address==0x8100973C:quads.append((cpu.reg_read(UC_ARM_REG_R9),number(cpu.reg_read(UC_ARM_REG_S0))))
@@ -355,7 +374,7 @@ class UiExecutableTests(unittest.TestCase):
         u.reg_write(UC_ARM_REG_R1,mode);u.reg_write(UC_ARM_REG_S0,bits(origin_x))
         u.reg_write(UC_ARM_REG_S1,bits(200));u.reg_write(UC_ARM_REG_S2,bits(0))
         u.reg_write(UC_ARM_REG_LR,0x200001)
-        u.emu_start(0x81006E11,0x200000,count=100000)
+        u.emu_start(0x8100791F if centered else 0x81006E11,0x200000,count=100000)
         self.assertEqual(u.reg_read(UC_ARM_REG_PC),0x200000)
         self.assertEqual(quads,expected if expected is not None else [(1153,100),(1154,109)])
         return u

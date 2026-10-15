@@ -44,7 +44,11 @@ def main():
     original=CPK('work/orig/EFFPS3.CPK');built=CPK(str(out/'EFFPS3.CPK'))
     import berserk_banner
     import ending_teaser
-    map_locations.verify_archive(original,built,font,tuple(scenario_title.EFFECTS)+(title_footer.MEMBER,berserk_banner.MEMBER,ending_teaser.MEMBER))
+    import ending_cards
+    map_locations.verify_archive(original,built,font,tuple(scenario_title.EFFECTS)+tuple(ending_cards.SOURCES)+(title_footer.MEMBER,berserk_banner.MEMBER,ending_teaser.MEMBER))
+    for ident in ending_cards.SOURCES:
+        ending_cards.verify(original.read(next(f for f in original.files if f['id']==ident)),
+                            built.read(next(f for f in built.files if f['id']==ident)),font,ident)
     ending_teaser.verify(original.read(next(f for f in original.files if f['id']==ending_teaser.MEMBER)),
                         built.read(next(f for f in built.files if f['id']==ending_teaser.MEMBER)),font)
     old_banner=original.read(next(f for f in original.files if f['id']==berserk_banner.MEMBER))

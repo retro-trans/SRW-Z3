@@ -12,6 +12,8 @@ SOURCE_SHA='3f68877fae3e340eb64d5277fa805b61ed0961798160268af9919477a76191af'
 CHOICE_ROWS=((0xA9BD4,0xA9BF4,'はい',0),(0xA9C14,0xA9C34,'いいえ',1),
              (0xA9C54,0xA9C74,'はい',0),(0xA9C94,0xA9CB4,'いいえ',1))
 CHOICE_FONT=28
+SEARCH_TAB_STARTS=(0xA8614,0xA87F4,0xA8974)
+SEARCH_INACTIVE_MODE_ROWS={0xA87F4:'精神コマンド',0xA8814:'特殊スキル'}
 
 
 def choice_text(port):
@@ -77,13 +79,25 @@ def apply(data,port):
     for start in (0xAFEF4,0xB44D4):
         for i,(jp,mid) in enumerate(zip(headers,mids)):
             size(start+32*i,jp,18,(74,106,122,154)[i],mid)
-    for start in (0xA8614,0xA87F4,0xA8974):
+    for start in SEARCH_TAB_STARTS:
         for i,jp in enumerate(('精神コマンド','特殊スキル','特殊能力')):
             # Actual middle caption differs from the public "Skills" label.
             off=start+32*i
             if i==1:jp=native[off][1]
             mid=('ui_hook:r_7bea3023abbf8a94',None,'ui_hook:r_dd01a4c0d1b36a8d')[i]
             if mid:size(off,jp,24,180,mid)
+    # Native widget setup at 0x8101bd12 tests +23 bit 0: these two
+    # inactive tabs enable the alternate Japanese font mode, whose center
+    # branch at 0x81007982 bypasses the Latin width hook. Match the active
+    # tabs' normal mode so both measure the same glyphs they actually draw.
+    # Keep centering (0x40), other flags, colors, positions and text intact.
+    # Special Ability and the other six records already use normal mode.
+    for off,jp in SEARCH_INACTIVE_MODE_ROWS.items():
+        require(native[off][1]==jp and data[off+23]==0x7f,
+                'Inactive Search tab style changed')
+        out[off+23]&=~1;allowed.add(off+23)
+        audit.append(dict(record=hex(off),source=jp,search_tab_normal_font=True,
+                          old_flags=data[off+23],new_flags=out[off+23]))
     for off in range(0xA8514,0xA8614,32):
         second=((off-0xA8514)//32)%2
         size(off,'システム設定'+('２' if second else '１'),24,230,
@@ -172,6 +186,10 @@ def apply(data,port):
     teams=team_labels.apply(data,out,port,allowed)
     import menu_followup_text
     menu=menu_followup_text.apply(data,out,port,allowed)
+    import parity_widgets
+    parity=parity_widgets.apply(data,out,port,allowed)
+    import report_layout
+    report_menu=report_layout.apply(data,out,port,allowed)
     require(len(out)==len(data) and all(a==b or i in allowed for i,(a,b) in enumerate(zip(data,out))),
             'Widget patch changed an unrelated byte')
     return bytes(out),dict(status='native_widget_layout_candidate',source_sha256=SOURCE_SHA,
@@ -180,6 +198,8 @@ def apply(data,port):
         parts_network_bindings=parts,
         team_label_bindings=teams,
         menu_followup=menu,
+        ps3_parity=parity,
+        report_menu=report_menu,
         pointers_and_section_sizes_preserved=True,runtime_tested=False)
 
 

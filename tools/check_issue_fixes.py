@@ -99,8 +99,11 @@ def main():
     squad_rows=json.loads(Path('translation/squad_names_hook.json').read_text(encoding='utf-8'))['lines']
     for row in squad_rows:
         assert entries[row['jp'].encode('cp932')][0]&0x40000000,row['jp']
+    import ending_cast
+    credit_keys = ending_cast.source_keys()
     for jp, en in dict(hooks, **batch_hooks).items():
-        key = eboot._encode_marked(jp, mapping) if jp in eboot.UI_KEY_VWF else jp.encode('cp932')
+        key = (eboot._encode_marked(jp, mapping) if jp in eboot.UI_KEY_VWF
+               else credit_keys.get(jp, jp.encode('cp932')))
         import command_layout
         assert entries[key][1] == command_layout.dialog_prefix(jp) + eboot._encode_marked(en, mapping), jp
     # Date cards are composed before drawing, so match the complete result,
@@ -208,6 +211,7 @@ def main():
     chapter_narration.check_hooks(entries,mapping,narration_widths)
     import ending_cast
     ending_cast.check_hooks(entries,mapping,narration_widths)
+    ending_cast.check_production(pristine,b,mapping,narration_widths)
     import backlog_layout
     backlog_layout.check(hooks, mapping, narration_widths)
     import terrain_labels
@@ -216,6 +220,8 @@ def main():
     terrain_catalog.check_maps(out)
     import weapon_effect_labels
     weapon_effect_labels.check(b, hooks, mapping, narration_widths)
+    import combine_prompt
+    combine_prompt.check(b, mapping, narration_widths)
     import battle_reports
     battle_reports.check_elf(b,mapping,narration_widths)
     import unlock_reports
@@ -305,8 +311,11 @@ def main():
     import title_footer
     import berserk_banner
     import ending_teaser
+    import ending_cards
     map_locations.verify_archive(source_effects,built_effects,dg.LETTER_FACE.path,
-                                 tuple(scenario_title.EFFECTS)+(title_footer.MEMBER,berserk_banner.MEMBER,ending_teaser.MEMBER))
+                                 tuple(scenario_title.EFFECTS)+tuple(ending_cards.SOURCES)+(title_footer.MEMBER,berserk_banner.MEMBER,ending_teaser.MEMBER))
+    for ident in ending_cards.SOURCES:
+        ending_cards.verify(member(source_effects,ident),member(built_effects,ident),dg.LETTER_FACE.path,ident)
     ending_teaser.verify(member(source_effects,ending_teaser.MEMBER),
                         member(built_effects,ending_teaser.MEMBER),dg.LETTER_FACE.path)
     berserk_banner.verify(member(source_effects,berserk_banner.MEMBER),

@@ -1,5 +1,6 @@
 """rePatch packaging tests; all executable/auth fixtures are synthetic."""
 import io
+import json
 from pathlib import Path
 import struct
 import sys
@@ -24,6 +25,37 @@ def executable(flags=5, memsize=32):
 
 
 class RepatchTests(unittest.TestCase):
+    def test_default_profile_preserves_original_pins(self):
+        row = R.source_profile()
+        self.assertEqual((row['source'], row['zip_sha256'], row['audit_sha256']),
+                         (R.SOURCE, R.ZIP_SHA, R.AUDIT_SHA))
+        self.assertEqual((row['game_files'], row['label']), (120, 'test16'))
+
+    def test_explicit_profile_requires_safe_complete_pins(self):
+        row = dict(source='work/vita/new-build', zip_name='source.zip', zip_bytes=42,
+                   zip_sha256='a'*64, audit_sha256='b'*64, game_files=153,
+                   label='test18', build='vita-repatch-test18',
+                   guide='platforms/vita/REPATCH_TEST18.md')
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory)/'profile.json'
+            path.write_text(json.dumps(row), encoding='utf-8')
+            actual = R.source_profile(path)
+            self.assertEqual(actual['game_files'], 153)
+            self.assertEqual(actual['source'], (R.ROOT/'work/vita/new-build').resolve())
+            for field, bad in (('source', '../outside'), ('zip_name', '../source.zip'),
+                               ('zip_sha256', 'bad'), ('audit_sha256', ''),
+                               ('zip_bytes', 0), ('game_files', 590),
+                               ('game_files', True), ('label', '../bad'),
+                               ('build', 'bad/name'), ('guide', '../outside.md')):
+                changed = dict(row); changed[field] = bad
+                path.write_text(json.dumps(changed), encoding='utf-8')
+                with self.subTest(field=field, bad=bad), self.assertRaises(ValueError):
+                    R.source_profile(path)
+            del row['audit_sha256']
+            path.write_text(json.dumps(row), encoding='utf-8')
+            with self.assertRaises(ValueError):
+                R.source_profile(path)
+
     def test_path_allowlist(self):
         for name in ('eboot.bin', 'self_auth.bin', 'DATA/BTLC/SRVC.BIN',
                      'CommonData/MtData/test.cpk'):

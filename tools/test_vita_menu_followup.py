@@ -14,8 +14,9 @@ class MenuFollowupTests(unittest.TestCase):
         cls.changed,cls.audit=art.apply(cls.raw,cls.port.catalog)
 
     def test_four_word_cells_preserve_startup_palettes_and_other_pixels(self):
-        allowed={192+page*262144+startup_art.pixel(x+xx,y+yy)
-                 for page,x,y,w,h,mid in art.CELLS for xx in range(w) for yy in range(h)}
+        allowed={192+row['page']*262144+startup_art.pixel(x+xx,y+yy)
+                 for row in self.audit['rows'] for x,y,w,h in [row['rectangle']]
+                 for xx in range(w) for yy in range(h)}
         changed={i for i,(a,b) in enumerate(zip(self.prior,self.changed)) if a!=b}
         self.assertTrue(changed);self.assertTrue(changed<=allowed)
         self.assertEqual(len(self.changed),len(self.raw))

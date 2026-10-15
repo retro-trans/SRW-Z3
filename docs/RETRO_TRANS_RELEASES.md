@@ -44,6 +44,42 @@ or distribute private source/game files without the relevant authorization.
 
 ## What the desktop patcher can apply
 
+**Physical-Vita extension, 2026-10-09:** Retro Trans 0.5.2 adds a dedicated
+Vita rePatch tab for exact PCSG00264 v01.00 PKG + matching NoNpDrm work.bin.
+It downloads the official unmodified Vita3K tool, converts in an isolated
+temporary workspace and applies hash-locked per-file deltas. It produces a
+new rePatch folder, not a Vita3K installer or PKG-to-PKG patch. The original
+v1 boundaries below are historical; do not describe the new overlay as a
+whole-VPK or PS3 ISO solution.
+
+The user explicitly approved optional v0.9.0 `VITA-REPATCH.json` and 153 bare
+`VITA-*.xdelta` extras, including sanitized executable authority/capability
+metadata with shared-secret/padding bytes zeroed. This narrow exception does
+not authorize raw auth, work.bin, licenses, PKGs, complete game files, or
+private source publication. Existing five PS3 protocol assets remain immutable.
+The catalog builder separately validates every Vita download and records the
+profile identity as `vita_repatch` discovery metadata on the existing release,
+without changing PS3 routes. Old cached clients must still refresh unchanged.
+See the [current app guide](https://github.com/retro-trans/retro-trans-tools/blob/main/docs/VITA_REPATCH.md).
+
+**Single-ZIP extension, 2026-10-09:** the user authorized adding
+`SRW-Z3-v0.9.0-Vita-patches.zip` and updating Retro Trans. Version 0.5.3
+prefers the ZIP online and accepts it directly as a local patch. It contains
+only the same 153 deltas and unchanged reviewed profile. Preserve all existing
+bare assets for 0.5.2 clients; publishing the ZIP does not authorize removing
+their routes. The catalog validates the exact ZIP inventory and hashes and
+adds its immutable identity as `vita_archive`, keeping `vita_repatch` unchanged.
+
+**Explicit ZIP-only migration approval, 2026-10-09:** the user subsequently
+authorized withdrawing all 153 individual Vita patch assets after the ZIP-only
+app is published and verified, and removing the Retro Trans 0.5.2 release.
+This overrides bare-asset retention above for these exact Vita assets only.
+Retro Trans 0.5.4 removes 0.5.3's remaining bare-asset listing dependency.
+Preserve the ZIP/profile identities and all PS3 assets/routes. Document that
+0.5.2/0.5.3 online Vita clients must update; old PS3 cached routes still work.
+Retain local recovery copies and the 0.5.2 source tag. Do not delete 0.5.3 or
+any other app release, game tag or PS3 patch as part of this migration.
+
 | Project output | Retro Trans v1 handling |
 | --- | --- |
 | PS3 whole-ISO xdelta | Supported when the exact source and output ISO are described by a standard manifest. |

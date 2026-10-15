@@ -14,10 +14,31 @@ When translating dialogue:
 - Agents must report rows-examined vs rows-in-slice. If a row can't be verified even after checking adjacent slices, leave it and say so.
 - If the dialogue refers to another person, do not assume their gender (so do not assume he/she) without knowing who it is. If it is someone unknown, use a gender-neutral term.
 - Do not infer gender from a name.
+- For Baron Ashura, generic he/him is acceptable. Review the scene before
+  changing pronouns: distinguish Ashura as one character from Tristan,
+  Isolde, or the pair before fusion. Use he, she, or they/them only when the
+  referent and context support it; never make a blanket pronoun replacement
+  or infer a pronoun solely from which half of Ashura's portrait is shown.
 - Write the line in full first and let the checker judge it. Do not shorten while drafting because you think it won't fit. After that compress the meaning or abbreviate — never drop the end of the sentence. If it still does not fit, leave the row and flag it.
 - Do not supply what the source omits. Japanese drops the subject constantly and English usually needs one, but where the scene doesn't settle who, prefer a construction that keeps the ambiguity — a passive, an imperative — over inventing "I" or "we".
 
 When translating any kind of text:
+- レコア / レコア・ロンド is **Reccoa / Reccoa Londe**, not Recoa
+  (user correction 2026-10-15). Use the shared glossary tokens in prose;
+  preserve the established surname Londe.
+- Gundam 00's クアンタ is **Qan[T]**, not Quanta. Use $$クアンタ$$ for
+  the short name and retain $$ダブルオークアンタ$$ = **00 Qan[T]** for
+  the full name (user correction 2026-10-13). Do not alter Quantum Burst.
+- Aquarion's 堕天翅 are **Shadow Angels** (singular **Shadow Angel**), not
+  Fallen Wing(s); use $$堕天翅$$ with an external s when plural. 頭翅 is
+  **Toma**, not Head Wing, and ポロン is **Pollon**, not Polon. Keep these
+  shared glossary references; preserve singular people versus the race.
+  Confirmed for the 2026-10-13 screenshot reports.
+- Gundam Unicorn's シャンブロ is **Shamblo**, not Shambro (user correction
+  2026-10-10). Preserve $$シャンブロ$$ in existing prose tokens.
+- Getter Robo Armageddon's 號 is **Go**, not Gou (user correction
+  2026-10-10). Preserve $$號$$ in existing prose tokens; ordinary English
+  go and unrelated characters named Go are not rename targets.
 - ヒルデ・シュバイカー is **Hilde Schbeiker**, not Hilde Schubaker
   (user correction 2026-10-03). Preserve the shared glossary spelling.
 - The Gundam Unicorn organization エコーズ is **ECOAS**, never Echoes.

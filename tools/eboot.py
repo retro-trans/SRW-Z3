@@ -767,6 +767,8 @@ def name_hook(b, segs, names, mapping):
     # UI labels: any length, matched by content; the executable may not hold
     # the Japanese (FSSA strings), in which case a copy goes into the gap
     ui = load_ui_hook()
+    import ending_cast
+    credit_keys = ending_cast.source_keys()
     en_of = dict(names)
     for jp, en in ui.items():
         en_of[jp] = en
@@ -781,7 +783,7 @@ def name_hook(b, segs, names, mapping):
         # check_issue_fixes reads every key back, so a new one fails the gate.
         if jp not in UI_OWN_COPY and jp not in UI_KEY_VWF:
             try:
-                m = rod.find(NUL + jp.encode('cp932') + NUL)
+                m = rod.find(NUL + credit_keys.get(jp, jp.encode('cp932')) + NUL)
             except UnicodeEncodeError:
                 m = -1
             if m >= 0:
@@ -814,7 +816,8 @@ def name_hook(b, segs, names, mapping):
             continue
         jva = jp_at[jp]
         if jva is None:
-            key_bytes[jp] = (_encode_marked(jp, mapping) if jp in UI_KEY_VWF else jp.encode('cp932')) + NUL
+            key_bytes[jp] = (_encode_marked(jp, mapping) if jp in UI_KEY_VWF
+                             else credit_keys.get(jp, jp.encode('cp932'))) + NUL
         rows.append((jp, jva, enc))
     keys_at, key_tails = {}, {}
     for nb in sorted(set(key_bytes.values()), key=lambda raw: (-len(raw), raw)):
@@ -1228,6 +1231,11 @@ def load_commands(path=COMMAND_FILE):
     d = json.load(open(path, encoding="utf-8"))
     labels = {l["jp"]: l["en"] for l in d["lines"] if l.get("en")}
     if os.path.abspath(path) == os.path.abspath(UI_UTF8_FILE):
+        import ending_cast
+        for jp,en in ending_cast.production_labels().items():
+            if jp in labels and labels[jp] != en:
+                raise ValueError('Conflicting production credit: ' + jp)
+            labels[jp] = en
         import battle_screen_labels
         for jp, en in battle_screen_labels.utf8_labels().items():
             if jp in labels and labels[jp] != en:
@@ -1527,6 +1535,8 @@ def patch(b, names, mapping, pairs_used=(), widths=None, pair_mapping=None):
     utf8 = load_commands(UI_UTF8_FILE) if COMMAND_ENABLE else {}
     u_cur = commands[3] if commands else cmd_cur
     if utf8 and u_cur:
+        import combine_prompt
+        combine_prompt.check_source(b)
         import battle_screen_labels
         battle_screen_labels.check_source_elf(b)
         import battle_effect_labels

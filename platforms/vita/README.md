@@ -1,5 +1,66 @@
 # Vita — PCSG00264
 
+**2026-10-10 unbuilt source update:** the PS3-parity pass adds credits, ending
+cards, later narration, demo titles, Berserk/battle artwork and broader native
+UI bindings. See [coverage and validation](COVERAGE.md). These changes are not
+in the public test18 patch or existing local packages. A complete Vita build
+still requires an explicit user request; live rendering remains unverified.
+
+## Current public physical-Vita workflow: Retro Trans 0.5.4+
+
+Use [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest)
+with your original PCSG00264 v01.00 PKG and matching NoNpDrm work.bin to create
+the rePatch folder. The app downloads one verified 15.1 MB patch ZIP; you can
+also select that ZIP directly. No decrypted-folder preparation or personal
+auth dump is required. See [the player guide](../../docs/VITA_WORK_BIN.md).
+
+The 153 individual Vita release assets have been retired with user approval.
+Older 0.5.2/0.5.3 clients must update to 0.5.4 for online Vita patching. Both PS3
+patches and the game build are unchanged. This is not a Vita3K installer or
+PKG-to-PKG patch; physical gameplay of this integration still needs testing.
+The local development packages below are historical alternatives, not the
+current public installation procedure.
+
+## Latest local xdelta packages: test18, both targets (2026-10-09)
+
+`work/vita/test18_xdelta_20261009/SRW-Z3-Vita-test18-Both-xdelta.zip`
+is one 32.2 MB patch-only download for Vita3K and physical Vita. Separate
+17.1 MB Vita3K and 15.2 MB physical downloads are available in the same folder.
+Follow [the xdelta guide](DELTAS_TEST18.md): supply the exact original
+PFS-decrypted PCSG00264 v01.00 folder, run the selected tool's dry-run, then
+`--write`. Physical output also requires your own matching authentication dump.
+The tools create a Vita3K installer or rePatch overlay locally. The small
+patch ZIPs themselves are NOT directly installable in Vita3K or as a VPK.
+
+158 Vita3K and 153 physical deltas round-trip verified; both bundled appliers
+were tested end to end. All 589 installer files and 154 hardware payloads
+match the verified test18 builds. No game/auth/license files are bundled.
+No publication, catalog enrollment or device installation. These per-file
+Vita patches are separate from Retro Trans Automatic whole-image support.
+
+## Latest physical-Vita build: test18 (2026-10-09)
+
+Local hardware-test ZIP:
+`work/vita/english_repatch_test18_20261009/SRW-Z3-Vita-rePatch-test18-hardware-test.zip`
+(96,109,264 bytes). Follow [test18 installation and rollback](REPATCH_TEST18.md).
+For PCSG00264 v01.00 with compatible rePatch; not a VPK or standalone game.
+All 156 entries passed size/SHA256/CRC checks. Includes 153 changed game files
+and sanitized authentication data; no licenses, firmware, saves or emulator
+modules. Physical boot, performance, layout and save/load remain unverified.
+
+The complete source intermediate `work/vita/english_vwf_test_18_20261009`
+passed all 151 rebuilt CPKs/589 packaged files, with 62,772 story records,
+31,666 battle records and 3,810 UI keys from the current shared English.
+131 focused tests pass. This is not PS3 feature parity: the staff-roll and
+ending-teaser adapters are not yet ported to Vita. No installation or upload
+was performed; old builds and saves are untouched.
+
+Hardware rebuild: use `build_repatch.py --source-profile
+platforms/vita/profiles/repatch-test18.json --self-auth self_auth.bin
+--output work/vita/NEW_FOLDER`, inspect dry-run, then add `--write`.
+The source profile pins the full intermediate ZIP and audit; the historical
+unprofiled default remains test16. Never mix executable/font/script versions.
+
 ## Latest candidate: Vita3K link-background v3 (2026-09-17)
 
 V2 was disproved by user testing: names still too wide and dialogue terms lost

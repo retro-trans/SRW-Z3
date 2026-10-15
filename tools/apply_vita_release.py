@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import re
 from pathlib import Path
 import shutil
 import subprocess
@@ -30,11 +31,19 @@ def matches(path, info):
     return path.is_file() and path.stat().st_size == info['bytes'] and sha(path) == info['sha256']
 
 
+def output_zip_name(manifest, default):
+    name = manifest.get('output_zip_name', default)
+    if not isinstance(name, str) or not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._-]*\.zip', name):
+        raise ValueError('Unsafe output ZIP name')
+    return name
+
+
 def apply(package, source, output, xdelta, write=False, make_zip=False):
     package, source, output = [Path(p).resolve() for p in (package, source, output)]
     manifest = json.loads((package/'manifest.json').read_text(encoding='utf-8'))
     if manifest['schema'] != 1 or manifest['title_id'] != 'PCSG00264':
         raise ValueError('Unsupported manifest')
+    zip_name = output_zip_name(manifest, 'SRW-Z3-Vita3K-0.6.14-install.zip')
     if output.exists() or output == source or source in output.parents or output in source.parents:
         raise ValueError('Output must be NEW and separate from the source folder')
     if output == package or package in output.parents or output in package.parents:
@@ -67,7 +76,7 @@ def apply(package, source, output, xdelta, write=False, make_zip=False):
         if not matches(safe(source, name), record['source']):
             raise ValueError('Source changed during patching; do NOT use output')
     if make_zip:
-        zpath = output/'SRW-Z3-Vita3K-0.6.14-install.zip'
+        zpath = output/zip_name
         with zipfile.ZipFile(str(zpath), 'x', zipfile.ZIP_DEFLATED, allowZip64=True) as z:
             for name in manifest['files']:
                 z.write(str(safe(tree, name)), 'PCSG00264/'+name)

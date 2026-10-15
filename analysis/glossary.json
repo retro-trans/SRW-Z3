@@ -390,7 +390,7 @@
     },
     {
       "jp": "堕天翅",
-      "en": "Fallen Wing",
+      "en": "Shadow Angel",
       "kind": "keyword",
       "source": "「アクエリオンＥＶＯＬ」",
       "zukan_id": 7,
@@ -400,7 +400,7 @@
     },
     {
       "jp": "頭翅",
-      "en": "Head Wing",
+      "en": "Toma",
       "kind": "keyword",
       "source": "「アクエリオンＥＶＯＬ」",
       "zukan_id": 6,
@@ -8976,7 +8976,7 @@
     },
     {
       "jp": "號",
-      "en": "Gou",
+      "en": "Go",
       "kind": "pilot",
       "source": "真（チェンジ！！）ゲッターロボ　世界最後の日",
       "zukan_id": 192,
@@ -11629,7 +11629,7 @@
     },
     {
       "jp": "シャンブロ",
-      "en": "Shambro",
+      "en": "Shamblo",
       "kind": "robot",
       "source": "機動戦士ガンダムＵＣ",
       "zukan_id": 100,
@@ -12805,6 +12805,50 @@
       "status": "confirmed",
       "note": "Sphere title. Preserve user-approved English spelling, including Inexhaustable.",
       "src": "User correction, 2026-09-28"
+    },
+    {
+      "jp": "レコア",
+      "en": "Reccoa",
+      "kind": "pilot",
+      "source": "Mobile Suit Zeta Gundam",
+      "zukan_id": null,
+      "field": "",
+      "status": "confirmed",
+      "note": "Reccoa Londe; preserve Reccoa, not Recoa.",
+      "src": "User screenshot correction, 2026-10-15"
+    },
+    {
+      "jp": "レコア・ロンド",
+      "en": "Reccoa Londe",
+      "kind": "pilot",
+      "source": "Mobile Suit Zeta Gundam",
+      "zukan_id": null,
+      "field": "",
+      "status": "confirmed",
+      "note": "Full name; user-corrected given name, existing surname retained.",
+      "src": "User screenshot correction, 2026-10-15"
+    },
+    {
+      "jp": "クアンタ",
+      "en": "Qan[T]",
+      "kind": "keyword",
+      "source": "Mobile Suit Gundam 00",
+      "zukan_id": null,
+      "field": "",
+      "status": "confirmed",
+      "note": "Short form Qan[T]; preserve full name 00 Qan[T].",
+      "src": "User screenshot correction, 2026-10-13"
+    },
+    {
+      "jp": "ポロン",
+      "en": "Pollon",
+      "kind": "keyword",
+      "source": "Aquarion EVOL",
+      "zukan_id": null,
+      "field": "",
+      "status": "confirmed",
+      "note": "Winged dog; preserve Pollon, not Polon.",
+      "src": "User screenshot correction, 2026-10-13"
     },
     {
       "jp": "いがみ合う双子",

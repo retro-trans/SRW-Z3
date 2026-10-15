@@ -130,13 +130,18 @@ class ScreenshotTests(unittest.TestCase):
         self.assertEqual(len(changed),len(raw));self.assertGreater(len(audit['rows']),100)
         followup={r['record'] for r in audit['intermission_bindings'] if r['center'] is not None}
         followup.add(0xA9074)  # Parts/Network test separately checks its single centering flag.
+        import report_layout
+        followup.update(report_layout.CHANGED_RECORDS)  # independently checked report layout
         for off,(p,jp) in ui_layout.records(raw).items():
             if off in followup:continue
             if off in {active for row,active,jp,index in ui_layout.CHOICE_ROWS}:
                 self.assertEqual(raw[off:off+4],changed[off:off+4])
                 self.assertEqual(raw[off+8:off+16],changed[off+8:off+16])
             else:self.assertEqual(raw[off:off+16],changed[off:off+16])
-            self.assertEqual(raw[off+21:off+32],changed[off+21:off+32])
+            if off in ui_layout.SEARCH_INACTIVE_MODE_ROWS:
+                expected=bytearray(raw[off+21:off+32]);expected[2]&=~1
+                self.assertEqual(bytes(expected),changed[off+21:off+32])
+            else:self.assertEqual(raw[off+21:off+32],changed[off+21:off+32])
         p,jp=ui_layout.records(raw)[0xBBDF4]
         en=self.port.catalog.text('ui_aiddata:r_e20bfd42ad95a3c9')
         self.assertEqual(changed[p:p+len(jp.encode('cp932'))],encoded(en,self.port.mapping))
@@ -189,6 +194,54 @@ class ScreenshotTests(unittest.TestCase):
             self.assertEqual(raw[active+21:active+32],changed[active+21:active+32])
             self.assertEqual(changed[row+16:row+21],changed[active+16:active+21])
             self.assertEqual(changed[active+16],28)
+
+    def test_search_tabs_center_through_native_font_setup_and_drawer(self):
+        from test_vita_ui_text import UiExecutableTests
+        archive=self.port.cpk(ui_layout.ARCHIVE)
+        raw=archive.read(next(e for e in archive.files if e['id']==0))
+        changed,audit=ui_layout.apply(raw,self.port);native=ui_layout.records(raw)
+        runner=UiExecutableTests();runner.candidate=self.candidate
+        reverse={v:k for k,v in self.port.mapping.items()}
+        for start in ui_layout.SEARCH_TAB_STARTS:
+            for i in range(3):
+                off=start+32*i;jp=native[off][1];payload=self.rows[jp.encode('cp932')]
+                english=''.join(reverse[int.from_bytes(payload[n:n+2],'big')]
+                                for n in range(0,len(payload),2))
+                self.assertIn(english,('Spirit','Skills','Special Ability'))
+                self.assertFalse(changed[off+23]&1)
+                self.assertEqual(changed[off+23]&0xc0,0x40)
+                self.assertEqual(raw[off:off+16],changed[off:off+16])
+                self.assertEqual(raw[off+22],changed[off+22])  # original tab colors
+                origin=int(640+struct.unpack_from('<f',changed,off+4)[0]*640)
+                if off in ui_layout.SEARCH_INACTIVE_MODE_ROWS:
+                    # Reproduce the old offset with only the old mode bit
+                    # restored, proving this fix changes the native path.
+                    old=bytearray(changed[off:off+32]);old[23]=raw[off+23]
+                    codes=[int.from_bytes(ch.encode('cp932'),'big') for ch in jp]
+                    japanese_width=sum(old[18] if 0x8140<=c<0x889f else old[16]
+                                       for c in codes)
+                    left=origin-japanese_width//2;expected=[];x=left
+                    for ch in english:
+                        expected.append((1152+(self.port.mapping[ch]&255)-64,x))
+                        x+=self.port.widths[ch]*28/32
+                    self.assertGreater(abs((left+x)/2-origin),1)
+                    runner.draw(jp.encode('cp932'),1,expected,28,origin,
+                                centered=True,widget=bytes(old))
+                for font in (24,28,32):
+                    expected=[];x=origin-sum(self.port.widths[c] for c in english)*font/64
+                    for ch in english:
+                        expected.append((1152+(self.port.mapping[ch]&255)-64,x))
+                        x+=self.port.widths[ch]*font/32
+                    # ASSF captions are CP932. Do not manufacture UTF-8
+                    # keys that this native resource does not contain.
+                    with self.subTest(record=hex(off),font=font):
+                        runner.draw(jp.encode('cp932'),1,expected,font,origin,
+                                    centered=True,widget=changed[off:off+32])
+        fixes=[r for r in audit['rows'] if r.get('search_tab_normal_font')]
+        self.assertEqual({int(r['record'],16) for r in fixes},set(ui_layout.SEARCH_INACTIVE_MODE_ROWS))
+        # Nearby filter headings and hints must not inherit the new mode.
+        for off in range(0xA8674,0xA87F4,32):
+            self.assertEqual(raw[off:off+32],changed[off:off+32])
 
     def test_scene_caption_native_sample_inventory(self):
         cpk=self.port.cpk(scene_art.ARCHIVE)

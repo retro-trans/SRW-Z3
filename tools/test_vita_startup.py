@@ -15,7 +15,10 @@ class StartupTests(unittest.TestCase):
         from category_port import SOURCE
         if not SOURCE.exists():raise unittest.SkipTest('Private audited Vita source required')
         cls.port=Port();cls.rows={}
-        def capture(original,widths,rows,**kwargs):cls.rows.update(rows);return b'',{}
+        real_patch=U.patch
+        def capture(original,widths,rows,**kwargs):
+            cls.rows.update(rows)
+            return real_patch(original,widths,rows,**kwargs)
         with mock.patch.object(U,'patch',side_effect=capture):
             _,cls.audit=U.prepare(cls.port)
         k=cls.port.cpk(A.ARCHIVE);cls.raw=k.read(next(e for e in k.files if e['id']==A.MEMBER))
@@ -29,7 +32,7 @@ class StartupTests(unittest.TestCase):
             if mid.endswith(('_heading','_format')) or any(0xe000<=ord(c)<=0xf8ff for c in text):continue
             self.assertEqual(self.rows[row['source'].encode('cp932')],encoded(text,self.port.mapping),mid)
             verified+=1
-        self.assertEqual(verified,13)
+        self.assertEqual(verified,132)  # Current shared group; every row checked above.
         self.assertEqual(self.rows['ヒビキ'.encode('cp932')],encoded('Hibiki',self.port.mapping))
         self.assertEqual(self.rows['カミシロ'.encode('cp932')],encoded('Kamishiro',self.port.mapping))
 

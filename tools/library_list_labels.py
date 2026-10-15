@@ -19,6 +19,8 @@ ROWS={
  0xbd374:('用語名',_l10n.literal('library_list_labels.ROWS/11')),
 }
 TITLES=(0xa54f4,0xa5554,0xa55b4,0xbcc74,0xbd354)
+HINTS={0xa5434:('：表情','ui_hook:r_19631c3492e99773'),
+       0xa5454:('：台詞','ui_hook:r_a49cb27d62c078ed')}
 
 def apply(blob,mapping,widths,original):
     out=bytearray(blob);allowed=set()
@@ -41,4 +43,13 @@ def check(blob,mapping,widths):
         assert text(blob,r)==dg.encode_mixed(en,mapping),hex(r)
         assert ink(en,mapping,widths,blob[r+19])<(310 if r in TITLES else 360)
         if r in TITLES:assert not blob[r+23]&0x40
+    # These labels are translated by the shared draw hook, not repointed.
+    # Guard the actual narrow right-hand column so Expression cannot silently
+    # return and clip on PS3. Keep both icons and all control geometry intact.
+    for r,(jp,mid) in HINTS.items():
+        assert text(blob,r)==jp.encode('cp932'),hex(r)
+        assert blob[r+16:r+24]==bytes.fromhex('201f121515152600'),hex(r)
+        en=_l10n.english().text(mid)
+        right=640+struct.unpack_from('>f',blob,r+4)[0]*640+ink(en,mapping,widths,21)
+        assert right<=1264,(mid,right)
     print('PASS: all three Library list titles/name headers and both sort-mode hints. Sorting behavior unchanged.')

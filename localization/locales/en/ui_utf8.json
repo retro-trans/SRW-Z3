@@ -2,6 +2,49 @@
   "schema": 1,
   "language": "en",
   "messages": {
+    "ui_utf8:combine_start": {"text":"Once you combine,","status":"translated"},
+    "ui_utf8:form_change_no_return": {"text":"you cannot return to your current form on this map.","status":"translated"},
+    "ui_utf8:combine_confirm": {"text":"Do you want to combine?","status":"translated"},
+    "ui_utf8:sp_down_effect_help": {
+      "text": "Reduces the target pilot's SP by 10.\nNo effect if a barrier or similar effect reduces damage to 0.",
+      "status": "translated"
+    },
+    "ui_utf8:mobility_down_effect_help": {
+      "text": "Reduces the target mech's Mobility by 30 for 1 turn.\nNo effect if a barrier or similar effect reduces damage to 0.",
+      "status": "translated"
+    },
+    "ui_utf8:focus_down_effect_help": {
+      "text": "Reduces the target pilot's Focus by 5.\nNo effect if a barrier or similar effect reduces damage to 0.",
+      "status": "translated"
+    },
+    "ui_utf8:armor_down_effect_help": {
+      "text": "Reduces the target mech's Armor by 200 for 1 turn.\nNo effect if a barrier or similar effect reduces damage to 0.",
+      "status": "translated"
+    },
+    "ui_utf8:stats_down_effect_help": {
+      "text": "Halves the target pilot's CQB, RNG, HIT, EVD, DEF, and SKL\nfor 1 turn.\nNo effect if a barrier or similar effect reduces damage to 0.",
+      "status": "translated"
+    },
+    "ui_utf8:en_down_effect_help": {
+      "text": "Reduces the target mech's EN by 30.\nNo effect if a barrier or similar effect reduces damage to 0.",
+      "status": "translated"
+    },
+    "ui_utf8:sight_down_effect_help": {
+      "text": "Reduces the target mech's Sight by 30 for 1 turn.\nNo effect if a barrier or similar effect reduces damage to 0.",
+      "status": "translated"
+    },
+    "ui_utf8:barrier_pierce_effect_help": {
+      "text": "Ignores the effects of the target unit's barriers.",
+      "status": "translated"
+    },
+    "ui_utf8:ignore_size_effect_help": {
+      "text": "Ignores reductions to damage dealt caused by size differences.",
+      "status": "translated"
+    },
+    "ui_utf8:disabled_effect_help": {
+      "text": "Prevents the target unit's pilot from attacking, using Maximum Break,\ncounterattacking, or using Support Attack for 1 turn.\nNo effect if a barrier or similar effect reduces damage to 0.",
+      "status": "translated"
+    },
     "ui_utf8:sword_icon_help": {
       "text": "This icon lights up when the unit has a sword.\nThe unit may parry certain enemy attacks, nullifying them.\n",
       "status": "translated"

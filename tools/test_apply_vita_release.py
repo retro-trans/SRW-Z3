@@ -8,6 +8,14 @@ import apply_vita_release as A
 
 
 class PatcherTests(unittest.TestCase):
+    def test_output_zip_name_defaults_and_validation(self):
+        self.assertEqual(A.output_zip_name({}, 'old.zip'), 'old.zip')
+        self.assertEqual(A.output_zip_name({'output_zip_name': 'test18-install.zip'}, 'old.zip'),
+                         'test18-install.zip')
+        for value in ('../escape.zip', '/x.zip', 'C:/x.zip', 'sub/x.zip', 'x\\y.zip', '', None):
+            with self.subTest(value=value), self.assertRaises(ValueError):
+                A.output_zip_name({'output_zip_name': value}, 'old.zip')
+
     def test_copy_dry_run_hashes_and_no_overwrite(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp); src=root/'source'; pkg=root/'package'; out=root/'output'

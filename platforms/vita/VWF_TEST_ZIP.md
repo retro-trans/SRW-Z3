@@ -1,19 +1,20 @@
-# English Vita VWF test 16
+# English Vita VWF test 18
 
 Complete Vita3K test ZIP for PCSG00264. No original PKG installation or
 separate patch is required. Keep Vita firmware and font packages installed.
 
 1. Back up your current PCSG00264 installation and saves before replacing it.
 2. In Vita3K, use File > Install .zip, .vpk and select
-   `SRW-Z3-Vita-English-VWF-test-16.zip` without extracting it.
+   `SRW-Z3-Vita-English-VWF-test-18.zip` without extracting it.
 3. If prompted to replace the existing game, proceed only after your backup.
    Do not delete saves or firmware. Close the game before installation.
 4. Launch New Game and check the opening English dialogue for proportional
    spacing. Then check menus, battle subtitles, keyword links, Back Log and
    skipping dialogue. Existing saves are not modified by the package.
 
-Includes real single-letter VWF, 42,742 source-matched story records, 31,666
-battle subtitles, library/keyword text, gameplay terms, 16 suspend lines and
+Includes real single-letter VWF, 62,772 source-matched story records
+(including the full post-save scenes), battle subtitles, library/keyword
+text, gameplay terms and
 exact UI/title/route keys. English comes from the same catalog as PS3.
 
 Test02 also includes the shared English title logo,
@@ -131,9 +132,15 @@ before Scenario Select, and translates the direct Clear footer label.
 PS Store receives a position correction measured from the supplied Vita crop;
 Upload, Download, Bonus Maps, controls and online behavior remain unchanged.
 
+Test18 rebuilds the existing Vita adapters against the current shared English
+catalog after PS3 0.9.0. The PS3-specific staff-roll and ending-teaser adapters
+are not ported to Vita; those screens remain unchanged. This ZIP is an internal
+source for the separately packaged physical-Vita rePatch build, not itself a
+physical-Vita installer.
+
 This is a development test, NOT a finished port. In-game boot/layout remain
-unverified for test16. Some dynamic UI, link rectangles, other map/menu
-textures, unresolved terms and 856 suspend records still need work. The newly
+unverified for test18. Some dynamic UI, link rectangles, other map/menu
+textures and unresolved terms still need work. The newly
 ported title artwork also needs an in-game check.
 Physical Vita support is not verified. Do not mix this executable with the
 old fixed-cell pilot font or scripts; install the complete matching ZIP.

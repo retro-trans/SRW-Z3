@@ -2,6 +2,10 @@
   "schema": 1,
   "language": "en",
   "messages": {
+    "ui.trader_art:deployment_status": {
+      "text": "Deploy N/A",
+      "status": "translated"
+    },
     "ui.trader_art:r_862edfa53468e349": {
       "text": "Shield Def.",
       "status": "imported"
