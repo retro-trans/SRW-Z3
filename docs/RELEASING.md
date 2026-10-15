@@ -12,6 +12,23 @@ private testing and public catalog enrollment are separate steps; publication,
 tags and uploads require an explicit user request.
 
 
+## Public release: 0.9.2 (2026-10-15)
+
+Published05:49:33UTC, release413457514:
+https://github.com/retro-trans/SRW-Z3/releases/tag/v0.9.2.
+PS3 and Vita share the current English source. Exactly seven patch-only assets;
+PS3 original/.9.0 ISO routes and Vita generic rePatch ZIP/profile. Both ISO
+roundtrips,155Vita delta roundtrips, original-PKG app integration, uploaded and
+actual public downloads, and Vita Automatic discovery pass. Retro Trans0.5.16
+or later is required for this Vita package. No new app release was created.
+Catalog run38688992030 succeeded atf4e29d96; live/cached refresh and all prior
+identities/routes preserved. Wrapped PS3 snapshot installed:220targets,
+560folder-audit entries,40unchanged saves. Backups retained; no old cache existed.
+Private build-source checkpoints2ce0ffe/03ca540 remain private; public tag
+6906734 points to existing public docs. No full game, license or source upload.
+Physical-console and exact-build gameplay remain unverified. See
+[release notes](releases/0.9.2.md) and [validation](validation/0.9.2.md).
+
 ## Public release: 0.9.0 (2026-10-09)
 
 Published latest 2026-10-09T04:32:58Z, release 407510820:

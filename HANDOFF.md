@@ -1,5 +1,51 @@
 # Handoff
 
+**2026-10-15 RELEASE0.9.2 COMPLETE (PS3 + Vita):** published05:49:33UTC,
+release413457514, https://github.com/retro-trans/SRW-Z3/releases/tag/v0.9.2.
+Seven patch-only assets; public tag6906734 is existing public docs, private
+source remains private. All local roundtrips, actual public downloads, Vita
+original-PKG integration and Automatic discovery passed. Scoped catalog
+run38688992030 succeeded, commitf4e29d96; live/cached refresh and all old routes
+preserved without reset. No new app release. PS3 installed in game/,220targets
+and560folder-audit entries verified,40saves unchanged; backup
+work/install_backups/0.9.2_20261015_124324. No oldcache existed to move.
+Physical-console/exact-build gameplay remains untested. See docs/releases/0.9.2.md
+and docs/validation/0.9.2.md. Do not rebuild or republish these immutable assets.
+
+### Earlier preparation checkpoints (superseded by completion above)
+
+**Current publication checkpoint:** draft release413457514 exists, tagnamev0.9.2,
+targetpublic69067342257c57374d1f564066c12c78c7ac2f89. Seven patch-only uploads
+verified against sizes/SHA256; evidence work/retro-trans/gate_0.9.2/upload-verified.json.
+Do not create a duplicate draft. Both PS3 ISO roundtrips and independentvalidator
+pass; all155Vita deltas pass, public ZIP ready. Original-PKG app integration
+running(log work/vita/integration_0.9.2_local.log, session76944). PS3 install
+write running(session7233), backup work/install_backups/0.9.2_20261015_124324.
+Still unpublished. Finishintegration/install then publish, verify publicdownloads,
+dispatchscopedcatalog, verifylive/cachedroutes and Vitaautomaticdiscovery.
+
+**Latest release progress:** Vita full589-file ZIP and hardware package PASSED.
+Private fullZIPsha3924d4ea7f9abd3a05938bde0463e1771dd30b81999b3d388e4eb931caeecf74;
+private hardwareZIPsha1afee2034d5fb526b9c66749af8107b1978bb24e9a8ec56eff95e198a13439a9.
+Hardware contains155gamefiles + sanitizedauth, never upload either fullZIP.
+tools/prepare_vita_release.py dry-run is running for work/vita/retro_trans_0.9.2_20261015.
+PS3 per-file sets complete:220original+152previous patches, all decode-verified.
+PS3 original ISO patch passed; .9.0 upgrade decode stillrunning. Installation
+write stillrunning; no final install result yet. No game release published.
+
+**2026-10-15 release continuation:** PS3 hardware package and220-file snapshot
+passed; ISO SHA1f9d1d83274769decc1389a49d5fdf32fa06d58e3d1b3448dd22c24f76ba03d3,
+5,044,961,280bytes. Snapshot stored releases/0.9.2 with hash manifest.
+Per-file patch dry-run passed; write running(log work/release_0.9.2_patch.log).
+Standard original/.9.0 ISO patches running(log work/retro-trans/build_0.9.2.log).
+Install preflight passed220targets/40saves, RPCS3 closed; write running(log
+work/install_0.9.2.log), preserves old files/cache. Vita actual build finished
+plan153CPKs/2files/62772records/6735UIkeys and is writing. No game publication.
+Public repository default branch is master; verified current public docs SHA
+69067342257c57374d1f564066c12c78c7ac2f89 is suitable public tag target. Do not
+push private build source. New local work/vita/integrate092.py exercises original
+PKG-to-rePatch and public automatic discovery without logging license contents.
+
 **2026-10-15 v0.9.2 release preparation IN PROGRESS:** user requested both
 platforms and public patch-only publication. PS3 strict dry-run passed:143
 containers,62772 records,693 paths. Vita dry-run blocked in stages; diagnostic
@@ -9,6 +55,18 @@ tools/prepare_vita_release.py support current-source preparation, not publicatio
 User approved sibling Retro Trans catalog validator update and its source push;
 260 tests pass (4 platform skips), including14 catalog tests. Existing game
 downloads/routes remain untouched. Full builds/publication gates not complete.
+Validator now pushed as0009e9f (four scoped files, explicit user approval),
+GitHub Checks38680632483 passed. Main source checkpoint2ce0ffe is private;
+PS3 full build running in work/build_0.9.2_ps3_20261015. Vita native stage78
+pid parser ambiguity repaired through packing in private03ca540;4 tests pass.
+Vita preflight r3 pending; report suite32/33 passes with old0.6.3 gift replay
+fixture failure retained. User closed RPCS3 for later verified installation.
+See docs/validation/0.9.2.md; nothing published to the game release yet.
+PS3 source build PASSED and counter is0.9.2; hardware dry-run PASSED, write
+running (log work/ps3_hardware_0.9.2_package.log). Vita full preflight r3 PASSED
+(62772 records,6735 UI keys,153CPKs+2files), actual build running with --write
+to work/vita/english_0.9.2_20261015 (log english_0.9.2_build.log).
+Do not rerun the successful PS3 source build or reuse a populated output dir.
 
 **2026-10-15 combination + six teaser screenshots SOURCE COVERAGE, UNBUILT:**
 Added3 ui_utf8 strings for combination confirmation (start, shared no-return

@@ -1,5 +1,37 @@
 # Changelog
 
+## 0.9.2 — 2026-10-15 (published PS3 + Vita)
+
+- Published the authorized seven-asset patch-only release; no current private
+  source, complete game files or licenses uploaded. Both PS3 ISO routes,
+  372local per-file patches and155Vita deltas passed full round trips.
+- Retro Trans0.5.16 original-PKG integration reproduced all156Vita hardware
+  files; public Automatic discovery, actual downloads, live catalog and cached
+  refresh passed. Existing downloads/routes preserved; no new app release.
+- Installed the wrapped PS3 build:220targets and560folder-audit entries
+  verified,40saves unchanged. Recoverable old files retained; no old cache
+  existed to move. Runtime/physical-console testing remains unverified.
+- Release413457514; catalog run38688992030, commitf4e29d96.
+  See docs/releases/0.9.2.md and docs/validation/0.9.2.md for evidence/limits.
+
+### Preparation history
+
+- 2026-10-15 authorized release draft413457514 created with exactly7patch-only
+  assets; all uploaded sizes/SHA256 match. Both PS3 ISO routes and155Vita deltas
+  pass round trips. Still unpublished pending app integration/install and live
+  public/catalog checks. No private source, game files or license uploaded.
+
+- 2026-10-15 release artifact checks: all372PS3 per-file deltas decoded and
+  matched; current Vita589-file build and155-game-file hardware overlay passed
+  complete readback checks. Full-game ZIPs remain private; public patch-only
+  packaging and integration gates are still in progress.
+
+- 2026-10-15 release verification continuation: wrapped PS3 package and
+  220-file snapshot passed; per-file/whole-ISO patch round trips in progress.
+  Installation preflight protected40saves, actual installation in progress.
+  Added local-only original-PKG integration/public Vita discovery evidence
+  runner; no game publication or new app release yet.
+
 ## PS3/Vita 0.9.2 release preparation (2026-10-15)
 
 - User authorized both current-source builds and public patch-only releases.
@@ -19,6 +51,15 @@
 - Use the same checked native-record reader during Vita script packing, not
   just source matching; added full 369-record encode/readback/header-isolation
   regression and actionable blocked-member diagnostics.
+- Recorded candidate release instructions and validation status separately from
+  completion: source remains private, Retro Trans validator push is verified,
+  and the historical gift-replay fixture failure is documented without waiver.
+- Strict PS3 source build0.9.2 and hardware packaging preflight passed;26
+  additional focused tests pass. Candidate notes clarify Retro Trans0.5.16's
+  stale test18 credits/teaser coverage sentence without changing its app binary.
+- PS3 hardware/RPCS3 package completed:5,044,961,280-byte ISO, all554 files
+  checked in both filesystem trees and guarded executable permissions passed.
+  Actual patch generation and installation verification are still pending.
 
 ## Unbuilt combination dialog / teaser screenshot coverage (2026-10-15)
 
