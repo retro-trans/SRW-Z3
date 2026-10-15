@@ -57,9 +57,9 @@ def raster(token):
     return canvas.resize((32, 32), Image.Resampling.LANCZOS).tobytes()
 
 
-def patch_script(original, lines, mapping, layout_check=None):
+def patch_script(original, lines, mapping, layout_check=None, record_reader=None):
     text = original.decode('cp932')
-    source = luarec.records(text)
+    source = record_reader(original) if record_reader is not None else luarec.records(text)
     ordered = match_records(lines, source)
     out, position, stats = bytearray(), 0, []
     for match, jp, item in zip(luarec.BLOCK.finditer(text), source, ordered):

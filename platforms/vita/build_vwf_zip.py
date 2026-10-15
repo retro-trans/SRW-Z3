@@ -39,7 +39,9 @@ CATEGORIES=('stages','suspend','library','keywords','gameplay_terms','voices')
 
 def check_report(value):
     if isinstance(value,dict):
-        require(value.get('status')!='blocked','Blocked category/member')
+        require(value.get('status')!='blocked','Blocked category/member: '+json.dumps(
+            {key:value[key] for key in ('group','archive','member','issues','reason') if key in value},
+            ensure_ascii=True))
         require(not value.get('issues'),'Category has unresolved build errors')
         for child in value.values():check_report(child)
     elif isinstance(value,list):

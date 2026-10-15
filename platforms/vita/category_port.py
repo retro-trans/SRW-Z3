@@ -304,7 +304,8 @@ class Port:
                     row['layout_passed']=len(rendered)
                     if not row['issues']:
                         patched,_=patch_script(raw,rendered,self.mapping,
-                                              lambda text,payload:validate_layout(text,payload,self.widths))
+                                              lambda text,payload:validate_layout(text,payload,self.widths),
+                                              record_reader=lambda data:stage_records(data,group))
                         verify_script(raw,patched,rendered,self.mapping)
                         self.emit(relative,member['id'],patched)
                         row.update(status='loose_member_verified',patched_sha256=digest(patched),non_dialogue_bytes_unchanged=True)

@@ -16,6 +16,9 @@
   Added one native-hash/header-pinned metadata correction to match the already
   reviewed shared definition. No dialogue, stable IDs, gameplay or other
   legacy identities change; altered native input still fails closed.
+- Use the same checked native-record reader during Vita script packing, not
+  just source matching; added full 369-record encode/readback/header-isolation
+  regression and actionable blocked-member diagnostics.
 
 ## Unbuilt combination dialog / teaser screenshot coverage (2026-10-15)
 
