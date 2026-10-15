@@ -2,6 +2,12 @@
 
 ## 0.9.2 — 2026-10-15 (published PS3 + Vita)
 
+- Reformatted the public release title and notes to follow 0.9.0's structure:
+  Apply table/example, Vita steps, changes, compatibility, coverage, translation
+  process, acknowledgements, source-code guidance and contribution links.
+  Retained current 0.9.2 identities, requirements and testing limits; no asset,
+  tag, build or catalog-route changes.
+
 - Published the authorized seven-asset patch-only release; no current private
   source, complete game files or licenses uploaded. Both PS3 ISO routes,
   372local per-file patches and155Vita deltas passed full round trips.

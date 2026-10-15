@@ -1,5 +1,11 @@
 # Handoff
 
+**2026-10-15 release presentation correction:** user requested the 0.9.0
+format. Updated 0.9.2's title/notes to the same section order and style, restoring
+application table/example, acknowledgements and contribution/source guidance.
+Current 0.9.2 hashes, Vita requirements and runtime limits retained. Downloads,
+tag, installed builds and catalog routes are unchanged; no rebuild required.
+
 **2026-10-15 RELEASE0.9.2 COMPLETE (PS3 + Vita):** published05:49:33UTC,
 release413457514, https://github.com/retro-trans/SRW-Z3/releases/tag/v0.9.2.
 Seven patch-only assets; public tag6906734 is existing public docs, private
