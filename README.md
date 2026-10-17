@@ -22,6 +22,12 @@ mode with your own matching game dump, or download a patch from the release
 for manual application. Follow that release's instructions for the required
 source image and supported platform.
 
+For Vita3K, use the release's **Vita-PKG** component bundle with your original
+PKG and matching local license; Retro Trans rebuilds the English PKG locally.
+Physical Vita uses the separate **Hardware rePatch** workflow and bundle.
+You need only the package for your target, not both. Check the release notes
+for the minimum tools version and temporary-space requirements.
+
 This repository excludes Japanese script dumps; see
 [local source requirements](docs/LOCAL_SOURCE_DATA.md).
 

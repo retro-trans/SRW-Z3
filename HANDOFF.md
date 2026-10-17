@@ -1,5 +1,24 @@
 # Handoff
 
+**2026-10-17 Vita3K addition COMPLETE:** user approved both the game bundle
+and required tools update/publication. Retro Trans0.5.17 is public (release
+415564670, tag at5c5b80d); app release workflow38999640843 and264 tests pass
+(four skips). Actual public app EXE/ZIP/updater and startup verified.
+Added only VITA-PKG.json + SRW-Z3-v0.9.2-Vita-PKG-patches.zip (18,206,820bytes)
+to existing game release413457514. Its seven prior assets and public
+tag6906734 remain unchanged. All160 deltas round-trip; source and standalone
+PKG workflows each verify589 native-installed files and produce SHA256
+2efebf9e023f45df7c0dde8ae935749f03f30786af5db502cd835655752459b9.
+Original PKG/license unchanged; game images/licenses not uploaded. Gameplay
+untested. Anonymous public Automatic discovery, downloads, live/cached catalog
+routes and scoped workflow38999894068 pass. No cache reset/new PS3 build.
+Use0.5.17+ Automatic with originalPCSG00264 PKG + matchingwork.bin/.rif;
+allow12GB free. Hardware rePatch remains separate and still supports0.5.16.
+Details: docs/validation/0.9.2-vita3k.md; evidence
+work/retro-trans/vita3k_092_20261017/. Main source remains private.
+Earlier Automatic discovery claims below refer only to hardware rePatch;
+PKG output was added on October17, not included in the October15 publication.
+
 **2026-10-15 release presentation correction:** user requested the 0.9.0
 format. Updated 0.9.2's title/notes to the same section order and style, restoring
 application table/example, acknowledgements and contribution/source guidance.

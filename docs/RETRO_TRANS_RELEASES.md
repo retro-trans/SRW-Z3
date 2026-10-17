@@ -44,6 +44,20 @@ or distribute private source/game files without the relevant authorization.
 
 ## What the desktop patcher can apply
 
+**Vita3K component-PKG extension, 2026-10-17:** the user authorized adding
+Vita3K packaging to v0.9.2 and publishing the required Retro Trans 0.5.17
+reader update. This is `VITA-PKG.json` plus one flat
+`*-Vita-PKG-patches.zip`, separate from the hardware rePatch profile/ZIP and
+PS3 BUILD-MANIFEST. It contains component deltas, not a whole encrypted-PKG
+xdelta, complete game, personal license or raw auth. The app rebuilds from
+the exact original PKG and matching local license, then checks every file
+through an isolated native installation. Z3 requires the bounded 256 KiB
+profile reader in 0.5.17 and 12 GB free on the output drive. Keep all existing
+0.9.2 assets/tag unchanged; validate actual public PKG discovery separately
+from the existing live/cached PS3 catalog and hardware discovery. No fresh
+gameplay claim follows from package installation verification. Publication
+approval for this addition does not authorize future releases automatically.
+
 **Physical-Vita extension, 2026-10-09:** Retro Trans 0.5.2 adds a dedicated
 Vita rePatch tab for exact PCSG00264 v01.00 PKG + matching NoNpDrm work.bin.
 It downloads the official unmodified Vita3K tool, converts in an isolated

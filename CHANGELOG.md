@@ -1,5 +1,32 @@
 # Changelog
 
+## 2026-10-17 — Vita3K 0.9.2 addition published
+
+- User requested and authorized publishing a Vita3K component package alongside
+  0.9.2, retaining the seven existing release assets. Added a dry-run-first
+  packaging helper pinned to the verified complete 589-file Vita build and
+  original PKG; it checks all files and round-trips 160 component deltas.
+- Found the complete PKG profile exceeds Retro Trans 0.5.16's 128 KiB metadata
+  limit. A bounded reader update is required; no source checks will be removed.
+- Both packaging dry-run and actual generation passed: 160 verified deltas,
+  135,578-byte profile and 18,206,820-byte patch-only ZIP. Local tools 0.5.17
+  passes 264 tests (four skips), standalone health and isolated update checks.
+  Source and standalone EXE original-PKG integration both pass all 589
+  native-installed files and produce the same complete PKG. Original package
+  and license are unchanged; gameplay remains untested.
+- Published Retro Trans 0.5.17 at approved tools checkpoint 5c5b80d; public
+  EXE/ZIP/updater hashes and standalone health pass. Added only VITA-PKG.json
+  and the 18.2 MB Vita-PKG patch ZIP to the existing game release. Actual
+  anonymous Automatic discovery, downloads, live/cached routes and scoped
+  catalog workflow38999894068 pass. Existing seven asset identities and game
+  tag are unchanged; no game images or licenses uploaded.
+- Release notes retain the requested 0.9.0-style structure and distinguish
+  Vita3K Automatic from hardware rePatch. Allow12 GB free for the PKG workflow;
+  generic6 GB guidance is too low for Z3. Added version-neutral README guidance
+  and the component-PKG extension to the release contract.
+- Clarification: earlier 0.9.2 Automatic discovery evidence was for the
+  hardware rePatch workflow, not Automatic's Vita3K PKG output.
+
 ## 0.9.2 — 2026-10-15 (published PS3 + Vita)
 
 - Reformatted the public release title and notes to follow 0.9.0's structure:
