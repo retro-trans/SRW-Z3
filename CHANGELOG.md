@@ -1,13 +1,28 @@
 # Changelog
 
-## 2026-10-20 — v0.9.3 release preparation
+## 2026-10-20 — v0.9.3 published and verified
 
 - User authorized building and publicly publishing both PS3 and Vita.
   PS3 includes the Pilot Info default-name regression fix below; Vita is a
   synchronized rebuild, not a claim of a new Vita-specific gameplay fix.
-  Publication and Retro Trans compatibility checks are pending.
+  Published patch-only release418584027 at15:57:19UTC. All nine uploaded and
+  actual public downloads match; anonymous discovery finds both Vita formats.
+  Scoped catalog workflow39453446836 succeeded at9f2adfaa. Live and previous
+  cached catalogs route to0.9.3 without reset; old identities/assets preserved.
+  No new tools release or private-source/game-image/license upload.
+- Strict PS3 build, hardware packaging/all554 disc files,220-file snapshot
+  and220 original/145 previous per-file delta roundtrips pass. Complete Vita
+  rebuild passes589 read-back checks and reproduces the0.9.2 game ZIP exactly;
+  the new Vita bundles synchronize release metadata, not gameplay content.
+- Both Vita original-PKG integrations pass:156 hardware-overlay files and589
+  native-installed Vita3K files match verified outputs. Original PKG/license
+  unchanged. PS3 installed into game/,220 target and560 complete-disc hashes
+  verified,40 saves unchanged; previous files/cache retained in a dated backup.
+- Extended the Vita3K patch-only packager to accept an explicit source profile
+  for new versions (audit/ZIP hashes, size and component count). The original
+  pinned0.9.2 default stays reproducible; source/target checks remain mandatory.
 
-## 2026-10-20 — Pilot Info default-name regression (source fix, unbuilt)
+## 2026-10-20 — Pilot Info default-name regression (initial source checkpoint)
 
 - Screenshot2844a05a: confirmed v0.9.2's Pilot Info separator patch composes
   Japanese Hibiki/Kamishiro with a VWF space, while the existing full-name
@@ -17,13 +32,13 @@
   the existing dot-form alias remain unchanged. The build verifier and issue
   gate now require this alias alongside the separator patch.
 - Added regression coverage for the shipped failure, native draw-time lookup,
-  custom-name boundaries and original name aliases. No full game build,
-  installation, ISO replacement or publication performed.
+  custom-name boundaries and original name aliases. This initial source-only
+  checkpoint was subsequently built, installed and published as0.9.3 above.
 - Validation:21 tests pass (four new name tests, four existing separator
   tests,13 mission/table tests);210 existing dialogue-name execution cases
   pass. The complete6586-entry lookup fits with25190 extension bytes free.
   Localization checks543 compatibility views with zero issues. Actual
-  in-game verification awaits a requested build.
+  in-game verification of the new build remains pending.
 
 ## 2026-10-17 — Vita3K 0.9.2 addition published
 

@@ -12,6 +12,24 @@ private testing and public catalog enrollment are separate steps; publication,
 tags and uploads require an explicit user request.
 
 
+## Public release: 0.9.3 (2026-10-20)
+
+Published15:57:19UTC, release418584027:
+https://github.com/retro-trans/SRW-Z3/releases/tag/v0.9.3.
+PS3 Pilot Info default-name display regression fixed; Vita rebuilt with
+unchanged0.9.2 game bytes. Nine patch-only assets: five standard PS3 protocol
+files, hardware rePatch profile/ZIP and Vita3K component profile/ZIP.
+Both ISO roundtrips,155/160 Vita deltas and both original-PKG integrations
+pass; native Vita3K installation verifies589 files. All uploaded/public
+download hashes and anonymous Vita discovery pass. Retro Trans0.5.17,
+scoped catalog workflow39453446836 and catalog9f2adfaa pass live/cached
+refresh with immutable previous identities/routes and no reset.
+PS3 installed into game/,220 target and560 full-disc hashes verified,
+40 saves unchanged; previous files/cache backed up. Actual game sourcebdcb6fc
+remains private; public tag6906734 is existing public docs. No new app
+release or game/license upload. Exact-build gameplay is untested.
+See [release notes](releases/0.9.3.md) and [validation](validation/0.9.3.md).
+
 ## Public release: 0.9.2 (2026-10-15)
 
 Published05:49:33UTC, release413457514:

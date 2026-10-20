@@ -1,10 +1,49 @@
 # Handoff
 
-**2026-10-20 v0.9.3 release authorized, IN PROGRESS:** user explicitly requested
+**2026-10-20 v0.9.3 COMPLETE:** release418584027
+published15:57:19UTC at https://github.com/retro-trans/SRW-Z3/releases/tag/v0.9.3.
+All nine uploaded patch-only assets match. Both Vita original-PKG integrations
+passed:156 rePatch files and589 native-installed Vita3K files match the build;
+original PKG/license unchanged. PS3 installed in game/,220 targets and560
+full-disc audit entries verified,40 saves unchanged. Previous files/cache
+retained at work/install_backups/0.9.3_20261020_224201.
+All public downloads and both anonymous Vita Automatic discovery routes pass.
+Scoped catalog workflow39453446836 succeeded; catalog commit9f2adfaa3ab48eadcc40136d5ea8c45c84a68e2b.
+Live and previous cached-catalog refresh pass, preserving old identities/routes
+without reset. All nine0.9.2 assets and its tag remain unchanged. Public0.9.3
+tag points to existing public docs6906734; actual game sourcebdcb6fc is private.
+No app release, full game or license upload. Exact-build gameplay remains
+untested. See docs/releases/0.9.3.md, docs/validation/0.9.3.md and evidence
+work/retro-trans/gate_0.9.3. Do not rebuild or republish these immutable assets.
+Local outputs: work/ps3_hardware_0.9.3_20261020/SRW-Z3-English-0.9.3-hardware-test1.iso;
+work/vita/vita3k_0.9.3_20261020/SRW-Z3-English-0.9.3-local.pkg.
+Vita game bytes are unchanged from0.9.2; reinstallation is optional.
+
+### Preparation checkpoints (superseded by status above)
+
+**2026-10-20 v0.9.3 release authorized:** user explicitly requested
 both PS3 and Vita builds and public patch-only publication. Prepare fresh
 PS3 hardware/RPCS3, Vita rePatch and Vita3K component bundles; preserve all
 v0.9.2 downloads. Mandatory actual-download/live/cached Retro Trans gates
-remain required. No v0.9.3 build or publication completed yet.
+remain required. Source checkpointbdcb6fc is private. Strict PS3 full build
+PASSED and claimed0.9.3; hardware package, 554-file disc audit and 220-file
+snapshot PASSED. All 220 original and145 previous per-file patches decode
+correctly. Standard ISO roundtrips remain running. Vita full589-file rebuild
+PASSED; its ZIP bytes match0.9.2 (no Vita game-content changes). Packaging
+driver is running (work/vita/package_0.9.3.log). Do not duplicate builds.
+Local install dry-run passed40 saves/220 targets, but RPCS3 reopened before
+write; installation safely stopped, game/ remains0.9.2. Asked user to close
+it again and leave it closed through installation.
+Helpers: work/vita/package093.py for dry-run/write source-pinned packaging;
+work/retro-trans/gate_093.py for snapshots/integration/public/live checks.
+Catalog and prior assets already saved in work/retro-trans/gate_0.9.3.
+Draft418584027 now exists at public repo retro-trans/SRW-Z3, tag v0.9.3,
+target existing public docs6906734. Nine patch-only uploads are in progress;
+do not create another draft. Still unpublished; both ISO roundtrips and
+independent validator passed. Both Vita bundles passed155/160 delta checks.
+Vita3K native589-file installation passed; final input/output hashes pending.
+rePatch original-PKG conversion and local PS3 installation remain running.
+See docs/validation/0.9.3.md and work/retro-trans/gate_0.9.3.
 
 **2026-10-20 Pilot Info default-name SOURCE FIX, UNBUILT:** screenshot2844a05a
 matches a confirmed0.9.2 regression: status_name_separator emits a VWF space
