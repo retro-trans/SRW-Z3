@@ -1,5 +1,22 @@
 # Handoff
 
+**2026-10-20 v0.9.3 release authorized, IN PROGRESS:** user explicitly requested
+both PS3 and Vita builds and public patch-only publication. Prepare fresh
+PS3 hardware/RPCS3, Vita rePatch and Vita3K component bundles; preserve all
+v0.9.2 downloads. Mandatory actual-download/live/cached Retro Trans gates
+remain required. No v0.9.3 build or publication completed yet.
+
+**2026-10-20 Pilot Info default-name SOURCE FIX, UNBUILT:** screenshot2844a05a
+matches a confirmed0.9.2 regression: status_name_separator emits a VWF space
+between the default Japanese first/surname, but the full-name display hook
+still expects the old middle dot. Added an exact mixed-encoding alias derived
+from the existing full-name glossary term. Custom names/saves and dialogue
+readers are untouched. EBOOT verifier and issue gate require alias coverage;
+tools/test_pilot_default_name.py exercises the shipped and repaired lookup.
+Validation:21 tests plus210 dialogue-name execution cases pass; all6586 hooks
+fit unchanged extension,543 localization compatibility views/zero issues.
+No new game build/install/ISO/publication; the October15 ISO remains unchanged.
+
 **2026-10-17 Vita3K addition COMPLETE:** user approved both the game bundle
 and required tools update/publication. Retro Trans0.5.17 is public (release
 415564670, tag at5c5b80d); app release workflow38999640843 and264 tests pass

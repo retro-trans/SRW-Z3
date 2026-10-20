@@ -15,6 +15,32 @@ SOURCE = bytes.fromhex(
 SITES = (0x31b99c, 0x31b9a8)
 
 
+def mixed_hooks():
+    """Match only the fully default name after the native separator stores.
+
+    Japanese name bytes remain CP932; the space is the build's VWF cell.
+    Keep this an exact whole-string alias, never a prefix/custom-name rewrite.
+    """
+    import trdata
+    return {'ヒビキ カミシロ': trdata._ex('$$ヒビキ・カミシロ$$', __file__)}
+
+
+def check_name_hook(blob, mapping):
+    segs = eboot._segments(blob)
+    pos = eboot._off(segs, eboot.NAME_TBL)
+    entries = {}
+    while True:
+        key, value = struct.unpack_from('>II', blob, pos)
+        if not key:
+            break
+        entries[bytes(eboot._cstr(blob, eboot._off(segs, key)))] = (
+            value >> 30, eboot._cstr(blob, eboot._off(segs, value & 0x3fffffff)))
+        pos += 8
+    for jp, en in mixed_hooks().items():
+        assert entries.get(eboot._encode_marked(jp, mapping)) == (
+            0, eboot._encode_marked(en, mapping)), 'Default Pilot Info name alias missing'
+
+
 def expected(mapping):
     separator = digraph.encode_mixed(' ', mapping)
     assert len(separator) == 2, 'Pilot separator requires one VWF cell'

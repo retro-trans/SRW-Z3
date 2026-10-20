@@ -1,5 +1,30 @@
 # Changelog
 
+## 2026-10-20 — v0.9.3 release preparation
+
+- User authorized building and publicly publishing both PS3 and Vita.
+  PS3 includes the Pilot Info default-name regression fix below; Vita is a
+  synchronized rebuild, not a claim of a new Vita-specific gameplay fix.
+  Publication and Retro Trans compatibility checks are pending.
+
+## 2026-10-20 — Pilot Info default-name regression (source fix, unbuilt)
+
+- Screenshot2844a05a: confirmed v0.9.2's Pilot Info separator patch composes
+  Japanese Hibiki/Kamishiro with a VWF space, while the existing full-name
+  display alias matches the old middle dot. Added an exact mixed-encoding
+  alias using the canonical full-name glossary translation.
+- Custom and partly customized names, saved buffers, dialogue readers and
+  the existing dot-form alias remain unchanged. The build verifier and issue
+  gate now require this alias alongside the separator patch.
+- Added regression coverage for the shipped failure, native draw-time lookup,
+  custom-name boundaries and original name aliases. No full game build,
+  installation, ISO replacement or publication performed.
+- Validation:21 tests pass (four new name tests, four existing separator
+  tests,13 mission/table tests);210 existing dialogue-name execution cases
+  pass. The complete6586-entry lookup fits with25190 extension bytes free.
+  Localization checks543 compatibility views with zero issues. Actual
+  in-game verification awaits a requested build.
+
 ## 2026-10-17 — Vita3K 0.9.2 addition published
 
 - User requested and authorized publishing a Vita3K component package alongside
@@ -1090,6 +1115,9 @@
 
 ## Unbuilt source fix - Pilot Info name separators (2026-10-03)
 
+- Follow-up2026-10-20: this separator change shipped in0.9.2 but broke the
+  fully default Hibiki/Kamishiro draw-time alias, which still expected a dot.
+  The new unbuilt exact spaced-name alias above repairs that regression.
 - Screenshots0d22360b/4059aecb/8c5476dd: Pilot Info inserts a Japanese
   middle dot between western-order name fields even though the glossary
   already spells Heero Yui, Otto Mitas and Zechs Marquise with spaces.

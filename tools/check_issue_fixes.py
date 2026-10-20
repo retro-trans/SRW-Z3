@@ -430,6 +430,7 @@ def main():
     import check_search_layout
     import status_name_separator
     status_name_separator.check(b, mapping)
+    status_name_separator.check_name_hook(b, mapping)
     check_search_layout.check(b, mapping, ui_data)
     import check_command_layout
     import activation_prompts

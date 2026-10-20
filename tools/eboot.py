@@ -357,6 +357,12 @@ def load_ui_hook(paths=UI_HOOK_FILES):
     upgrade_notices=trader_upgrade_text.mixed_hooks()
     out.update(upgrade_notices)
     UI_KEY_VWF.update(upgrade_notices)
+    import status_name_separator
+    for jp, en in status_name_separator.mixed_hooks().items():
+        if jp in UI_PREFIX | UI_JOINED or (jp in out and out[jp] != en):
+            raise ValueError('Pilot Info name alias conflicts with another UI hook: ' + jp)
+        out[jp] = en
+        UI_KEY_VWF.add(jp)
     record_hooks=record_screen_labels.hooks()
     out.update(record_hooks)
     UI_JOINED.update(record_hooks)
@@ -1607,6 +1613,7 @@ def verify(orig, new, names, mapping, vwf=None):
         battle_name_transport.check(new)
         import status_name_separator
         status_name_separator.check(new,mapping)
+        status_name_separator.check_name_hook(new,mapping)
         import runtime_names
         runtime_names.verify(new, _segments(new), mapping)
         for off, jp, pua in TRAINING_STAT_CELLS:
