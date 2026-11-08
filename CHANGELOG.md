@@ -15,6 +15,8 @@
 - Local verification helper now handles rePatch's three-value result separately
   from Vita3K's two-value result; rerun passed. Use Python UTF-8 mode for public
   catalog JSON on Windows. No Retro Trans product or published asset change.
+- Linked the earlier source-only screenshot review to completed0.9.6 validation
+  so its historical build status is not mistaken for the current release state.
 
 - User approved PS3 0.9.6 with only the displayed version changed from 0.9.5,
   alongside the Vita fixes. This supersedes the mixed-version proposal below.

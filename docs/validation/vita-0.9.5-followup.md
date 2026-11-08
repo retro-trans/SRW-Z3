@@ -1,6 +1,8 @@
 # Vita 0.9.5 screenshot follow-up — source candidate
 
-2026-11-08. No new game version has been built, installed or published.
+2026-11-08 source-review record. No build was made at this review stage.
+These fixes were subsequently built and published in0.9.6; see
+[release verification](0.9.6.md) for completed delivery checks and limitations.
 The tester identified the preceding batch as 0.9.5; physical Vita versus Vita3K
 is still unconfirmed. Latest screenshots show additional menu variants.
 
