@@ -528,7 +528,7 @@ def prepare(port):
         # names. RPW's per-record adapter owns the latter; retain the shared
         # plural squad caption only for a proven Lua team-name field.
         if key in getattr(port,'native_squad_names',()) and key in {
-                'ブランチメンバー'.encode('cp932'),'機械獣'.encode('cp932')}:
+                name.encode('cp932') for name in ('ブランチメンバー','機械獣','使徒','宇宙怪獣')}:
             squad=[(v,mid) for v,mid in choices if mid.startswith('squad_names_hook:')]
             if squad and len({v for v,mid in squad})==1:
                 details.append(dict(status='native_preset_squad_preferred',messages=[mid for v,mid in choices]))
@@ -548,6 +548,7 @@ def prepare(port):
             # Resolve only these reviewed caption conflicts, using existing
             # shared wording. A later widget layout pass fits each local row.
             preferred={'修理':'ui_eboot:r_80a0b2a84e05d81a',
+                       'Ｚチップ':'ui_hook:r_9fcb3754cb1773c7',
                        'のせかえ':'ui_hook:r_e9a11621911acb19',
                        '移動':'ui_hook:r_428c2116ac3071b1',
                        '能力':'ui_hook:r_04e815a8d425827d',

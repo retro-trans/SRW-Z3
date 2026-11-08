@@ -2,6 +2,12 @@
 
 ## 0.9.5 — release preparation — 2026-11-08
 
+- Release parity regression caught three Vita caption conflicts: Z Chips versus
+  the singular glossary term, and Angels/Space Monsters versus singular unit
+  names. Prefer the existing shared UI caption only for a verified native
+  widget, and plural team captions only for native team fields. Preserve RPW
+  per-unit names. Expand exact-delivery regression assertions; rebuild Vita.
+
 - User authorized public PS3 and Vita releases, including pending translation
   fixes, plus Retro Trans DLC integration and its companion tools release.
 - PS3 includes the reviewed Bonus Scenario menu, notices and narration layout,

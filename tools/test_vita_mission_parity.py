@@ -117,7 +117,8 @@ class MissionParityTests(unittest.TestCase):
             jp='謎のプレゼント'+chr(0xff10+n)
             self.assertEqual(self.rows[jp.encode('cp932')],encoded('Mystery Gift '+str(n),self.port.mapping))
         for jp,en in (('のせかえ','Change Pilots'),('援攻．\n援防．','AT\nDF'),
-                      ('ブランチメンバー','Branch Members'),('機械獣','Mechanical Beasts')):
+                      ('ブランチメンバー','Branch Members'),('機械獣','Mechanical Beasts'),
+                      ('使徒','Angels'),('宇宙怪獣','Space Monsters'),('Ｚチップ','Z Chips')):
             self.assertEqual(self.rows[jp.encode('cp932')],encoded(en,self.port.mapping))
 
     def test_source_matched_ps3_hooks_have_a_native_delivery_path(self):

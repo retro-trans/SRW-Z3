@@ -1,5 +1,14 @@
 # Handoff
 
+**0.9.5 validation follow-up:** PS3 full build passed and packaging is running.
+Vita preflight passed but the independent native-delivery regression caught
+Z Chips/Angels/Space Monsters conflicts. Stopped only owned Vita build process
+50140 before any output existed. ui_text now selects the shared Z Chips widget
+caption and the two plural native squad labels, retaining per-record unit names.
+Re-run all nine mission-parity tests before restarting the Vita full build.
+Retro Trans 0.5.22 is PUBLIC; workflow 42460459883 and actual public EXE health,
+download hashes and isolated updater staging pass. Z3 remains unpublished.
+
 **2026-11-08 release authorized/in progress:** User confirmed public releases
 for PS3 and Vita plus Retro Trans. Target Z3 0.9.5 and tools 0.5.22. Root source
 commits remain LOCAL ONLY (public origin must never receive game source).
