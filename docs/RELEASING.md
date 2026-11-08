@@ -12,7 +12,25 @@ private testing and public catalog enrollment are separate steps; publication,
 tags and uploads require an explicit user request.
 
 
-## Public release: 0.9.5 (2026-11-08) — enrollment incomplete
+## Public release: 0.9.6 (2026-11-08)
+
+Published15:49:07UTC, release438345287:
+https://github.com/retro-trans/SRW-Z3/releases/tag/v0.9.6.
+Vita UI/layout follow-up fixes; PS3 is strictly a0.9.5 title-footer version update.
+All12 patch-only assets, ISO/component round trips, unchanged29-DLC delivery,
+actual public Retro Trans0.5.22 integrations, uploaded/public hashes, anonymous
+discovery and live/cached routing pass. Catalog workflow42496726405 succeeds at
+3d888b3008c13aa9942cf8bcbff503829742f945; earlier assets and identities unchanged.
+PS3 installed with220 matching targets, full-disc verification and44 unchanged
+saves; prior files/cache retained. Source1efcd09 is private; public tag6906734
+contains existing public docs only. No new app release or full-game upload.
+No fresh gameplay confirmation; Hibiki's reported defeat condition remains
+unresolved. See [notes](releases/0.9.6.md) and [validation](validation/0.9.6.md).
+
+## Public release: 0.9.5 (2026-11-08) — initial enrollment delayed
+
+Update with0.9.6: normal downloads recovered and catalog enrollment/routes
+through0.9.5 now pass. The following records the original publication delay.
 
 Published 08:51:39 UTC, release 438133077:
 https://github.com/retro-trans/SRW-Z3/releases/tag/v0.9.5.

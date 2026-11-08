@@ -1,6 +1,20 @@
 # Changelog
 
-## 0.9.6 release preparation — 2026-11-08
+## 0.9.6 — published 2026-11-08
+
+- Public PS3 + Vita release438345287 at15:49:07UTC. All12 patch-only assets
+  pass uploaded and actual-public download checks. Catalog workflow42496726405
+  succeeded; anonymous Vita/DLC discovery and old cached routes pass unchanged.
+- Both PS3 ISO deltas, 221 local per-file deltas and 29 unchanged DLC payloads
+  pass delivery checks. PS3 installed with recoverable backups, 220 matching
+  target hashes and44 unchanged save files.
+- Vita: all47 tests, 589 build files, 155 hardware/160 Vita3K deltas pass.
+  Actual public Retro Trans0.5.22 verifies156 overlay files and589 native PKG
+  installation files. No fresh gameplay/physical-console claim; Hibiki's
+  reported defeat condition still requires a reproducing save.
+- Local verification helper now handles rePatch's three-value result separately
+  from Vita3K's two-value result; rerun passed. Use Python UTF-8 mode for public
+  catalog JSON on Windows. No Retro Trans product or published asset change.
 
 - User approved PS3 0.9.6 with only the displayed version changed from 0.9.5,
   alongside the Vita fixes. This supersedes the mixed-version proposal below.
@@ -21,7 +35,7 @@
   Do not relabel unchanged PS3 game bytes or bypass validation. Await approval
   for mixed-version tools support; no new build or public release created yet.
 
-## Pending Vita fixes after 0.9.5 — 2026-11-08
+## Vita fixes included in 0.9.6 — 2026-11-08
 
 - Added missing native copies of Raise Stats / Learn Skills and PP Held / PP
   Cost / PP Left. Resolve the complete stat-caption DEF/Defense conflict in
@@ -37,8 +51,8 @@
 - Discover native stage GIFT reports (including D-Trader unlock / AG bonus).
   Translate complete D-Trader purchase confirmations with original or already
   translated part names, reusing shared wording rather than replacing suffixes.
-- Source-only work: no game build, installation, release, or published asset
-  replacement. Physical Vita / Vita3K retest is pending. The earlier Hibiki
+- Initially source-only; subsequently built and released as0.9.6 under explicit
+  user authorization. Physical Vita / Vita3K retest is pending. The earlier Hibiki
   defeat-condition report remains unresolved: its exact Japanese source already
   translates in the shipped table and CPU fixture; a live reproduction is needed.
 - Validation and scoped coordinates: docs/validation/vita-0.9.5-followup.md.

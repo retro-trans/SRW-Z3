@@ -1,14 +1,38 @@
 # Handoff
 
-**CURRENT REQUEST — v0.9.6 on both platforms, authorized 2026-11-08:**
-- User replaced the mixed-version proposal below: build PS3 0.9.6 from the
-  verified 0.9.5 bytes with ONLY the title footer version changed; publish it
-  with Vita 0.9.6 fixes. No mixed-version Retro Trans update is needed.
-- tools/build_version_only.py verifies all frozen base files and edits only
-  the existing uncompressed title-footer pixels, retaining archive layout.
-  Preserve old shared-content provenance; do not rebuild PS3 from new locales.
-- Release preparation is in progress; no new publication yet. Earlier source-
-  only restrictions below are superseded for this explicitly authorized build.
+**COMPLETE — public v0.9.6, 2026-11-08:**
+- Published15:49:07UTC, release438345287:
+  https://github.com/retro-trans/SRW-Z3/releases/tag/v0.9.6.
+  Both PS3 and Vita are on the latest page. All12 patch-only assets verified.
+- Vita: reported UI/layout fixes, 47 focused tests PASS; full589-file build,
+  155 hardware and160 Vita3K deltas PASS. Only eboot.bin and AIDDataPack.cpk
+  change from0.9.5. Actual public Retro Trans0.5.22 EXE verifies156 rePatch
+  outputs and589 native-installed PKG files. Original PKG/license unchanged.
+- PS3 is VERSION-LABEL-ONLY versus0.9.5. Frozen derivative changes only title
+  footer pixels in EFF member296, preserves archive layout and all other223
+  recorded files. Hardware snapshots and local release snapshot likewise differ
+  only in EFFPS3.CPK. All29 DLC payloads unchanged; profile binds new base ISO.
+- ISO: work/output/ps3_hardware_0.9.6/SRW-Z3-English-0.9.6-hardware-test1.iso,
+  5044961280 bytes, SHA256 ef98624fa827f3acda3bc29c257069c6f0b8043eba1d5e9a82577b8b64093e49.
+  Whole-ISO original155356257B / prior18410B deltas round-trip. Local per-file
+  patches:220 original +1 prior (EFF2188B), all decode-verified.
+- Installed into registered game/ folder:220 target hashes/full-disc audit PASS,
+  all44 saves unchanged. Previous files/cache retained at
+  work/install_backups/0.9.6_20261108_222431. User told RPCS3 may reopen.
+- Public download/discovery/DLC/live-and-cached gates all PASS:
+  work/output/verification-0.9.6/PUBLIC-GATE.json.
+  Catalog workflow42496726405 SUCCESS; catalog commit3d888b3008c13aa9942cf8bcbff503829742f945.
+  Older release asset identities and cached-client routes preserved, no reset.
+  GitHub normal-download504 issue no longer reproduced.
+- Actual build recipe/source commits b662729 / 1efcd09 remain PRIVATE/LOCAL.
+  Public tag6906734 uses existing public docs. No app release or private-source,
+  full game, DLC, license, auth or local install-ZIP upload.
+- Remaining: no fresh physical-console/Vita3K gameplay confirmation. Earlier
+  Hibiki defeat-condition report remains unresolved; need reproducing save and
+  device details. Do not claim every reported screen is runtime-confirmed fixed.
+- Notes/proof: docs/releases/0.9.6.md, docs/validation/0.9.6.md.
+  Prepared scripts package096.py / verify096.py / publish096.py are historical
+  completed orchestration. DO NOT recreate/upload/reinstall this version.
 
 **SUPERSEDED PROPOSAL — v0.9.6 Vita fixes with PS3 v0.9.5 carry-forward:**
 - User approved publishing the new Vita packages together with unchanged PS3
