@@ -7,6 +7,10 @@
 - Added a guarded frozen-build derivative: verify every base hash, replace only
   title-footer pixels, preserve CPK layout and all other game files. Retain the
   actual 0.9.5 translation provenance. New output only; dry-run is the default.
+- DLC carry-forward verifies all 29 payloads and the unchanged executable/font
+  base before binding them to 0.9.6; no DLC bytes or licenses are rewritten.
+- Make the new Vita regression module importable through both direct and
+  package-style unittest invocation. All 47 focused checks pass across runs.
 
 ## Superseded mixed-version proposal — 2026-11-08
 

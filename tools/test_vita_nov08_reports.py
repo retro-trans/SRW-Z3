@@ -1,6 +1,7 @@
 """User-reported Vita 0.9.5 menu regressions; memory-only candidates."""
 import sys,struct,unittest
 from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parent))
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'platforms/vita'))
 import test_vita_report_batch as previous
 from category_port import encoded
