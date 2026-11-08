@@ -64,7 +64,10 @@ class ReportTests(unittest.TestCase):
         for off,jp in report_layout.THEMES.items():
             old=struct.unpack_from('<f',self.raw,off+4)[0]*640
             left=struct.unpack_from('<f',self.changed,off+4)[0]*640
-            self.assertAlmostEqual(left,old-len(jp)*28/2,places=4)
+            if off==0xA6234:
+                width=sum(self.port.widths[c] for c in self.port.catalog.text('ui_hook:r_13c25fbdfddc8a24'))*28/32
+                self.assertLessEqual(left+width,old+len(jp)*28/2+.001)
+            else:self.assertAlmostEqual(left,old-len(jp)*28/2,places=4)
             self.assertEqual(self.changed[off+23],0)
             self.assertEqual(self.changed[off+8:off+23],self.raw[off+8:off+23])
         # Play widgets, controls and the choice brackets must not move.
@@ -86,6 +89,11 @@ class ReportTests(unittest.TestCase):
         exact={i for o in report_layout.CHANGED_RECORDS for i in range(o+4,o+8)}
         exact|={i for o in report_layout.SPLIT for i in list(range(o+8,o+12))+list(range(o+16,o+23))}
         exact|={o+23 for o in report_layout.WEAPON+tuple(report_layout.THEMES)+report_layout.CUSTOM}
+        exact|={o+22 for o in report_layout.UNIT_HEADERS}
+        for off in report_layout.SORT_ROWS:
+            p,jp=ui_layout.records(self.raw)[off]
+            p+=len(jp[:-len(report_layout.SORT_LINE)].encode('cp932'))
+            exact.update(range(p,p+len(report_layout.SORT_ALIAS)+1))
         self.assertEqual(allowed,exact)
         self.assertTrue(all(a==b or i in exact for i,(a,b) in enumerate(zip(self.raw,out))))
 

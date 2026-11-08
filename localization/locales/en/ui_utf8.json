@@ -2,6 +2,9 @@
   "schema": 1,
   "language": "en",
   "messages": {
+    "ui_utf8:rename_squad_help": {"text":"Change your squad's name.","status":"reviewed"},
+    "ui_utf8:no_switch_pilots": {"text":"No pilots are available to switch.","status":"reviewed"},
+    "ui_utf8:retry_sr_unavailable": {"text":"SR Points cannot be earned when retrying after a Game Over.","status":"reviewed"},
     "ui_utf8:combine_start": {"text":"Once you combine,","status":"translated"},
     "ui_utf8:form_change_no_return": {"text":"you cannot return to your current form on this map.","status":"translated"},
     "ui_utf8:combine_confirm": {"text":"Do you want to combine?","status":"translated"},

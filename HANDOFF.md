@@ -1,5 +1,46 @@
 # Handoff
 
+**CURRENT REQUEST — v0.9.6 on both platforms, authorized 2026-11-08:**
+- User replaced the mixed-version proposal below: build PS3 0.9.6 from the
+  verified 0.9.5 bytes with ONLY the title footer version changed; publish it
+  with Vita 0.9.6 fixes. No mixed-version Retro Trans update is needed.
+- tools/build_version_only.py verifies all frozen base files and edits only
+  the existing uncompressed title-footer pixels, retaining archive layout.
+  Preserve old shared-content provenance; do not rebuild PS3 from new locales.
+- Release preparation is in progress; no new publication yet. Earlier source-
+  only restrictions below are superseded for this explicitly authorized build.
+
+**SUPERSEDED PROPOSAL — v0.9.6 Vita fixes with PS3 v0.9.5 carry-forward:**
+- User approved publishing the new Vita packages together with unchanged PS3
+  v0.9.5 xdelta assets, clearly labeled, to keep PS3 visible on the latest page.
+- Preflight found a mandatory Retro Trans compatibility blocker: current public
+  tools 0.5.22 and main 592d0cb require the release tag / manifest target / Vita
+  profile version to agree. A v0.9.6 tag with the unchanged PS3 0.9.5 manifest
+  is rejected by Catalog with "Release tag and manifest version disagree."
+- Do not relabel the unchanged PS3 image as 0.9.6 or bypass the catalog gate.
+  Need user approval for scoped Retro Trans mixed-version support and publication
+  of any required tools update before completing this release.
+- No new build, tag, draft, upload, installation or public metadata change yet.
+  v0.9.6 was absent from GitHub at this preflight; recheck before creating it.
+
+**CURRENT TASK 2026-11-08 — Vita screenshot follow-up, source only:**
+- User explicitly requested fixes for the latest seven Vita screenshots.
+  Native adapters, shared English notices and regression tests are updated.
+  See docs/validation/vita-0.9.5-followup.md for records, scope and proof.
+- Do not build/install/publish automatically. Existing v0.9.5 outputs and public
+  assets remain unchanged; follow CLAUDE.md's batch-until-build-request rule.
+- Missing text / clipped menu labels in the latest batch have source fixes.
+  Earlier D-Trader unlock, AG reward, purchase, SR-retry and no-pilot reports
+  are covered too. Earlier Hibiki defeat-condition screenshot is NOT resolved;
+  exact-table and native-drawer tests already passed before these edits. Obtain
+  a save at that screen and distinguish physical Vita from Vita3K before claiming
+  a runtime fix. Do not reset saves or presume a stale installation.
+- Three new local-only definitions in localization/messages/ui_utf8.json:
+  rename_squad_help, no_switch_pilots, retry_sr_unavailable. Keep with private
+  source backups; their canonical English entries are tracked. No IDs renumbered.
+- Previous release/catalog work below is historical/separate, not authority to
+  publish these new changes or replace existing assets.
+
 **CURRENT 2026-11-08 15:55 — releases published, external download blocker:**
 - Z3 v0.9.5 PUBLIC at08:51:39UTC, release438133077; public tag6906734 remains
   public docs only. Tools v0.5.22 PUBLIC. Never push root private sources.

@@ -1,5 +1,44 @@
 # Changelog
 
+## 0.9.6 release preparation — 2026-11-08
+
+- User approved PS3 0.9.6 with only the displayed version changed from 0.9.5,
+  alongside the Vita fixes. This supersedes the mixed-version proposal below.
+- Added a guarded frozen-build derivative: verify every base hash, replace only
+  title-footer pixels, preserve CPK layout and all other game files. Retain the
+  actual 0.9.5 translation provenance. New output only; dry-run is the default.
+
+## Superseded mixed-version proposal — 2026-11-08
+
+- User approved a Vita-fix release carrying the unchanged PS3 v0.9.5 xdelta
+  downloads, retaining their actual filenames and target version.
+- Current Retro Trans 0.5.22 requires release/PS3/Vita versions to match.
+  Read-only reproduction rejects the carried 0.9.5 manifest under v0.9.6.
+  Do not relabel unchanged PS3 game bytes or bypass validation. Await approval
+  for mixed-version tools support; no new build or public release created yet.
+
+## Pending Vita fixes after 0.9.5 — 2026-11-08
+
+- Added missing native copies of Raise Stats / Learn Skills and PP Held / PP
+  Cost / PP Left. Resolve the complete stat-caption DEF/Defense conflict in
+  favor of the shared compact DEF label; do not translate individual kanji.
+- Scoped D-Trader's Systems / Upgrade Systems headings and quantity suffixes.
+  Hide the two extra RANK overlays on the weapon-upgrade screen.
+- Give Mech Theme its original right-edge allowance; move all four Team footer
+  Move labels left without moving numeric fields. Recenter four unit-name
+  headers and use the existing compact style, retaining the full glossary name.
+- Bind the Settings memory option's final line separately in all three native
+  arrays. Add reviewed Rename Squad help, no-switchable-pilot notice, and
+  post-Game-Over SR Point warning to the shared English catalog.
+- Discover native stage GIFT reports (including D-Trader unlock / AG bonus).
+  Translate complete D-Trader purchase confirmations with original or already
+  translated part names, reusing shared wording rather than replacing suffixes.
+- Source-only work: no game build, installation, release, or published asset
+  replacement. Physical Vita / Vita3K retest is pending. The earlier Hibiki
+  defeat-condition report remains unresolved: its exact Japanese source already
+  translates in the shipped table and CPU fixture; a live reproduction is needed.
+- Validation and scoped coordinates: docs/validation/vita-0.9.5-followup.md.
+
 ## 0.9.5 — published; catalog enrollment blocked — 2026-11-08
 
 - Published PS3 + Vita at 08:51:39 UTC, release 438133077. Exactly 12 patch-only

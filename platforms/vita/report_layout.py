@@ -9,15 +9,31 @@ from category_port import require,encoded
 SPLIT=(0xA8DF4,0xA8E14,0xA8E34,0xA8E54)
 WEAPON=(0xA0674,0xBA094)
 THEMES={0xA61D4:'専用曲',0xA6234:'機体設定曲'}
+TEAM_MOVE=(0xB2114,0xB2194,0xB21D4,0xB2214)
+UNIT_HEADERS=(0xB6754,0xB67D4,0xB6914,0xB92D4)
+SORT_ROWS=(0xA64D4,0xA65B4,0xA6EB4)
+SORT_LINE='・ソート・サブ情報の記憶'
+SORT_ALIAS='!SRT'
 CUSTOM=(0xAAA34,0xAAA54)
 HINTS={0xA5434:('：表情','ui_hook:r_19631c3492e99773'),
        0xA5454:('：台詞','ui_hook:r_a49cb27d62c078ed')}
-CHANGED_RECORDS=set(SPLIT+WEAPON+CUSTOM)|set(THEMES)
+CHANGED_RECORDS=set(SPLIT+WEAPON+CUSTOM+TEAM_MOVE+UNIT_HEADERS)|set(THEMES)
 
 
 def apply(raw,out,port,allowed):
     import ui_layout,command_layout
     native=ui_layout.records(raw);report=[]
+    from roster_library_fixes import unique
+    require(SORT_ALIAS.encode() not in raw,'Settings line alias collision')
+    for off in SORT_ROWS:
+        ptr,jp=native[off]
+        require(jp.endswith('\n'+SORT_LINE),'Settings final line changed')
+        unique(native,ptr,jp)
+        at=ptr+len(jp[:-len(SORT_LINE)].encode('cp932'))
+        payload=SORT_ALIAS.encode()+b'\0'
+        require(out[at:at+len(payload)]==raw[at:at+len(payload)],'Settings alias overlaps another edit')
+        out[at:at+len(payload)]=payload;allowed.update(range(at,at+len(payload)))
+        report.append(dict(record=off,scoped_final_line=True))
     labels=command_layout.LABELS[13:17]
     sources=('味方部隊／','敵','味方','／敵部隊')
     def x(off,value):
@@ -49,9 +65,32 @@ def apply(raw,out,port,allowed):
         # Parent option positions target the old Japanese caption center.
         # Anchor English at that caption's original left edge, inside the
         # existing brackets. This also aligns the active/inactive layers.
-        x(off,struct.unpack_from('<f',raw,off+4)[0]-len(jp)*28/1280)
+        # Mech Theme is wider than the five Japanese cells it replaces.
+        # Keep its original right edge as well as a gap before the bracket.
+        mid='ui_hook:r_13c25fbdfddc8a24' if off==0xA6234 else 'ui_hook:r_a2afffe1c396f0b3'
+        english=port.text(port.catalog.text(mid))
+        width=sum(port.widths[c] for c in english)*28/32
+        shift=(max(len(jp)*28/2,width-len(jp)*28/2)
+               if off==0xA6234 else len(jp)*28/2)
+        x(off,struct.unpack_from('<f',raw,off+4)[0]-shift/640)
         out[off+23]&=~0x40;allowed.add(off+23)
         report.append(dict(record=off,source=jp,theme_left_anchor=True))
+    for off in TEAM_MOVE:
+        require(native[off][1]=='移動' and raw[off+16:off+24]==bytes.fromhex('2027151616303420'),
+                'Team footer Move source changed')
+        # Leave the bracket, move value and terrain columns untouched.
+        x(off,struct.unpack_from('<f',raw,off+4)[0]-24/640)
+        report.append(dict(record=off,source='移動',left_shift=24))
+    for off in UNIT_HEADERS:
+        require(native[off][1]=='ニルヴァーシュｔｙｐｅＺＥＲＯ' and
+                raw[off+16:off+24]==bytes.fromhex('3a3a1a1c1c1c0140'),
+                'Unit upgrade/equipment header changed')
+        # The panel runs approximately x=784..1280. Recenter within its
+        # safe inset; native style 4 is the existing compact 23px name style.
+        # Changing requested font bytes alone does NOT change live quads.
+        x(off,(1024-640)/640)
+        out[off+22]=(raw[off+22]&0xf0)|4;allowed.add(off+22)
+        report.append(dict(record=off,unit_header_center=1024,style=4))
     # PS3 already aligns this colored substring with its sentence. Native
     # Vita records have different positions; derive their own original left
     # edge and preserve native colors, icon, font, baseline and panel geometry.
@@ -85,6 +124,19 @@ def apply(raw,out,port,allowed):
 def hooks(port,raw,existing):
     import ui_layout,command_layout,intermission_layout
     native=ui_layout.records(raw);result={}
+    from inspect_vwf import load
+    import ui_text
+    exe,info=load()
+    en=port.text(intermission_layout.PARTS[SORT_LINE])
+    for key in (SORT_ALIAS.encode(),ui_text.converted_key(SORT_ALIAS,exe,info)):
+        require(key not in existing,'Settings line alias conflicts with another hook')
+        result[key]=encoded(en,port.mapping)
+    for off in SORT_ROWS:
+        jp=native[off][1];key=jp.encode('cp932')
+        if key in existing:
+            value=existing[key]
+            require(value.split(b'\n')[-1]==encoded(en,port.mapping),'Settings last-line translation changed')
+            result[(jp[:-len(SORT_LINE)]+SORT_ALIAS).encode('cp932')]=value
     for off,en in zip(SPLIT,command_layout.LABELS[13:17]):
         result[native[off][1].encode('cp932')]=encoded(en,port.mapping)
     # Reuse PS3's compact Voice row: its reserved parentheses hold a native

@@ -123,6 +123,23 @@ def hooks(port, executable, info, regions, native, existing, blocked=()):
         raw=s.encode('cp932')
         return raw in native or any(b'\0'+raw+b'\0' in r for r in regions)
     composed=0
+    # D-Trader concatenates the original quote/suffix with an RPW part name.
+    # That name may already use the English glyph bank. Match the entire
+    # composed sentence in either state, never replace the generic suffix.
+    if (literal('「') and literal('」を購入します。') and
+            'trader_spirit_prompts' in port.catalog.manifest['groups']):
+        import rpw
+        archive=port.cpk('CommonData/MtData/rpw_data.cpk')
+        names=set(rpw.jstrings(archive.read(archive.files[0])))
+        suffix=port.text(port.catalog.text('trader_spirit_prompts:buy_suffix'))
+        for mid,d in port.catalog.document('localization/messages/parts.json')['messages'].items():
+            jp=d.get('source')
+            if jp not in names:continue
+            en=port.text(port.catalog.text(mid))
+            for middle in (jp.encode('cp932'),encoded(en,port.mapping)):
+                add('「'.encode('cp932')+middle+'」を購入します。'.encode('cp932'),
+                    '「'+en+suffix,'native_purchase_confirmation')
+            composed+=1
     import required_skill_levels
     skill_levels=0
     if literal(required_skill_levels.PREFIX):

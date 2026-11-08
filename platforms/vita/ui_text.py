@@ -400,6 +400,13 @@ def native_sources(port):
         # ASSF strings. Inventory their actual values without editing scripts
         # or player saves; unrelated/custom names remain exact-match misses.
         squads.update(jp.encode('cp932') for jp in squad_names.names(script))
+        # Report dialogs are Lua GIFT messages, not OPERATE conditions.
+        # Inventory their bounded strings too, before native line splitting.
+        gifts=re.sub(r'--[^\r\n]*','',script)
+        for block in re.finditer(r'\bGIFT_\w+\s*=\s*\{(.*?)\}',gifts,re.S):
+            for match in re.finditer(r'"((?:[^"\\]|\\.)*)"',block.group(1)):
+                value=match.group(1).replace('\\n','\n')
+                if value:strings.add(value.encode('cp932'))
         table=re.search(r'OPERATE_TBL\s*=\s*\{.*?str_tbl\s*=\s*\{(.*?)\}',script,re.S)
         if not table:continue
         for match in re.finditer(r'^\s*"([^"\r\n]*)"\s*,',table.group(1),re.M):
@@ -548,6 +555,9 @@ def prepare(port):
             # Resolve only these reviewed caption conflicts, using existing
             # shared wording. A later widget layout pass fits each local row.
             preferred={'修理':'ui_eboot:r_80a0b2a84e05d81a',
+                       # Training fills this caption dynamically from the
+                       # native stat table, bypassing the ASSF slot alias.
+                       '防御':'ui_hook:r_1568ff6298b12b96',
                        'Ｚチップ':'ui_hook:r_9fcb3754cb1773c7',
                        'のせかえ':'ui_hook:r_e9a11621911acb19',
                        '移動':'ui_hook:r_428c2116ac3071b1',

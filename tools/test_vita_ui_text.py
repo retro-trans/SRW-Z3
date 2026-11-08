@@ -374,7 +374,9 @@ class UiExecutableTests(unittest.TestCase):
         u.reg_write(UC_ARM_REG_R1,mode);u.reg_write(UC_ARM_REG_S0,bits(origin_x))
         u.reg_write(UC_ARM_REG_S1,bits(200));u.reg_write(UC_ARM_REG_S2,bits(0))
         u.reg_write(UC_ARM_REG_LR,0x200001)
-        u.emu_start(0x8100791F if centered else 0x81006E11,0x200000,count=100000)
+        # A pretranslated RPW name legitimately misses the full UI table in
+        # both centering and drawing. Allow both bounded scans to finish.
+        u.emu_start(0x8100791F if centered else 0x81006E11,0x200000,count=500000)
         self.assertEqual(u.reg_read(UC_ARM_REG_PC),0x200000)
         self.assertEqual(quads,expected if expected is not None else [(1153,100),(1154,109)])
         return u

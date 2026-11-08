@@ -12,7 +12,16 @@ ROWS={
     0xB6334:('所持\n必要\n残り','ui_hook:r_6b15af9a0057cdc8',128),
     0xB5A74:('防御','ui_hook:r_1568ff6298b12b96',76),
 }
-BLANKS={0xB6354:'ＰＰ\nＰＰ\nＰＰ'}
+BLANKS={off:'ＰＰ\nＰＰ\nＰＰ' for off in (0xB5814,0xB58B4,0xB6354)}
+for off in (0xB57F4,0xB5894):
+    ROWS[off]=('所持\n必要\n残り','ui_hook:r_6b15af9a0057cdc8',128)
+# Compact list and full shop headings are intentionally different catalog
+# entries. Bind their widgets, not the ambiguous Japanese word globally.
+for off,mid in ((0xA2694,'r_7f2318a37843ae64'),
+                (0xA26F4,'r_4b764c845ba4bb77'),
+                (0xA2AF4,'r_22a9c653a7f2b8b7')):
+    ROWS[off]=('強化システム','ui.trader_ui:'+mid,240)
+for off in (0xA27D4,0xA2B54):BLANKS[off]='個'
 # Independently inventoried native Team Setup title variants; NEXT remains
 # between the two suffix records and is deliberately not selected.
 for start in (0xA0474,0xA0774,0xA0934):
@@ -23,10 +32,10 @@ ROWS[0xA05B4]=('タッグ','ui.intermission_layout:r_58b3876c3bfc2e57',240)
 BLANKS[0xA05D4]='編成'
 for start in (0xA0434,0xA04F4,0xA0534,0xA0574,0xA0734,0xA08F4):
     ROWS[start]=('タッグ編成','ui.intermission_layout:r_58b3876c3bfc2e57',240)
-for start in (0xB5BF4,0xB5C74,0xB5ED4):
+for start in (0xA8314,0xA8394,0xA8414,0xA8494,0xB5BF4,0xB5C74,0xB5ED4):
     ROWS[start]=('パラメータ','ui_hook:r_da1174533722333f',260)
     BLANKS[start+32]='上昇'
-for start in (0xB5C34,0xB5CB4,0xB5F14):
+for start in (0xA8354,0xA83D4,0xA8454,0xA84D4,0xB5C34,0xB5CB4,0xB5F14):
     ROWS[start]=('スキル','ui_hook:r_fdeb8162976e72c1',260)
     BLANKS[start+32]='修得'
 
