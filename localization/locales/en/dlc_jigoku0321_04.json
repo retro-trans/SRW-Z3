@@ -1,0 +1,798 @@
+{
+  "schema": 1,
+  "language": "en",
+  "messages": {
+    "dlc_jigoku0321_04:r_caaab7bad760e16d": {
+      "text": "$$竜馬$$\n「Hey, club president!\n　How long do we have to keep picking up trash?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_99b162aa6aa286a2": {
+      "text": "$$アルト$$\n「Until this whole area is clean!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_58fb02434a1c40b2": {
+      "text": "$$甲児$$\n「$$竜馬$$ and $$アルト$$ are both pretty worked up.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_1c0f94acd5a8a143": {
+      "text": "$$スズネ$$\n「$$竜馬$$ was practically forced to join us\n　because he's $$陣代高校$$'s janitor.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_1263541f4071624e": {
+      "text": "$$カレン$$\n「And $$隼人$$ and $$弁慶$$ refused to come,\n　saying it had nothing to do with them.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_3bc300bbdc277d82": {
+      "text": "$$正太郎$$\n「But it's nice to see the sea getting cleaner.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_38762a09460d8b6b": {
+      "text": "$$アスカ$$\n「It's still a red sea in the end.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_7ab28e70b4d4f641": {
+      "text": "$$シンジ$$\n「Don't say that. Even if the sea is red,\n　it's not nice seeing trash floating in it.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_b05f6a6e8f3d9b24": {
+      "text": "$$アスカ$$\n「There goes the model student again.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_ec335e69f984b8b3": {
+      "text": "$$シンジ$$\n「That's not what I'm trying to be.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_0abcaf0c31978670": {
+      "text": "$$アルト$$\n「You there! If you've got time to chat,\n　get moving!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_1d6bc48b7f246730": {
+      "text": "$$シンジ$$\n「Y-Yes!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_1af20fccc3c53cfc": {
+      "text": "$$アマタ$$\n「$$アルト$$'s right.\n　Let's finish quickly and go home.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_f951916061232dcd": {
+      "text": "$$カイエン$$\n「I hope this clears up\n　the misunderstandings about us.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_4d863c3fb88a4c39": {
+      "text": "$n\n「...That doesn't matter anymore.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_44f4742c3dcce39a": {
+      "text": "$$ワッ太$$\n「Huh?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_9e701cdeb3842c21": {
+      "text": "$$宗介$$\n「The act of picking up trash itself\n　is our most important mission.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_6fd81f4abebe60c5": {
+      "text": "$$スズネ$$\n「$n... $$宗介$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_da2132b5038ec737": {
+      "text": "$$クラン$$\n「After picking up trash so many times,\n　those two seem to have truly discovered\n　the joy of serving others.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_495d61d3ec7e16f2": {
+      "text": "$$スズネ$$\n「B-but... That joy seems limited\n　to picking up trash...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_5cd353758cfe474d": {
+      "text": "$$ミシェル$$\n「That's an admirable spirit of service.\n　Really. It's a bit much for me, though.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_a653c8dec4c0f06f": {
+      "text": "$$ボス$$\n「Still, the people on this island\n　seem pretty happy about it.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_86d493e37a9799a7": {
+      "text": "Citizen\n「Thank you, $$ボランティア部$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_09d0fcc600cdd3df": {
+      "text": "Citizen\n「Thanks to you, the trash is all cleared away!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_182faded068c15ed": {
+      "text": "$$さやか$$\n「You're right.\n　That alone made coming here worthwhile.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_9c206d19bfda4bd5": {
+      "text": "$$ルカ$$\n「What's this...?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_6e558bc69acf5bf3": {
+      "text": "$$アルト$$\n「What is it, $$ルカ$$?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_d60d0818e965232f": {
+      "text": "$$ルカ$$\n「Be careful.\n　Something is approaching this area!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_5b23687574286204": {
+      "text": "$$竜馬$$\n「Hey, club president!\n　How long do we have to keep picking up trash?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_6fd86c96891ea942": {
+      "text": "$$アルト$$\n「Until this whole area is clean!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_43e4e548c0b28376": {
+      "text": "$$甲児$$\n「$$竜馬$$ and $$アルト$$ are both pretty worked up.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_d80a9688790ed583": {
+      "text": "$$スズネ$$\n「$$竜馬$$ was practically forced to join us\n　because he's $$陣代高校$$'s janitor.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_708bea61e3c43ada": {
+      "text": "$$カレン$$\n「And $$隼人$$ and $$弁慶$$ refused to come,\n　saying it had nothing to do with them.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_7b6f159eeaf4de0f": {
+      "text": "$$正太郎$$\n「But it's nice to see the sea getting cleaner.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_0827963cfd706e8d": {
+      "text": "$$シンジ$$\n「Yeah. Even if the sea is red,\n　it's not nice seeing trash floating in it.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_ff6f8bdca2dd2bc9": {
+      "text": "$$レイ#333$$\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_3f4035fd9db81258": {
+      "text": "$$シンジ$$\n「Don't you think so, $$綾波$$?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_567b361a454c4b73": {
+      "text": "$$レイ#333$$\n「Yeah...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_d22851aaafbbf8fc": {
+      "text": "$$アルト$$\n「You there! If you've got time to chat,\n　get moving!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_352534f64413d954": {
+      "text": "$$シンジ$$\n「Y-Yes!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_79f2664edb1af798": {
+      "text": "$$アマタ$$\n「$$アルト$$'s right.\n　Let's finish quickly and go home.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_a62c4e7f3c09f7ed": {
+      "text": "$$カイエン$$\n「I hope this clears up\n　the misunderstandings about us.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_1c5aa0d15ae24846": {
+      "text": "$n\n「...That doesn't matter anymore.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_53bb64ee17750ee2": {
+      "text": "$$ワッ太$$\n「Huh?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_7a7add80fde475ba": {
+      "text": "$$宗介$$\n「The act of picking up trash itself\n　is our most important mission.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_b2befefdbed1393d": {
+      "text": "$$スズネ$$\n「$n... $$宗介$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_2103f6df2ea2e447": {
+      "text": "$$クラン$$\n「After picking up trash so many times,\n　those two seem to have truly discovered\n　the joy of serving others.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_a12e3e130d896ff7": {
+      "text": "$$スズネ$$\n「B-but... That joy seems limited\n　to picking up trash...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_b6f7b219eb4bd64b": {
+      "text": "$$ミシェル$$\n「That's an admirable spirit of service.\n　Really. It's a bit much for me, though.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_91bf33c27ad39f0a": {
+      "text": "$$ボス$$\n「Still, the people on this island\n　seem pretty happy about it.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_ee220318b96ab538": {
+      "text": "Citizen\n「Thank you, $$ボランティア部$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_ce1b55e526b6277a": {
+      "text": "Citizen\n「Thanks to you, the trash is all cleared away!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_c304df6888eb78f7": {
+      "text": "$$さやか$$\n「You're right.\n　That alone made coming here worthwhile.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_c26958634526e597": {
+      "text": "$$ルカ$$\n「What's this...?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_cdb750c9d380881a": {
+      "text": "$$アルト$$\n「What is it, $$ルカ$$?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_95fda74613c97b39": {
+      "text": "$$ルカ$$\n「Be careful.\n　Something is approaching this area!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_1956994937f8171e": {
+      "text": "$$クラン$$\n「It's a Federation patrol.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_48f49f6728c15612": {
+      "text": "$$アルト$$\n「Thanks for your hard work. We're with\n　the special unit $c,\n　cleaning up this area.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_0ebc5a6f1e0f81bf": {
+      "text": "$n\n（That's our club president...\n　He knows how to handle this.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_f02c37d91387d0ad": {
+      "text": "$$甲児$$\n（Nice one, $$アルト$$.\n　This will improve our image.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_6bbd5a3c5afb87e0": {
+      "text": "Federation Soldier\n「$c?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_9796b3efa401a303": {
+      "text": "Federation Soldier\n「Oh... That bunch of thugs\n　sucking up to Director $$大塚$$, right?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_643b6eebfc0186b3": {
+      "text": "$$アルト$$\n「What!?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_291280e5f7eb9d70": {
+      "text": "$$カレン$$\n「C-calm down, $$アルト$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_32eb462c1b4999cb": {
+      "text": "$$正太郎$$\n「If we start a needless fight here,\n　it won't just cause trouble for $c,\n　but for Director $$大塚$$, too.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_1f4337d6d393fc37": {
+      "text": "$$アルト$$\n「Ah, right...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_4740e748fae085ee": {
+      "text": "Federation Soldier\n「Fierce battles are raging around the world,\n　and you're out picking up trash?\n　It must be nice to have it so easy.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_b76524cd840e1d37": {
+      "text": "$n\n「So you don't know\n　how wonderful picking up trash is.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_730ffe18400abfc2": {
+      "text": "$$宗介$$\n「That's a shame. We may be allies,\n　but we can never be true comrades.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_ffe0fca26da5cd38": {
+      "text": "$$カイエン$$\n「You two, keep your mouths shut.\n　You'll only complicate things...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_bfb27f9eb2f7073e": {
+      "text": "Federation Soldier\n「Whatever. Just stay out of our way.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_859dfa27bcaafe30": {
+      "text": "Federation Soldier\n「We detected what looked like\n　a $$ジェミニス$$ force nearby,\n　so we're here to investigate.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_71ebf05996a4b0fd": {
+      "text": "$$アマタ$$\n「$$ジェミニス$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_6214c11b1bca811e": {
+      "text": "$$ルカ$$\n「Look out!\n　A force matching that description is here!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_8eaf6f3098ffed12": {
+      "text": "$$竜馬$$\n「So you bastards showed up, $$ジェミニス$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_cf507214fe955d75": {
+      "text": "$$アルト$$\n「All units, spread out!\n　We'll intercept them!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_2113dcbabdfc758a": {
+      "text": "Federation Soldier\n「Don't interfere!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_4b0e43ba6a5f2f5b": {
+      "text": "$$スズネ$$\n「Huh...?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_6a74519e1fc29c4b": {
+      "text": "Federation Soldier\n「We'll intercept them.\n　You can back us up.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_5b992878fee054b5": {
+      "text": "$$カレン$$\n「This isn't the time for that!\n　We're up against $$ジェミニス$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_95a3dd16c2c4cc3e": {
+      "text": "Federation Soldier\n「Shut up, you bunch of thugs!\n　We'll protect this island!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_4a14ec0c511c7f0d": {
+      "text": "$$ミシェル$$\n「What's the plan, $$アルト$$?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_20cf167c0ec0d4d5": {
+      "text": "$$アルト$$\n「...We can't afford to cause trouble.\n　We'll follow their orders.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_b591d812c96c6c99": {
+      "text": "$$ワッ太$$\n「Whaaat?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_e350fa099c1ab072": {
+      "text": "$$アルト$$\n「If that's how it is, we'll go all out.\n　We'll let them rack up the kills!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_fb05d8e5f1ee93e5": {
+      "text": "$n\n「We're going to assist them...?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_c33bd700553abf91": {
+      "text": "$$甲児$$\n「But if we drag our feet,\n　the kids who came to watch us\n　will be in danger.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_feee5c91826230e1": {
+      "text": "$$アルト$$\n「Of course we'll protect those kids, too.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_bccc48e1964ad22d": {
+      "text": "$$カレン$$\n「So we can't let the enemy get in there!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_f8736aaaa216c766": {
+      "text": "$$アルト$$\n「The longer this takes, the worse it gets for us.\n　We'll finish in under five minutes!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_d1ec2522c87c361d": {
+      "text": "$$スズネ$$\n「So each of those three Federation pilots\n　must get at least one kill. We must destroy all enemies\n　in five minutes and protect the children's area.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_3599f0a4343fd95c": {
+      "text": "$$宗介$$\n「And naturally, if even one friendly unit\n　is shot down, it is over.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_3bc7834a5bf3ee76": {
+      "text": "$$シンジ$$\n「That's pretty tough.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_366814efdc8b5800": {
+      "text": "$$竜馬$$\n「You think you can't handle it?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_9be1a4c10bb62515": {
+      "text": "$n\n「No... We'll pull it off.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_94a88c90e557e16e": {
+      "text": "$$アルト$$\n「After being called a bunch of thugs,\n　we've got to show them at least this much.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_1c208ca0cbf26f28": {
+      "text": "$$甲児$$\n「Let's do it, everyone!\n　Operation $c Cleanup!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_5b7ee307a700171a": {
+      "text": "$$スズネ$$\n「Do your best, everyone!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_8d8f065c932da30a": {
+      "text": "$n\n「Watch us, $$ジェミニス$$!\n　And you regular army soldiers, too!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_f5432119677514f7": {
+      "text": "$$アルト$$\n「All right! Mission complete!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_4e5c8e989c4a7691": {
+      "text": "Federation Soldier\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_adec86483b13599a": {
+      "text": "Federation Soldier\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_2cf701bbcde3ec13": {
+      "text": "Federation Soldier\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_c17c58fdba72005e": {
+      "text": "$$竜馬$$\n「What's wrong, soldier?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_1fe8564d2b959317": {
+      "text": "Federation Soldier\n「...You win.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_f527e012803f7f1c": {
+      "text": "Federation Soldier\n「We're not idiots. After fighting alongside you,\n　we know how good you are.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_4b1247bd3ca4905d": {
+      "text": "Federation Soldier\n「And last time we came, this island\n　was full of rubble and trash.\n　You're the ones who cleaned it up.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_00c55e25f87b71d0": {
+      "text": "Federation Soldier\n「Sorry, $c.\n　It looks like we had you all wrong.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_338f3b27e51dcc41": {
+      "text": "$$甲児$$\n「As long as you understand now, it's fine.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_d91d4bc2d52b61c4": {
+      "text": "$$カレン$$\n「That's right.\n　We're comrades fighting for the same goal.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_0c8ea89b07432421": {
+      "text": "Federation Soldier\n「Thank you.\n　It's reassuring to know\n　we have allies like you.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_4dbfba00ba7744ee": {
+      "text": "Federation Soldier\n「If we get to fight together again,\n　we'll be the ones helping you next time.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_be100a32b731708d": {
+      "text": "$$宗介$$\n「It is not too late to start now.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_702f82442fcec8a9": {
+      "text": "Federation Soldier\n「Huh...?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_b1e38da4e8775ffe": {
+      "text": "$$宗介$$\n「That battle created more trash.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_d2f1bf5ab2f0e41a": {
+      "text": "$n\n「Come pick up trash with us.\n　You'll enjoy it more and more.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_2acc8ade0cc6dfa2": {
+      "text": "Federation Soldier\n「Uh, sure...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_3dad695c99e9e052": {
+      "text": "Federation Soldier\n「W-well, then... We'll join you.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_66d4ae3a21caf881": {
+      "text": "$$スズネ$$\n「Then let's all get back to picking up trash!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_0c18da7b3a37825d": {
+      "text": "$$シンジ$$\n「I wonder if this was for the best...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_63249745ffae61b6": {
+      "text": "$$アスカ$$\n「Don't ask me.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_abdb034ae8509702": {
+      "text": "Federation Soldier\n「We're not idiots. After fighting alongside you,\n　we know how good you are.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_3ff2e21207d1d1d3": {
+      "text": "Federation Soldier\n「And last time we came, this island\n　was full of rubble and trash.\n　You're the ones who cleaned it up.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_e51ecf6d6aa42e75": {
+      "text": "Federation Soldier\n「Sorry, $c.\n　It looks like we had you all wrong.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_47ddabb7b60131c2": {
+      "text": "$$甲児$$\n「As long as you understand now, it's fine.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_b025267f22788233": {
+      "text": "$$カレン$$\n「That's right.\n　We're comrades fighting for the same goal.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_ec1a06a7023bf72c": {
+      "text": "Federation Soldier\n「Thank you.\n　It's reassuring to know\n　we have allies like you.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_8805f96e52aaa462": {
+      "text": "Federation Soldier\n「If we get to fight together again,\n　we'll be the ones helping you next time.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_124591cb154fae64": {
+      "text": "$$宗介$$\n「It is not too late to start now.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_7bdb6fecc8b3bde8": {
+      "text": "Federation Soldier\n「Huh...?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_4bf9b05b5f948170": {
+      "text": "$$宗介$$\n「That battle created more trash.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_eaa52d152f444bfd": {
+      "text": "$n\n「Come pick up trash with us.\n　You'll enjoy it more and more.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_b4bc9e9435b58e6f": {
+      "text": "Federation Soldier\n「Uh, sure...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_a9227573166977a9": {
+      "text": "Federation Soldier\n「W-well, then... We'll join you.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_b0600ab9a9e8559d": {
+      "text": "$$スズネ$$\n「Then let's all get back to picking up trash!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_7cbc63dad295f862": {
+      "text": "$$シンジ$$\n「I wonder if this was for the best...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_07f53c816e0a51f5": {
+      "text": "$$レイ#333$$\n「I don't know.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_2d09c6f6a2d990ea": {
+      "text": "$$アマタ$$\n「We wiped out the enemy, but...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_3c5fcfc484a51913": {
+      "text": "$$カイエン$$\n「So the mission failed.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_0476ffd10c764b0e": {
+      "text": "Federation Soldier\n「See you, thugs.\n　Thanks for the assist.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_48c6c1ecfea6fe4a": {
+      "text": "$$ミシェル$$\n「They're pretty full of themselves...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_2b3479c4cf0680f4": {
+      "text": "$$アルト$$\n「Damn it!\n　They have no idea what we went through!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_e370696b8936b08c": {
+      "text": "$$カレン$$\n「Nice work!\n　That's the regular army for you!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_9d7b02c5e728b7aa": {
+      "text": "Federation Soldier\n「Y-yeah...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_9af213fc64e0afec": {
+      "text": "Federation Soldier\n（They... gave me perfect support\n　so I could shoot down the enemy...）",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_d7f1c506e78e55ff": {
+      "text": "$$ワッ太$$\n「Wow!\n　You Federation soldiers are good!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_0c705091f748360e": {
+      "text": "Federation Soldier\n「W-well, sure...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_9eb8599304125b2f": {
+      "text": "Federation Soldier\n（Who are these people...?\n　They practically handed me that kill.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_a072aa25e5f521e0": {
+      "text": "$$さやか$$\n「You did it!\n　We really can count on you soldiers.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_24e1a808a1609a1a": {
+      "text": "Federation Soldier\n「Heh... You're too kind.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_53128ce8f154fd06": {
+      "text": "Federation Soldier\n（But I only got that kill thanks to their help.\n　These people are unbelievably good...）",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_03b5db9ce98fb8d6": {
+      "text": "$$ワッ太$$\n「Soldier!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_3915fb4102f1c1dd": {
+      "text": "$$アルト$$\n「Damn it!\n　Now it's all been for nothing!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_817b2773b4ed563e": {
+      "text": "$$正太郎$$\n「Aaaaah!!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_1cc233cbc8c80af7": {
+      "text": "$$ワッ太$$\n「$$正太郎$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_3ce2f3e58cfdc3ba": {
+      "text": "$$アルト$$\n「Damn it!\n　We... couldn't protect the island!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_e180b22d18f48d38": {
+      "text": "$$スズネ$$\n「Five minutes have elapsed!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_e598c2a0b27e7f50": {
+      "text": "$$アルト$$\n「Club president to all units!\n　We'll finish this in the next minute!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_4d2a9066c4e7b27f": {
+      "text": "$n\n「It's been over five minutes?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_10340119af3ed6db": {
+      "text": "$$竜馬$$\n「This is bad!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_23a9c7ab620ab112": {
+      "text": "$$正太郎$$\n「Aaaaah!!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_4f0aca6deda07883": {
+      "text": "$$ワッ太$$\n「$$正太郎$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_8fe40600ce62dfbc": {
+      "text": "$$アルト$$\n「Damn it!\n　We... couldn't protect the island!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_ff4ce5f3cf96b617": {
+      "text": "$$アルト$$\n「Let's go, $$ルカ$$! We'll show those people\n　who think we're just a trash-picking crew!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_d73c21f119847e35": {
+      "text": "$$ルカ$$\n（Maybe not $c,\n　but I can see why they'd think that\n　about the $$ボランティア部$$...）",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_89766f5ffaa912d4": {
+      "text": "$$クラン$$\n「Get fired up, $$ミシェル$$!\n　We'll show the people who insulted us\n　the power of $c!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_c2df6b71e3b4b6ec": {
+      "text": "$$ミシェル$$\n「You don't have to tell me!\n　My specialty is sniping,\n　not picking up trash!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_451f726d4299ea35": {
+      "text": "$$甲児$$\n「Clean the island, improve our reputation,\n　and clear out the scum of the Earth, $$ジェミニス$$!\n　Three birds with one stone!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_e3d111e8bb190cb1": {
+      "text": "$$さやか$$\n「We really can't get away\n　from picking up trash, can we...?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_7c0d3c51f9a11ca0": {
+      "text": "$$竜馬$$\n「I'll get you for this, $$隼人$$, $$弁慶$$!\n　Dumping all the trash-picking on me!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_ab97c2b2418ea732": {
+      "text": "$$カレン$$\n「Don't complain.\n　Red suits you, $$竜馬$$,\n　but so does black.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_2ddff5064af78db4": {
+      "text": "$$宗介$$\n「Do not fall behind, $$ボス$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_050d0532c4b24bfe": {
+      "text": "$$ボス$$\n「Don't be ridiculous, $$宗介$$!\n　How am I supposed to keep up with $$アーバレスト$$?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_d583fcea31bdad2e": {
+      "text": "$$宗介$$\n「That is a matter of operator skill.\n　After this battle, ask $$マオ$$\n　to put you through retraining.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_475f7653621a91b5": {
+      "text": "$$ボス$$\n「A-anything but that!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_f228ae702350849b": {
+      "text": "$$アマタ$$\n「Let's go, $$シンジ$$!\n　We're going to make this mission a success!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_d69dc027cba3003f": {
+      "text": "$$シンジ$$\n「Right, $$アマタ$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_3c3735172a480b72": {
+      "text": "$$カイエン$$\n（Those two have really grown stronger.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_1f418b5594cea300": {
+      "text": "$$アスカ$$\n「Let's go, $$エコヒイキ$$!\n　You'd better keep up!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_f87fb889124bfaef": {
+      "text": "$$レイ#333$$\n「All right.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_79c90de32a79212d": {
+      "text": "$$アスカ$$\n「Oh, come on!\n　Show some fighting spirit!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_33f7fd55913419e8": {
+      "text": "$$レイ#333$$\n「You're... starting to sound\n　like $$赤木$$ and $$ノリコ$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_473d9a88b4ca96e7": {
+      "text": "$$アスカ$$\n「Wha!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_4de6ac85c63bac12": {
+      "text": "$$正太郎$$\n「Go, $$ブラックオックス#robot$$!\n　You're a special member\n　of the $$ボランティア部$$, too!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_4c92652c9b1adf6f": {
+      "text": "$$ブラックオックス#pilot$$\n「!!!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_ce90563a934d49fb": {
+      "text": "$$正太郎$$\n「Haha! Does that make you so happy?\n　Do your best, $$オックス$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_4fb296e63cb1fb46": {
+      "text": "$$ワッ太$$\n「Let's go! $$竹尾ゼネラルカンパニー$$\n　gets the job done, no matter\n　how tough the request!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_6d77e72dbbcd7dfe": {
+      "text": "$n\n（I could learn from $$ワッ太$$'s positive attitude.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_9dc59affd40f32fc": {
+      "text": "$n\n「If we can't handle a mission like this,\n　we'll never win the battles ahead, $$アマタ$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_0cea115be526a319": {
+      "text": "$$アマタ$$\n「I know!\n　We'll make it a success!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_d36072babd12aeb4": {
+      "text": "$$シンジ$$\n（We're doing $$ボランティア部$$ work...\n　But $$アスカ$$ isn't here...）",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_09ee921a85025fd3": {
+      "text": "$$レイ#333$$\n「$$碇$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_fae689f2a1057b61": {
+      "text": "$$シンジ$$\n（I'll work hard enough for $$アスカ$$, too...!\n　That's what I can do for her right now!）",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_91c6d0bb53854ecc": {
+      "text": "$$正太郎$$\n「Will helping those soldiers really\n　improve $c's reputation...?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_42a3149105314ab8": {
+      "text": "$$ワッ太$$\n「It's what they call schmoozing.\n　It happens all the time in the adult world.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_62ecd978c667bd29": {
+      "text": "$$正太郎$$\n「You know a lot about this, $$ワッ太$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_d441e6cc908ac01b": {
+      "text": "$$ワッ太$$\n「The working life is tough in all sorts of ways!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0321_04:r_b2aab8873350ea1f": {
+      "text": "$n\n「Ah!」",
+      "status": "translated"
+    }
+  }
+}

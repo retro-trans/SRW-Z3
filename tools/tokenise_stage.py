@@ -53,7 +53,9 @@ KNOWN = {
 # never converted automatically: the English is an ordinary word, so a match
 # is not evidence the glossary term is what the line means
 ORDINARY = {"an", "angel", "boss", "king", "lady", "president", "princess",
-            "queen", "sphere", "will", "zero", "sensei", "hill", "roger"}
+            "queen", "sphere", "will", "zero", "sensei", "hill", "roger",
+            "knight", "learner", "red devil",
+            "00"}  # Numeric robot shorthand needs manual review, not 100% -> 1$$...$$.
 # a surname the glossary keys to ONE series that a DIFFERENT series' character
 # also carries. ORDINARY cannot catch these -- the English is a name, not an
 # ordinary word -- and neither can the round trip, because both people expand
@@ -64,6 +66,8 @@ SHARED_SURNAME = {
     # `赤木博士` is Evangelion's Ritsuko Akagi, and tokenising her would put
     # her name under a Dai-Guard rename.
     "赤木": ("博士",),
+    # Mount Akagi is not Full Metal Panic!'s Ryuunosuke Akagi.
+    "赤城": ("赤城山",),
 }
 
 

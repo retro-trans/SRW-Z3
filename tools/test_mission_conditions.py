@@ -91,6 +91,13 @@ class MissionConditionsTests(unittest.TestCase):
         with self.assertRaisesRegex(AssertionError, 'Mission line conflict'):
             mission.line_hooks(contradictory)
 
+    def test_episode5_split_sr_reassembles_without_losing_the_boundary(self):
+        source='敵ユニットをマップ端手前のラインを越えさせないで\nマップをクリアする。'
+        for prefix in ('','１．','２．','３．'):
+            jp=prefix+source
+            self.assertEqual('\n'.join(self.hooks[line] for line in jp.split('\n')),self.hooks[jp])
+            self.assertIn("line before the map's edge",self.hooks[jp])
+
     def test_all_hooks_fit_existing_extension_and_are_emitted(self):
         # Rebuild ONLY the table in memory, never save/boot an executable.
         root = Path('work/build_0.6.17_english_namefix_20260919')

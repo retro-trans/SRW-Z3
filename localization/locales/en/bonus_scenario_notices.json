@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "language": "en",
+  "messages": {
+    "bonus_scenario_notices:6e5788": {
+      "text": "Units and pilots in bonus scenarios do not reflect\nthe main story's upgrades, levels or other stats.\nTag Tension does not rise during bonus scenarios,\nbut tag teams start with Tag Tension at MAX.",
+      "status": "reviewed"
+    },
+    "bonus_scenario_notices:6e45d0": {
+      "text": "This menu requires a bonus scenario or PlayStation Store access.",
+      "status": "reviewed"
+    },
+    "bonus_scenario_notices:6e4700": {
+      "text": "Connect to PlayStation Store to purchase this scenario?\n",
+      "status": "reviewed"
+    },
+    "bonus_scenario_notices:6e4758": {
+      "text": "This scenario has not been downloaded.\nOpen the Download List to download it?\n",
+      "status": "reviewed"
+    },
+    "bonus_scenario_notices:6e47e8": {
+      "text": "The current user does not have\npermission to access this content.",
+      "status": "reviewed"
+    },
+    "bonus_scenario_notices:6e4848": {
+      "text": "The requirements for this scenario have not been met.\nClear Episode %d to unlock this scenario.",
+      "status": "reviewed"
+    },
+    "bonus_scenario_notices:6e48d8": {
+      "text": "Start this scenario?",
+      "status": "reviewed"
+    },
+    "bonus_scenario_notices:6e4908": {
+      "text": "Claim this bonus?",
+      "status": "reviewed"
+    },
+    "bonus_scenario_notices:6ec4d0": {
+      "text": "Failed to load the bonus scenario.",
+      "status": "reviewed"
+    },
+    "bonus_scenario_notices:6ec500": {
+      "text": "The current user does not have\npermission to access this content.",
+      "status": "reviewed"
+    },
+    "bonus_scenario_notices:713148": {
+      "text": "Bonus scenario content was not found.",
+      "status": "reviewed"
+    },
+    "bonus_scenario_notices:713178": {
+      "text": "The current user does not have\npermission to access this content.",
+      "status": "reviewed"
+    }
+  }
+}

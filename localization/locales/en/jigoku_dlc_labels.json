@@ -1,0 +1,786 @@
+{
+  "schema": 1,
+  "language": "en",
+  "messages": {
+    "jigoku_dlc_labels:28aaa4ace2b93ae8c85e": {
+      "text": "Destroy all enemies.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:0e6bb82ed75b659447f4": {
+      "text": "$$ヒビキ$$ is shot down.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:800460088af8e07eaaea": {
+      "text": "There are no SR Points\nin downloadable content.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:3997eb75096326dbc24f": {
+      "text": "$$キリコ$$ is shot down.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:d4c7fc52ac591b01154a": {
+      "text": "Any ally unit is shot down.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:8312ebc74da5a7fb211a": {
+      "text": "An enemy unit reaches the line.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:7db2becacea8d46d7717": {
+      "text": "Destroy all enemies within 5 turns.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:5d62af3a2d496c2d8ff9": {
+      "text": "Turn 6 begins.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:0301042f0aae81abd0df": {
+      "text": "Shoot down $$トライダーＧ７$$ within 5 turns.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:8d86f1868f63f71ba713": {
+      "text": "None.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:112f62aa11cf97b48922": {
+      "text": "$$スズネ$$ is shot down.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:10a4bcf30cb58eb9c58d": {
+      "text": "Destroy all enemies this turn.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:15ed21f88f536251be33": {
+      "text": "The next turn begins.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:b131a953e0f3feb983c6": {
+      "text": "Shoot down at least 30 enemies within 6 turns.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:409992f8a94a5012c174": {
+      "text": "$$アマタ$$ is shot down.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:cfcde54ac7320ca130be": {
+      "text": "Turn 7 begins.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:823f5899e94f0091f8ae": {
+      "text": "An enemy unit reaches the map's western edge.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:d4aae46a161138155891": {
+      "text": "Defeat all foes within 5 turns of $$デストロイモード$$ activating.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:238798450f950413e20b": {
+      "text": "5 turns pass after $$デストロイモード$$ activates.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:b16c95987b7c6b573fc7": {
+      "text": "$$バサラ$$ is shot down.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:7d0fdd20ac2694c42864": {
+      "text": "An enemy unit reaches the map's edge.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:e1061fb330d5b89d0fbf": {
+      "text": "$$ロジャー$$ is shot down.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:601628be65d6dee63637": {
+      "text": "All ally units are shot down.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:9464b2607a734ab90586": {
+      "text": "Shoot down $$グレンラガン$$.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:82ac089d110ca1277df7": {
+      "text": "Shoot down $$ガンバスター$$.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:e382423340092db904a4": {
+      "text": "Defeat all foes within 3 turns after $$宇宙怪獣$$s arrive.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:10ac94bf18a9ccce7f39": {
+      "text": "3 turns pass after the $$宇宙怪獣$$s arrive.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:772de402368423d3043d": {
+      "text": "Shoot down $$マオ$$'s $$Ｍ９　ガーンズバック$$.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:3e65413b8e2d0f94be97": {
+      "text": "$$宗介$$ is shot down.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:82808aa3bd111d97ce9e": {
+      "text": "$$テッサ$$ is shot down.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:dafbf8c1f47efff1c7fe": {
+      "text": "An allied battleship is shot down.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:1e4f4be5b310d8e18d80": {
+      "text": "Shoot down $$真ゲッター１$$.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:dbfdd7f746e9eaaf4624": {
+      "text": "None",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:53adabdc7d0bfdb15c32": {
+      "text": "Turn 4 begins.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:628910733a4079675aac": {
+      "text": "Destroy all enemies within 5 turns.\nEach of the three allied NPCs must shoot down\nat least one enemy.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:af96bca87dd886ed5162": {
+      "text": "The victory conditions are not met.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:cc8f89486a5ee755cc89": {
+      "text": "Any ally unit (including Federation soldiers) is shot down.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:0fe8be059013198c6543": {
+      "text": "An enemy unit enters the designated area.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:a0ced4b51fd553b85cfe": {
+      "text": "Any allied battleship is shot down.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:cea239591bab8d1836fe": {
+      "text": "$$ガドライト$$ or $$アンナロッタ$$ is shot down.",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:a5def7fa7d3203607486": {
+      "text": "$$ＤＥＭ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:1f3e4af90cffcb0f9d23": {
+      "text": "Target",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:f40071a8a6477cba826d": {
+      "text": "???",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:ffd3999cce9a7ee53a29": {
+      "text": "$$キリコ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:36c7e477c5cdb9789ad4": {
+      "text": "$$ウルズ$$ 2",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:1a02b63349c81ca01678": {
+      "text": "$$ウルズ$$ 6",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:6a9be9fc99ba32070469": {
+      "text": "$$ＡＴ$$ Pilot",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:88301ed46e9c41e4093b": {
+      "text": "$$ＡＳ$$ Pilot",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:6b4bcd9fc7a3903ede28": {
+      "text": "$$ＴＤＤ－１$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:3e54b1f61d1ae2b55086": {
+      "text": "$$チームＤ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:47bcb4ab522b53e41209": {
+      "text": "Mercenaries",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:505a37e3595eb31f1aba": {
+      "text": "$$２１世紀警備保障$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:3d15d20e649ef5f1f453": {
+      "text": "$$竹尾ＧＣ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:3801c13b86764dc49d77": {
+      "text": "Terrorists",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:072d812c28cbba41ce9d": {
+      "text": "$$ジェニオン$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:50ad8720a24ddc42d4a6": {
+      "text": "Dummy",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:cbae964fae16b9d7a3a2": {
+      "text": "$$エレメント$$s",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:e7617f4a58c1b966813e": {
+      "text": "$$ボランティア部$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:a6afca75590a34ebc242": {
+      "text": "$$アブダクター$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:716553beb50cf37ab234": {
+      "text": "Event",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:d94cc459a418529a56b4": {
+      "text": "$$ＩＣＰＯ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:7937936f88bfec5c442f": {
+      "text": "$$クラッシャー隊$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:bd89b0e9946a2f9e75a5": {
+      "text": "$$ロボットマフィア$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:80ef1db64b6262ee03a1": {
+      "text": "Psychic",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:0b3bdb2d3e9c1e2a45ed": {
+      "text": "$$ヒイロ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:eed31096afe6ce6bcf7c": {
+      "text": "$$デュオ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:92714e9ccb61086ac702": {
+      "text": "$$ソレスタルビーイング$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:315611da5b5890c6c14d": {
+      "text": "$$五飛$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:521b811881ecade9b620": {
+      "text": "$$トロワ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:b8956950c358fb3b88e4": {
+      "text": "$$カトル$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:754512b31a92cbef3e39": {
+      "text": "$$ロンド・ベル$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:c1da02d06a17bd69f252": {
+      "text": "$$ネオ・ジオン$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:1860514a0aeeb6baa8b5": {
+      "text": "$$ガムリン$$ & $$桂$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:7e8905fbda58efa73dac": {
+      "text": "$$アルト$$ & $$ルカ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:7a863ad0dec65e3c2574": {
+      "text": "$$ミシェル$$ & $$クラン$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:b85f63a6b79a9e61847f": {
+      "text": "$$アルテア$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:9a665ce1e9bfbbd5a0dc": {
+      "text": "$$バジュラ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:b67318dccb859c37affe": {
+      "text": "$$Ｆ　Ｂｏｍｂｅｒ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:0e11f558113c29683f2b": {
+      "text": "$$プトレマイオス２改$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:a7a2645006884e837ee5": {
+      "text": "$$シン$$ & $$カミーユ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:cf3f5bc24eeecc72d8a8": {
+      "text": "$$キラ$$ & $$刹那$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:44dc53c4bcb0e4e9fa4d": {
+      "text": "$$ヒイロ$$ & $$ロックオン$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:613a82a99308777cc1db": {
+      "text": "$$ジェミニス$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:136845c2a42ed517fdb6": {
+      "text": "Negotiator",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:978aa68ab0b48ed25c58": {
+      "text": "$$ベック$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:a8a8d3936245fa8499de": {
+      "text": "Z",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:a8110c4021ba72700133": {
+      "text": "$$ガウルン$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:bfe8c6a2dedd49156f9c": {
+      "text": "$$タクマ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:6fb1bd4a03a7934727d7": {
+      "text": "$$ダンカン$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:16c74af2ce4b13862e34": {
+      "text": "$$グーラ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:86d33d936affab68a82f": {
+      "text": "$$ギュネイ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:9526817e44eb0f842e30": {
+      "text": "$$クェス$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:b9bab72ca0d8a7026f17": {
+      "text": "$$マリーダ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:cba82ce41a6ab186db81": {
+      "text": "$$アンジェロ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:677f26831591b9418d69": {
+      "text": "Angels",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:a6a8918916c173418335": {
+      "text": "$$テイタニア$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:bc2bd88d9a9105bcd476": {
+      "text": "$$ニーバ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:97aae218aef202bd0785": {
+      "text": "$$カグラ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:901d4bbbd65452dccb7b": {
+      "text": "$$シュバルツ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:c9af33007e60e691bfba": {
+      "text": "$$アンナロッタ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:cc020eebf10476c4e2fd": {
+      "text": "$$ヘテロダイン$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:6e9242c50867acf1b4ab": {
+      "text": "$$初号機$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:32d113173047796d5193": {
+      "text": "$$２号機$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:3dddab6cb1d9deadce3d": {
+      "text": "$$零号機$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:8e18635352263fd0997d": {
+      "text": "$$グレンラガン$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:8972b98914bf8ef2f669": {
+      "text": "$$ガンバスター$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:65eb0bafbe5d0df1fe0d": {
+      "text": "$$宇宙怪獣$$s",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:38daf5a4a6fe9dbbbe9c": {
+      "text": "$$ウルズ$$ 7",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:738fb851d26e2f6ea135": {
+      "text": "$$アンスズ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:61ca2fcce5c5b8d424ed": {
+      "text": "$$ウルズ$$ 1",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:bc4d7f55e277ef4e9b10": {
+      "text": "$$ウインド$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:e3c6ce51410e25aaad79": {
+      "text": "$$ティエリア$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:c68045687cb841509700": {
+      "text": "$$アレルヤ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:53673a09dcbb171ec6c2": {
+      "text": "$$スカル１$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:e2696fc23edfb8884b4a": {
+      "text": "$$アマルガム$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:00786f650f6bcedeef86": {
+      "text": "$$スメラギ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:5d049c31d15dee3d52dd": {
+      "text": "$$エマ$$ & $$マオ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:54bf35edaba790834ef3": {
+      "text": "$$ファ$$ & $$スズネ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:bda40e92bc41068927f6": {
+      "text": "$$ノイン$$ & $$ヒルデ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:2376ade729b53fb73755": {
+      "text": "$$クラン$$ & $$カナリア$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:94f8d430ec2ad146d679": {
+      "text": "$$カレン$$ & $$Ｃ．Ｃ．$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:72a09f8c6eb2b9047b02": {
+      "text": "$$葵$$ & $$ミコノ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:751ecf076bc2dd868fa8": {
+      "text": "$$ノリコ$$ & $$さやか$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:def7136bd177e8736c0b": {
+      "text": "$$アスカ$$ & $$レイ#333$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:71dcce00e0a65b8ce7ec": {
+      "text": "$$ヨーコ$$ & $$ダリー$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:617ecf159fbf66602589": {
+      "text": "$$マリーダ$$ & $$クェス$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:6297a0e64ed76f8b9f02": {
+      "text": "FB",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:52620c72dcf3079bfb0e": {
+      "text": "$$マジンガー$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:336cdc00390e243ce2bd": {
+      "text": "$$ビューナス$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:3d7c9839ab26660cc07f": {
+      "text": "$$ボスボロット$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:873d095c97e5bb2cb2bb": {
+      "text": "$$ゲッター$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:95c94e3f028f1f1c1a42": {
+      "text": "Mech. Beast Army",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:ed36aa64207ebeab48d9": {
+      "text": "$$オットー$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:6456628ce53f9abcc4f5": {
+      "text": "$$柿小路$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:d1bd78fdb1e4f657da0f": {
+      "text": "$$ケンジ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:de585f18ad0202b576b6": {
+      "text": "$$シャッコ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:9b1842ccba197de13bbe": {
+      "text": "$$リディ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:da51f18811b5cca27e3e": {
+      "text": "$$カツ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:4aead93ffc8a78e6495a": {
+      "text": "$$ハサウェイ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:2a26796955309f0356e5": {
+      "text": "$$クルツ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:0a30ad504a78d72688ea": {
+      "text": "$$クルーゾー$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:e3bd3516cb8c87980927": {
+      "text": "$$キタン$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:7524415a15c30ec5a872": {
+      "text": "$$ギミー$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:6468c0438302d304c76e": {
+      "text": "$$モロイ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:9a1a98464211da84748a": {
+      "text": "$$ゼロ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:73e09b46adf604a3d1bf": {
+      "text": "$$スザク$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:22a87fc7b5660cb98686": {
+      "text": "$$Ｃ．Ｃ．$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:4babbcf913fa831fcecc": {
+      "text": "$$ロジャー$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:d5d67f17ec6cd73e1b36": {
+      "text": "$$タケル$$ & $$葵$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:5e78e089262a31cd613f": {
+      "text": "$$キリコ$$ & $$カレン$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:2b60d25613e9c80c8c3f": {
+      "text": "$$桂$$ & $$カナリア$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:10725678aae4036b879c": {
+      "text": "$$シン$$ & $$フォウ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:e2ce9c6089e21f692822": {
+      "text": "$$バナージ$$ & $$ノイン$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:cf6785f5d0c93565d876": {
+      "text": "$$刹那$$ & $$ヨーコ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:4b9b5bdab4d8ff8399aa": {
+      "text": "$$宗介$$ & $$さやか$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:41f19ba0ef37b4bc09af": {
+      "text": "$$ゼロ$$ & $$ノリコ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:2c9f257c67ea63d54582": {
+      "text": "$$赤木$$ & $$レイ#333$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:c1d1b94b330fd13c0215": {
+      "text": "$$ワッ太$$ & $$Ｃ．Ｃ．$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:c6f1b414f97451000dca": {
+      "text": "$$アドヴェント$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:b89983455aa74b067f22": {
+      "text": "Federation Army",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:0c32eabe6498a6915223": {
+      "text": "$$ラー・カイラム$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:9f5200254d3f69df5524": {
+      "text": "$$ネェル・アーガマ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:12d20bf654ce7fdbf6b8": {
+      "text": "$$マクロス・クォーター$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:fbae57f1007065485d8a": {
+      "text": "$$ドラゴンズハイヴ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:3e65520da2de67019d41": {
+      "text": "$$真ゲッタードラゴン$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:a75134887e57738b9a66": {
+      "text": "$$トゥアハー・デ・ダナン$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:da47465101e5e7c2d0d8": {
+      "text": "Space Demon Army",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:944298340c40086f19db": {
+      "text": "$$大グレン団$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:21a6599d418a513f8705": {
+      "text": "$$ＡＴ$$ Squad",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:6eff9340c22ef2f8e6aa": {
+      "text": "$$ファクトリー$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:f149bb7c4b7f21126be9": {
+      "text": "$$エゥーゴ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:431980476c83642978ef": {
+      "text": "$$プリベンター$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:8a3f6fb9d44c0cfb0b47": {
+      "text": "$$ＳＥＥＤ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:8195bfb8ee2312108e80": {
+      "text": "CB",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:ef863afab03108708ea3": {
+      "text": "$$Ｆ　ＢＯＭＢＥＲ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:58d411e06cf29db8d1d2": {
+      "text": "$$Ｓ．Ｍ．Ｓ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:f6c8442eb69ecf42cf17": {
+      "text": "Dynamic",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:cdb9ae30fe777581f9a9": {
+      "text": "Professionals",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:1a55f8e3d494575a2169": {
+      "text": "$$黒の騎士団$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:89889034f399ce49acb6": {
+      "text": "$$ＥＶＡ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:a162fd048f6e235883b4": {
+      "text": "$$ミスリル$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:377b46e51d4c5ed4b69b": {
+      "text": "Others",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:32aded65f6a27a886088": {
+      "text": "$$アクエリオン$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:36105f5ae5a7ef5e798a": {
+      "text": "Olympus",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:e40e017112d83d1e30f8": {
+      "text": "$$ＭＳ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:5bfe5c68844011385053": {
+      "text": "$$ボン太くん#robot$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:145faa5a129ecbced95d": {
+      "text": "$$宇宙魔王#pilot$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:dfb78ef5d211ec14cd6d": {
+      "text": "$$フロンタル$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:e689ff103b742e2ce9dd": {
+      "text": "$$ハマーン$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:896422f4a90436014509": {
+      "text": "$$ハーデス$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:f0ab2d5b72526500a4a6": {
+      "text": "$$ガラダブラ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:8d5f20d82d47da2c5256": {
+      "text": "$$ゲイツ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:236d3d8aefc73d88e06b": {
+      "text": "$$イズモ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:e4c8b790fd06a0b8f820": {
+      "text": "$$ミカゲ$$",
+      "status": "translated"
+    },
+    "jigoku_dlc_labels:35802ac50f142f933bea": {
+      "text": "$$ガドライト$$",
+      "status": "translated"
+    }
+  }
+}

@@ -1,0 +1,518 @@
+{
+  "schema": 1,
+  "language": "en",
+  "messages": {
+    "dlc_jigoku0302_03:r_caaab7bad760e16d": {
+      "text": "$$クォーター$$ Briefing Room",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_99b162aa6aa286a2": {
+      "text": "$$クォーター$$ Briefing Room",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_58fb02434a1c40b2": {
+      "text": "$$クォーター$$ Briefing Room",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_1c0f94acd5a8a143": {
+      "text": "　\n　\n　　～ $$マクロス・クォーター$$ Briefing Room ～",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_1263541f4071624e": {
+      "text": "$n\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_3bc300bbdc277d82": {
+      "text": "$$宗介$$\n「What is it, $n?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_38762a09460d8b6b": {
+      "text": "$n\n「I've been wondering for a while.\n　How did you end up joining $$ミスリル$$?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_7ab28e70b4d4f641": {
+      "text": "$$宗介$$\n「It is a common story.\n　I grew up on the battlefield.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_b05f6a6e8f3d9b24": {
+      "text": "$$スズネ$$\n「I don't think that's very common\n　for the average Japanese person...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_ec335e69f984b8b3": {
+      "text": "$$宗介$$\n「After fighting as a mercenary in various regions,\n　I attended a $$ミスリル$$ training camp.\n　They recruited me there.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_0abcaf0c31978670": {
+      "text": "$$クルツ$$\n「Well... That's pretty much how\n　most of $$ミスリル$$'s mercs got here.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_1d6bc48b7f246730": {
+      "text": "$$クルツ$$\n「I was at the same camp as $$宗介$$.\n　We were recruited together, so we're classmates,\n　you could say.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_1af20fccc3c53cfc": {
+      "text": "$$マオ$$\n「I'd rather not remember what happened then...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_f951916061232dcd": {
+      "text": "$n\n「Sounds like you had a hand in\n　$$宗介$$ joining $$ミスリル$$ too, $$マオ$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_4d863c3fb88a4c39": {
+      "text": "$$宗介$$\n「Affirmative. $$マオ$$ was the instructor\n　who recruited $$クルツ$$ and me.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_44f4742c3dcce39a": {
+      "text": "$$マオ$$\n「That's right. Thanks to that little incident,\n　I kept getting stuck with recruiting duty\n　after that.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_9e701cdeb3842c21": {
+      "text": "$$クルツ$$\n「While you and $$宗介$$ held down $$第２新東京市$$,\n　$n, the boss and I got the pain-in-the-ass\n　job of flying around the world looking for talent.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_6fd81f4abebe60c5": {
+      "text": "$$クルツ$$\n「And he's the one we found.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_da2132b5038ec737": {
+      "text": "$$キリコ$$\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_495d61d3ec7e16f2": {
+      "text": "$$宗介$$\n「$$キリコ$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_5cd353758cfe474d": {
+      "text": "$$マオ$$\n「Now's as good a time as any.\n　I'll tell you what happened.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_a653c8dec4c0f06f": {
+      "text": "$$クルツ$$\n「It's a real tearjerker. I cry telling it,\n　and you'll cry hearing it.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_86d493e37a9799a7": {
+      "text": "$$バトリング$$ Venue",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_09d0fcc600cdd3df": {
+      "text": "$$バトリング$$ Venue",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_182faded068c15ed": {
+      "text": "$$バトリング$$ Venue",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_9c206d19bfda4bd5": {
+      "text": "　\n　\n　　　　　　　　　　～ $$バトリング$$ Venue ～",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_6e558bc69acf5bf3": {
+      "text": "Spectator\n「Get him!\n　Crush him!!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_d60d0818e965232f": {
+      "text": "Spectator\n「What the hell are you doing, slowpoke?!\n　How much did your opponent pay you?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_5b23687574286204": {
+      "text": "$$マオ$$\n「Everyone's really worked up.\n　Just what you'd expect at an illegal\n　$$バトリング$$ venue.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_6fd86c96891ea942": {
+      "text": "$$クルツ$$\n「Man... Every way I turn,\n　it's nothing but grubby old guys...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_43e4e548c0b28376": {
+      "text": "$$クルツ$$\n「Lucky $$宗介$$ gets to play bodyguard\n　to a pretty girl in a school uniform.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_d80a9688790ed583": {
+      "text": "$$マオ$$\n「If you've got time to complain, get to work.\n　I want to get out of here just as much as you do.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_708bea61e3c43ada": {
+      "text": "$$クルツ$$\n「$$テッサ$$'s asking the impossible.\n　Is there really anyone here good enough\n　for $$ミスリル$$ to recruit...?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_7b6f159eeaf4de0f": {
+      "text": "$$クルツ$$\n「Anyone who fights in illegal $$バトリング$$\n　has got to be a lowlife.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_0827963cfd706e8d": {
+      "text": "$$マオ$$\n「The lowest of the low, huh...?\n　$$テッサ$$ thinks that's exactly why we might\n　find someone with incredible skills here.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_ff6f8bdca2dd2bc9": {
+      "text": "$$マオ$$\n「Especially here in $$イストラ$$. Rumor has it\n　there's a surviving $$レッドショルダー$$\n　in this town.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_3f4035fd9db81258": {
+      "text": "$$クルツ$$\n「The $$ＡＴ$$ unit they called the strongest\n　in $$アストラギウス$$, huh...?\n　I'll bet that was all hot air.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_567b361a454c4b73": {
+      "text": "$$マオ$$\n「Maybe.\n　Let's start by checking out his background.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_d22851aaafbbf8fc": {
+      "text": "$$クルツ$$\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_352534f64413d954": {
+      "text": "$$マオ$$\n「What's wrong, $$クルツ$$?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_79f2664edb1af798": {
+      "text": "$$クルツ$$\n「...Unbelievable...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_a62c4e7f3c09f7ed": {
+      "text": "$$マオ$$\n「Did you find that $$レッドショルダー$$ survivor?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_1c5aa0d15ae24846": {
+      "text": "$$クルツ$$\n「...There's an unbelievably gorgeous woman...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_53bb64ee17750ee2": {
+      "text": "$$フィアナ$$\n「$$キリコ$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_7a7add80fde475ba": {
+      "text": "$$キリコ$$\n「It's almost time.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_b2befefdbed1393d": {
+      "text": "$$フィアナ$$\n「I'm sorry...\n　You're fighting for my sake...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_2103f6df2ea2e447": {
+      "text": "$$キリコ$$\n「This is the only way I know to make money.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_a12e3e130d896ff7": {
+      "text": "$$フィアナ$$\n「But all I do now is hold you back.\n　I...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_b6f7b219eb4bd64b": {
+      "text": "$$キリコ$$\n「I don't joke.\n　I'm a deadly serious man.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_91bf33c27ad39f0a": {
+      "text": "$$キリコ$$\n「I'm going.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_ee220318b96ab538": {
+      "text": "$$フィアナ$$\n「All right...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_ce1b55e526b6277a": {
+      "text": "$$クルツ$$\n「Who'd have thought a dump like this town\n　would have such a knockout?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_c304df6888eb78f7": {
+      "text": "$$マオ$$\n「That eye of yours never ceases to amaze me...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_c26958634526e597": {
+      "text": "$$クルツ$$\n「I've made up my mind.\n　I'm going recruiting.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_cdb750c9d380881a": {
+      "text": "$$マオ$$\n「That's one way to say 'hitting on her'...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_95fda74613c97b39": {
+      "text": "$$ココナ$$\n「Looks like you've taken a liking\n　to our $$キリコ$$, mister.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_1956994937f8171e": {
+      "text": "$$バニラ$$\n「Well, you've got a good eye,\n　picking out our $$キリコ$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_48f49f6728c15612": {
+      "text": "$$クルツ$$\n「Kiriko...\n　What a lovely, traditional Japanese name.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_0ebc5a6f1e0f81bf": {
+      "text": "$$ココナ$$\n（Japanese...?）",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_f02c37d91387d0ad": {
+      "text": "$$バニラ$$\n（Don't say anything that'll put him off.\n　If he hires $$キリコ$$, we'll make a fortune\n　as his managers.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_6bbd5a3c5afb87e0": {
+      "text": "$$クルツ$$\n「Hey... How about introducing me to Kiriko already?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_9796b3efa401a303": {
+      "text": "$$バニラ$$\n「Of course, right away!\n　And what did you have in mind?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_643b6eebfc0186b3": {
+      "text": "$$クルツ$$\n「A date, for starters.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_291280e5f7eb9d70": {
+      "text": "$$ココナ$$\n「What...?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_32eb462c1b4999cb": {
+      "text": "$$クルツ$$\n「In a bar with a lovely night view, our eyes meet.\n　I speak to those lovely, almond-shaped eyes.\n　'Here's looking at you, Kiriko...'」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_1f4337d6d393fc37": {
+      "text": "$$クルツ$$\n「Kiriko's quiet and hardly shows any emotion.\n　But the faintest smile plays on her lips...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_4740e748fae085ee": {
+      "text": "$$ココナ$$\n（What do we do, $$バニラ$$...?!\n　I wasn't expecting this...!）",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_b76524cd840e1d37": {
+      "text": "$$バニラ$$\n（N-Neither was I...!\n　Who knew $$キリコ$$ was popular with men...?）",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_730ffe18400abfc2": {
+      "text": "$$ココナ$$\n（What are you talking about?!\n　You and the old man are always saying\n　you've fallen for $$キリコ$$!）",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_ffe0fca26da5cd38": {
+      "text": "$$バニラ$$\n（Y-You idiot!\n　We don't mean it like that!）",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_bfb27f9eb2f7073e": {
+      "text": "$$マオ$$\n「Uh... You two don't need to humor this guy.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_859dfa27bcaafe30": {
+      "text": "$$クルツ$$\n「Hey, boss! Cupid finally shows up,\n　and you're getting in the way!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_71ebf05996a4b0fd": {
+      "text": "$$クルツ$$\n「They're offering to introduce her to me.\n　How could I turn that down?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_6214c11b1bca811e": {
+      "text": "$$ココナ$$\n「Her?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_8eaf6f3098ffed12": {
+      "text": "$$バニラ$$\n「Th-This guy's got a problem!\n　He thinks $$キリコ$$ is a woman!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_cf507214fe955d75": {
+      "text": "$$クルツ$$\n「What are you talking about?!\n　If that gorgeous babe isn't a woman,\n　then what is she?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_2113dcbabdfc758a": {
+      "text": "$$マオ$$\n「We're clearly talking at cross-purposes...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_4b0e43ba6a5f2f5b": {
+      "text": "$$ゴウト$$\n「Hey, you two.\n　What the hell are you doing here?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_6a74519e1fc29c4b": {
+      "text": "$$バニラ$$\n「W-Well...\n　This weird guy was trying to get close\n　to $$キリコ$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_5b992878fee054b5": {
+      "text": "$$クルツ$$\n「Who are you calling weird?!\n　Are you trying to stand in the way of love?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_95a3dd16c2c4cc3e": {
+      "text": "$$ココナ$$\n「That's exactly what's weird about you!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_4a14ec0c511c7f0d": {
+      "text": "$$ゴウト$$\n「Whatever. Hurry it up.\n　$$キリコ$$'s match is about to start.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_20cf167c0ec0d4d5": {
+      "text": "$$マオ$$\n「A match?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_b591d812c96c6c99": {
+      "text": "$$ゴウト$$\n「Yeah. Today's handicap match\n　is gonna be something to see.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_e350fa099c1ab072": {
+      "text": "Wasteland",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_fb05d8e5f1ee93e5": {
+      "text": "Wasteland",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_c33bd700553abf91": {
+      "text": "Wasteland",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_feee5c91826230e1": {
+      "text": "$$マオ$$\n「So that's the deal.\n　$$キリコ$$ will be working for us now.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_bccc48e1964ad22d": {
+      "text": "$$バニラ$$\n「H-Hold on, lady!\n　I'm $$キリコ$$'s manager!\n　You have to go through me for that!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_f8736aaaa216c766": {
+      "text": "$$マオ$$\n「That's why I'm talking to you now, isn't it?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_d1ec2522c87c361d": {
+      "text": "$$バニラ$$\n「That's not what I mean...\n　You know what I'm getting at, don't you?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_3599f0a4343fd95c": {
+      "text": "$$マオ$$\n「Oh, you mean the signing fee.\n　Before that, let's talk about\n　what you owe us for protecting you.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_3bc7834a5bf3ee76": {
+      "text": "$$バニラ$$\n「Hold on a second!\n　That wasn't on the house?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_366814efdc8b5800": {
+      "text": "$$クルツ$$\n「What are you talking about?\n　You know there's no such thing\n　as a free lunch, right?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_9be1a4c10bb62515": {
+      "text": "$$バニラ$$\n「Th-This guy...\n　He's a real money-grubber after all.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_94a88c90e557e16e": {
+      "text": "$$クルツ$$\n「Yeah, well.\n　I've got my reasons.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_1c208ca0cbf26f28": {
+      "text": "$$マオ$$\n「Don't worry. I promised $$キリコ$$\n　we'd pay a decent signing fee,\n　and I've got the money ready.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_5b7ee307a700171a": {
+      "text": "$$マオ$$\n「Enough to keep her comfortable, at least.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_8d8f065c932da30a": {
+      "text": "$$フィアナ$$\n「$$キリコ$$...\n　You're doing this for me...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_f5432119677514f7": {
+      "text": "$$キリコ$$\n「If I keep $$バトリング|lc$$,\n　what happened today will happen again.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_4e5c8e989c4a7691": {
+      "text": "$$キリコ$$\n「We'll have to be apart for a while.\n　But if I fight for their organization,\n　money will no longer be a problem.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_adec86483b13599a": {
+      "text": "$$フィアナ$$\n「But...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_2cf701bbcde3ec13": {
+      "text": "$$キリコ$$\n「I don't know any other way.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_c17c58fdba72005e": {
+      "text": "$$フィアナ$$\n「...All right.\n　I'll wait for you with $$ゴウト$$ and the others.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_1fe8564d2b959317": {
+      "text": "$$キリコ$$\n「I'm sorry, $$ゴウト$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_f527e012803f7f1c": {
+      "text": "$$ゴウト$$\n「Don't worry about it.\n　We've made a pretty penny thanks to you.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_4b1247bd3ca4905d": {
+      "text": "$$ココナ$$\n「We can't stay here anymore,\n　but we'll set up shop in some other town.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_00c55e25f87b71d0": {
+      "text": "$$キリコ$$\n「Do you have any leads?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_338f3b27e51dcc41": {
+      "text": "$$ココナ$$\n「We got in touch with $$シャッコ$$.\n　His last contract's up, so he's free now.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_d91d4bc2d52b61c4": {
+      "text": "$$ゴウト$$\n「We'll hire him as our bodyguard\n　and get back into the arms trade.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_0c8ea89b07432421": {
+      "text": "$$キリコ$$\n「I see.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_4dbfba00ba7744ee": {
+      "text": "$$フィアナ$$\n「I'll be waiting, $$キリコ$$.\n　For the day you come back to us.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_be100a32b731708d": {
+      "text": "$$キリコ$$\n「I'm going, $$フィアナ$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_702f82442fcec8a9": {
+      "text": "$$クォーター$$ Briefing",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_b1e38da4e8775ffe": {
+      "text": "$$クォーター$$ Briefing",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_d2f1bf5ab2f0e41a": {
+      "text": "$$クォーター$$ Briefing",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_2acc8ade0cc6dfa2": {
+      "text": "$$宗介$$\n「...What part of that story was supposed\n　to make us cry?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_3dad695c99e9e052": {
+      "text": "$n\n「Well, it almost worked on me...\n　$$クルツ$$ was so pathetic,\n　I was on the verge of tears.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_66d4ae3a21caf881": {
+      "text": "$$スズネ$$\n「Me too...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_0c18da7b3a37825d": {
+      "text": "$$クルツ$$\n「That's not what I meant...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_63249745ffae61b6": {
+      "text": "$$宗介$$\n「But you did do a good job.\n　You succeeded in recruiting\n　an outstanding soldier.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_abdb034ae8509702": {
+      "text": "$$スズネ$$\n「He doesn't seem interested\n　in his own story, though...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_3ff2e21207d1d1d3": {
+      "text": "$$キリコ$$\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_e51ecf6d6aa42e75": {
+      "text": "$$宗介$$\n「He seems utterly indifferent,\n　even though we are talking about him.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_47ddabb7b60131c2": {
+      "text": "$n\n「I wonder what he's thinking when he sits\n　there quietly with his eyes closed like that...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_b025267f22788233": {
+      "text": "$$マオ$$\n「Maybe he's reading poetry in his head...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_ec1a06a7023bf72c": {
+      "text": "$$スズネ$$\n「That would be rather lovely.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0302_03:r_8805f96e52aaa462": {
+      "text": "$$キリコ$$\n「.........」",
+      "status": "translated"
+    }
+  }
+}

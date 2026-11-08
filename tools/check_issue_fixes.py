@@ -58,6 +58,10 @@ def main():
     b = (out / 'EBOOT.BIN').read_bytes()
     import president_report_layout
     president_report_layout.check(b,mapping)
+    import bonus_scenario_menu
+    bonus_scenario_menu.check_elf(b,mapping,cv_widths)
+    import bonus_scenario_notices
+    bonus_scenario_notices.check(b,mapping,cv_widths)
     import weapon_requirement_runtime
     weapon_requirement_runtime.check(b,mapping,cv_widths)
     import support_badge
@@ -209,6 +213,9 @@ def main():
     import chapter_narration
     chapter_narration.check_source()
     chapter_narration.check_hooks(entries,mapping,narration_widths)
+    import jigoku_dlc_runtime
+    jigoku_dlc_runtime.check_source()
+    jigoku_dlc_runtime.check_hooks(entries,mapping,narration_widths)
     import ending_cast
     ending_cast.check_hooks(entries,mapping,narration_widths)
     ending_cast.check_production(pristine,b,mapping,narration_widths)
@@ -424,6 +431,7 @@ def main():
     save_prompt_layout.check(ui_data,mapping)
     import ui_followup_layout
     ui_followup_layout.check(ui_data, mapping, preview_widths)
+    bonus_scenario_menu.check_ui(ui_data,mapping,preview_widths)
     battle_reports.check_ui(ui_data,mapping,preview_widths)
     for text in settings_descriptions.LABELS:
         assert sum(preview_widths[dg.cell_index(mapping[c])] for c in text)*31/32 < 950, text

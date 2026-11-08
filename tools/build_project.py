@@ -222,6 +222,22 @@ def main(argv):
         for mem in st["members"]:
             for block in load(mem["trans"], "LINES"):
                 _add(block["en"] if isinstance(block, dict) else block)
+    # DLC has its own EDAT packaging; pool its text without adding it to STAGES.
+    import jigoku_dlc_runtime
+    jigoku_dlc_runtime.check_source()
+    cat = localization.Catalog()
+    for group in sorted(cat.manifest['groups']):
+        if group.startswith('dlc_jigoku'):
+            for row in cat.dialogue_records(group):
+                _add(_T.expand(row['en'], term_idx))
+    for text in jigoku_dlc_runtime.hooks().values():
+        _add(text)
+    import bonus_scenario_menu
+    for _, _, text in bonus_scenario_menu.rows():
+        _add(text)
+    import bonus_scenario_notices
+    for text in bonus_scenario_notices.hooks().values():
+        _add(text)
     # STG0700's end-session scenes are an ordinary manifest stage now (its
     # lines are pooled above); suspend_scene.py only serves frozen builds.
     # The atlas is global, so library text has to share the same mapping as the

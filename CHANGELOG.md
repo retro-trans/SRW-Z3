@@ -1,5 +1,403 @@
 # Changelog
 
+## 0.9.5 — release preparation — 2026-11-08
+
+- User authorized public PS3 and Vita releases, including pending translation
+  fixes, plus Retro Trans DLC integration and its companion tools release.
+- PS3 includes the reviewed Bonus Scenario menu, notices and narration layout,
+  Axio Nightbird name and 29 translated Jigoku-hen DLC packs. DLC is distributed
+  as verified deltas only, requiring the matching English base and owned DLC.
+- Vita rebuild includes shared text changes and mission-condition parity fixes.
+  PS3 DLC and its executable-only menu adapters are not Vita DLC support.
+- Build, package and public-download validation are in progress; this entry
+  does not yet claim publication, installation or physical-hardware testing.
+
+## 2026-11-08 — Local Retro Trans DLC integration
+
+- Add dry-run-first patch-only DLC packager and real-file delivery tests.
+  Reuse preserved coherent 0.9.4 hardware snapshot/ISO and 29 EDATs; no full
+  game build or pending source-fix inclusion is claimed.
+- Prepare a 2,308,098-byte local ZIP, verify 29 full encode/decode roundtrips,
+  subset/current delivery, unchanged originals and wrong-base refusal.
+- Add sibling Retro Trans DLC tab, exact dependencies, registered discovery,
+  path/hash protections and publisher checks. See docs/RETRO_TRANS_DLC.md.
+  No push, release, installation or license access.
+
+## 2026-11-06 — Axio Nightbird unit name (pending build)
+
+- Add the missing canonical アクシオ・ナイトバード → Axio Nightbird
+  glossary entry and export binding, following the established Axio spelling
+  and Akurasu unit reference. Both native Unit Info name fields are covered.
+- Preserve the D-suffixed internal debug identifier. Add a native-slot,
+  token-expansion, width and byte-isolation regression. No build/install.
+  Validate the exact runtime name hook too. The complete in-memory PS3
+  executable and hardware-fold checks pass, leaving 95 extension bytes.
+  Both focused tests and all 596 compatibility views pass; glossary sync
+  adds only this term. Installed game data remains unchanged.
+
+## 2026-11-06 — Bonus Scenario rules and related notices (pending build)
+
+- Translate the four-line Bonus Scenario rules Report and 11 related DLC
+  lifecycle notices, including purchase/download, access errors, episode
+  requirements, starting a scenario and claiming a bonus. Register all 12
+  native messages in the shared canonical catalog; retain original IDs,
+  line counts, trailing newlines and the `%d` episode placeholder.
+- Center each Report line by rendered English width. Keep original source
+  text and its pointer intact for the exact draw-time substitutions.
+- Keep platform dialogs as normal English text, separate from the game's
+  custom-font renderer. Relocate the one oversized access-error message
+  into the bounded extension rather than truncating it. No dialog choices,
+  access checks, unlock conditions, memory limits or loader guards change.
+- Three-pass independent review covered all 12 messages. Add focused source,
+  pointer, byte-isolation, formatting, fit and emitted-centering checks.
+  All 10 focused/regression tests pass, including the complete in-memory
+  executable and PS3 branch guards (143 bytes remain in the fixed extension).
+  Canonical catalog validation reports zero issues; all 596 compatibility
+  views pass after sync preview/write (no generated changes).
+  No complete build, installation, version bump, release or Vita adapter.
+
+## 2026-11-06 — Bonus Scenario translations and alignment (pending build)
+
+- Registered and translated25 distinct two-line menu summaries, covering the
+  24 story DLC and shared gift summary, with glossary tokens. The earlier
+  archive-only audit missed these strings in the main executable. Added
+  scoped Bonus Scenarios, Availability, Ready!, Downloaded, Owned,
+  Synopsis/Reward captions and the locked 'After Ep. %d' status.
+- Preserve the native256-byte summary/reward buffer using50 short marker
+  lines expanded at draw time; keep native pointers, line count and reward
+  composition unchanged. All summary lines fit975px at the original28px size.
+  Recenter the single-line Downloaded badge and center24 translated story
+  titles using actual VWF advances rather than Japanese character counts.
+- Reflow45 narration rows across15 pages, preserving source IDs, all109 row
+  positions/timings and24 pages. All109 date/prose lines now fit850px at32px
+  (native left225, right margin at least205), replacing the insufficient
+  nominal1000px check.10 pages preserve joined prose verbatim; five have
+  reviewed concise wording. Correct0301's 'Having joined' to 'Set to join'
+  and clarify0306's relocation ceremony while retaining 'Somehow'.
+- Accuracy/editorial/proofreading reviewed25 summaries and intro prose;
+  all109 rows (86 intro,23 date) pass source/layout checks. Retain the
+  Miss Combat/Miss Con wordplay without inventing an English
+  beauty-pageant explanation. Required glossary-token declarations were
+  updated only for terms moved between existing narration rows.
+- Focused source/layout/marker tests and complete in-memory EBOOT plus
+  hardware-fold checks pass, with841bytes left inside the existing memory
+  bound. Catalog and596 compatibility views pass. Updated centering test
+  fixtures to exercise current keys instead of expecting an old0.6.3 build
+  to contain them. User screenshots establish menu/intro execution, not
+  visual verification of these new fixes. No game build/install, DLC repack,
+  version change, Vita adapter or publication was performed.
+
+## 2026-11-06 — Local PS3 DLC test build/install preparation
+
+- User explicitly authorized rebuilding the newest PS3 game, replacing the
+  RPCS3 test installation and installing all29 translated Jigoku DLC packs.
+  No release/publication authorization. Existing v0.9.2/v0.9.3 artifacts stay
+  unchanged; saves and replaced installation files must be preserved.
+- Added a PS3 DLC runtime adapter: native mission/team lookup keys remain
+  unchanged; numbered and split mission lines are checked.109 narration
+  rows use unique eight-byte keys within their original text spans, preserving
+  all other member bytes/timing/layout. English expands at the existing draw
+  hook, not inside fixed native buffers. All DLC dialogue shares the new game
+  font mapping without adding EDAT files to disc STAGES/SDAT.
+- Six source/marker/conflict/numbering/name-scope/width tests pass. Complete
+  source build0.9.4 succeeded in work/build_0.9.4_ps3_dlc_20261106_r3; all
+  integrated regression checks pass. Hardware packaging passed dry-run and
+  write verification under work/ps3_hardware_0.9.4_dlc_20261106. Both ISO
+  directory trees and all220 replacements were verified, with unchanged
+  two-LOAD guards and RPCS3 SELF extraction proof. Installation completed;
+  gameplay was initially untested; subsequent user screenshots show the
+  RPCS3 DLC menu and first intro, with follow-up defects recorded above.
+  Nothing was published.
+- Local ISO SHA256:
+  63816c666c734b0c714a2b154909fb20d958a3791f2489ef36640cf986fefdda.
+  Delivered SELF SHA256:
+  3139900580993383183b957797ff046f9a4d3ade9b4a933a8594a313d53e87e3.
+- All29 translated DLC packages were built in work/jigoku_dlc_0.9.4_20261106,
+  with every rebuilt member read back and both authenticated and independent
+  EDAT decryptions matching. Non-text members and original NPD identities
+  remain unchanged;53 dialogue/caption members and24 narration members were
+  patched. DLC0316 member3 correctly promotes its CPK size entry to DataH.
+- Installed the hardware-wrapped snapshot to the single game/ folder and
+  switched only BLJS10256 from its older0.9.2 ISO registration. All220 game
+  files match;44 save files are unchanged. Prior files/registration/cache are
+  recoverable under work/install_backups/0.9.4_20261106_171113. Installed and
+  hash-verified all29 EDATs plus29 matching licenses for RPCS3 user00000001;
+  receipt/backups: work/install_backups/dlc_0.9.4_20261106_171220. Other games
+  were untouched. RPCS3 was left closed for the user's in-game testing.
+- Initial full-build attempt safely stopped at the unchanged executable
+  text-area bound. Improved exact-suffix sharing to include byte-aligned
+  tails after newlines; native CP932 readers use byte loads. Two regressions
+  prove odd-pointer readback and the original reader instructions. No LOAD
+  sizes/addresses or loader guards changed. DLC prose-only glossary aliases
+  no longer allocate speculative native UI hooks; native RPW/library names,
+  explicit UI keys, ELF-resident names and every previous-release alias remain.
+- Reuse exact immutable UI strings across command, fallback-speaker and
+  activation tables. Pack byte-addressed strings without per-string padding;
+  retain aligned pointer/code tables and the final allocation boundary. Full
+  terminators and occupied-area/bound checks prevent partial-string reuse or
+  overflow. This does not alter displayed text or the guarded memory layout.
+- Full in-memory executable/guarded hardware-fold test now passes with7912
+  bytes free, including12900 emitted-PPC layout cases,1155 speaker slots,
+  activation buffers and branch permissions. Two suffix and two immutable
+  storage tests also pass. Added dry-run-first scoped DLC installer with
+  exact build binding, content/license hashes, backups, rollback and save
+  preservation; it does not install account-wide or overwrite other games.
+- The first complete regression run caught two overwide DLC conditions.
+  Shortened only IDs d4aae46a161138155891 and e382423340092db904a4:
+  "Destroy all enemies" becomes "Defeat all foes"; the Space Monster line
+  uses "after ... arrive" instead of "of the ... arrival". Source accuracy,
+  editorial and proofreading passes retain all enemies, five/three turns,
+  and their respective activation/arrival triggers; glossary tokens and row
+  boundaries remain unchanged. All numbered variants now have a focused
+  rendered-width regression. Failed outputs are retained, not installed.
+- Added a narrow v4/local-license EDAT writer retaining the full original
+  NPD identity/header and using each supplied matching RAP. All29 originals
+  authenticate and match extracted CPKs; changed-size test encodes roundtrip
+  through both the new authenticated reader and make_npdata. Tampering and
+  wrong-license negatives fail. Modified ECDSA signatures cannot be retained;
+  output is a private RPCS3/modified-console candidate, never stock-firmware
+  compatible or an official signed package. No license keys are logged.
+
+## 2026-11-06 — Full Jigoku-hen DLC source translation completed
+
+- Completed and independently reviewed all29 supplied Jigoku-hen archives:
+  53 dialogue/caption members,5633 records,109 intro/date rows and195 unique
+  mission/team labels (835 native occurrences). Existing29 title mappings
+  retained. Source-only: no complete game build, DLC repack, installation,
+  release or upload. Runtime adapters, small-widget/custom-name handling,
+  the0314 kanji-puzzle presentation and PS3/Vita delivery remain separate gates.
+- Finished glossary normalization:299 independently reviewed automatic row
+  substitutions preserve expanded English exactly; five residual manual
+  corrections join split organization/full names and standardize West Pacific
+  Fleet. Numeric00, ordinary titles, robot Zero and interrupted names remain
+  protected. The dry run now reports zero pending substitutions.
+- Applied33 independently reviewed shared-corpus corrections:22 source-bound
+  Team Gurren/Team Dai-Gurren dialogue rows, two existing Super Galaxy glossary
+  values, two library names, six voice entries and one weapon name. Corrected
+  earlier Space Galaxy wording without changing glossary IDs/Japanese keys.
+  Deferred20 older library-prose candidates whose Japanese source is not
+  extracted and one ambiguous attack title; these are broader base-corpus
+  follow-ups, not missing DLC translations. Provisional names and unresolved
+  source nuances remain explicitly documented in private review reports.
+- Final validation: all53/5633 native-bound dialogue records pass; all109
+  intro/date rows pass source/glyph/1000px checks; all195 labels pass source,
+  token and row checks (not widget fit).58 focused tests pass; the canonical
+  catalog has zero issues and all596 compatibility views match. Shared-name
+  consumers pass20 whole dialogue groups/5006 records, five library prose
+  wrapping checks, six changed voice checks and the weapon-name checker.
+  Two library names and three UI consumers retain their character counts
+  and have narrower measured text; this is not new hardware/runtime testing.
+
+- Consolidated119 additional glossary aliases after independent terminology
+  review, with identity scopes, evidence and explicit provisional-spelling
+  notes. Applied80 exact-ID manual corrections: removed38 Suzune teacher
+  references wrongly linked to the Mazinger character Sensei, removed the
+  same-source Bobby/Jeffrey Boss mislink in stage0023_04, corrected two
+  unsupported Tanaka ranks, and handled split names, plurals and nicknames.
+  Standardized DLC Team Dai-Gurren/Team Gurren, Prison of Time and Crusher
+  Team wording; the base squad label follows the shared Crusher Team alias.
+  Numeric00, robot Zero, interrupted surnames and deliberate puns remain
+  protected. Added title, Geminaid/Geminai and team-prefix regression tests.
+
+- Accepted the final DLC0320 and0322–0324 members after independent
+  accuracy, editorial and proofreading review:624 additional record
+  occurrences, six scoped edits, all complete-member checks clean. All
+  53/53 native dialogue/caption members and5633/5633 records are canonical.
+  Subsequent glossary consolidation and aggregate validation are complete
+  as recorded above; this is not a built or installed DLC translation.
+
+- Added13 source-scoped short-label aliases for TDD-1, Fire Bomber variants,
+  EVA Unit-00/01/02, Ansuz, Wind, Skull1, Venus, SEED, EVA and MS. Kept short
+  source forms without adding model variants or expanding abbreviations.
+  Callsigns have identity notes and research references; numeric short00
+  remains protected from automatic substitution.
+
+- Accepted DLC0321 after267 positions were independently reviewed; five
+  hashes corrected across six occurrences, both complete-member checks pass.
+  Coverage reaches45/53 members,5009/5633 records. Retained the source timer
+  contradiction and all simultaneous victory/protection conditions.
+
+- Extended the source-evidenced DLC glossary preview to the registered
+  intro/date and mission/team groups, not dialogue alone. Added isolation
+  tests; substitution still requires identical expanded English and leaves
+  runtime adaptation, small-widget layout and custom-name handling untouched.
+
+- Accepted DLC0319:255 source positions,13 independent corrections, both
+  member checks clean. Current checkpoint is43/53 members,4742/5633 records.
+  Preserved the source distinction between Demon King and Emperor and
+  clarified that willingness to be shot does not confer the right to shoot.
+
+- Accepted DLC0318 after all297 source positions received independent
+  three-pass review (eight scoped corrections);41/53 members and4487/5633
+  records are now canonical. Added manually reviewed glossary references
+  for the single bare00 robot name and five plural ASes uses; visible text
+  remains identical and numeric/ordinary-word automatic guards stay intact.
+
+- Added ten researched glossary aliases for Code Geass organizations, names,
+  Tokyo Settlement/Babel Tower and Aeolia Schenberg. DLC0319 draft wording
+  is standardized from Secret Intelligence Service to Office of Secret
+  Intelligence, and source Babylon Tower to the series Babel Tower name;
+  corpus scan found no earlier canonical occurrences of those old phrases.
+  Nunnally's title uses Special Vice Foreign Minister to match existing
+  Vice Foreign Minister terminology, not an unsupported claim of official naming.
+
+- Accepted DLC0315–0317 after independent accuracy/editorial/proofreading
+  review:1111 additional dialogue/caption occurrences,39/53 members and
+  4190/5633 records total. Preserved unfinished lines, contest choice variants,
+  literary attribution and source jokes; corrected14,6 and2 unique answers
+  respectively as documented in private review reports. Source checks pass
+  for all six new members; runtime delivery remains unbuilt and unauthorized.
+
+- DLC glossary safety: numeric robot shorthand `00` now requires manual
+  tokenization, preventing a source-matched name from capturing the digits
+  inside `100%`. Added a regression covering both the name and percentage.
+  Also excluded Mount Akagi (赤城山) from the FMP pilot Akagi token after
+  the DLC0317 dry run exposed that false match; regression added.
+
+- Continued acceptance through DLC0309–0314: 1,305 additional reviewed records,
+  bringing canonical dialogue coverage to 3,079/5,633 (33/53 members).
+  Preserved the source's distinct corridor labels and missing closing quote;
+  independent review reports document those anomalies instead of hiding them.
+- Independent review of0310–0314 repaired missing English subjects, restored
+  unfinished explanations and criticism, and kept an unresolved gentle-face
+  reference neutral. The0314 kanji puzzle now explicitly labels characters
+  and components while retaining every mapping; its visual construction is
+  still a presentation limitation, not a tested English-font feature.
+- Added 13 glossary aliases for Gundam lore/modes and Macross music. The
+  three preexisting 'Assault Love Heart' lines now use the shared 'Totsugeki
+  Love Heart' token, matching the published music listing and Macross Wiki.
+  Retained the title/attack wordplay; all three affected whole-stage dialogue
+  checks pass measured font widths. Fifteen DLC0309 records gained tokens
+  without changing visible wording. Further missing aliases remain pending.
+- Added another 13 source-scoped aliases for Innovator, Super Coordinator,
+  Akatsuki/Onogoro islands, Reverend Malchio, Macross names/epithets and the
+  DLC0312 NPCs. Parking, Danies and Meldy remain proposed transliterations:
+  Japanese identities are corroborated, but no authoritative English spelling
+  was located. Island spellings and Francesca's incomplete identity retain
+  explicit source-derived uncertainty rather than an official-name claim.
+- Added a regression check for the song-title token in all three affected
+  base-script records, including full-member measured-width validation.
+- Added an optional validated per-member selector to the DLC glossary patch
+  preview, so later terminology sweeps remain small and reviewable; unknown
+  or non-DLC groups are rejected. Added selector regression tests.
+- Added 14 short-name/weapon aliases, preserving the existing full forms:
+  Melissa, Testarossa, Weber, Sagara, M9, M6, Savage, AS, Wing Zero, 00,
+  Nataku, Great Knot Punisher, Sudden Impact and Plasma Gimmick. Nataku's
+  spelling is corroborated by Bandai's Shenlong manual. Testarossa remains
+  a shared family name, not a forced identity for either sibling.
+- Translated and independently reviewed DLC0302–0308 (1,568 additional
+  dialogue/caption records). That earlier checkpoint covered DLC0301–0308 and
+  all five gift packs: 21 of 53 members, 1,774 of 5,633 record occurrences.
+  DLC0309–0324 were then pending acceptance; subsequent checkpoints above
+  supersede this partial coverage count.
+- Registered all 109 intro/date rows across the 24 scenarios in
+  jigoku_dlc_narration, retaining each native offset and separately timed
+  fragment. Source hashes/CPK equality, glossary, glyphs and conservative
+  1,000px/32px font measurements pass. These are source-only entries, not
+  global hooks: generic fragments must not change unrelated scenes.
+- Audited non-dialogue coverage: 29 dual-encoded titles already have English
+  mappings; 99 mission-condition occurrences (40 unique), 736 team labels
+  (155 unique), and six excluded debug prints. Registered the 195 reviewed
+  mission/team strings in jigoku_dlc_labels and verified all 835 source
+  occurrences against native member 1. Kept victory targets distinct from
+  defeat conditions, including the Gurren Lagann/Gunbuster practice battle.
+  Numbered conditions, custom names and compact team-label fit still require
+  delivery-adapter tests; no hardware/emulator rendering claim is made.
+- Added 31 missing glossary aliases without changing existing spellings.
+  Examples: bare Macross Quarter/Dancouga, Team D, Celestial Being, GAI Mode,
+  Vector X/Z and Dogeza. References and scope are recorded in the private
+  source definitions. Normalization preserves visible English, protects the
+  intentional Kiriko joke and never maps Heero's Zero to Lelouch's token.
+  Remaining terminology exceptions are recorded in per-scenario reports;
+  this is not a completed glossary audit of the remaining DLC.
+- Independent review repaired Chirico's ambiguous 'Don't joke' direction,
+  Eida's exclusive-affection wording, Suzune's brooding/reckless descriptions,
+  the schoolboy-company-president distinction, and exhaustion versus losses.
+  Intro review restored the actual respite, Fleet affiliation, training stage,
+  effort and collective-subject grammar. Approved Babel Party as a title-pun
+  adaptation; Mitsuno Shimobee's reading remains inferred, and the Giant
+  Tower/maintenance puns retain their concrete meaning without invented facts.
+- Added source-only narration/label checkers and regression tests. Glossary
+  catalog patches include stable-ID context after a short repeated-token
+  context selected a neighboring metadata row during preparation; repaired
+  all three mismatched token lists and rechecked every accepted member.
+- Continued the explicit goal to translate every supplied Jigoku-hen DLC,
+  including non-dialogue player text. Added a dry-run-first brief exporter
+  with80-record slices; preserves existing drafts and skips canonical members.
+- Expanded the DLC checker to inventory all29 native CPKs and verify every
+  extracted dialogue member against its CPK bytes. The completion mode now
+  fails on missing translations instead of treating the initial206 records
+  as the whole corpus. Expected full dialogue/caption scope:53 members,
+  5633 records; non-dialogue coverage is checked separately as described above.
+- Preserved the first batch and unrelated source changes. Translation work
+  only; no game build, installation, release or publication authorized.
+- Checkpoint validation: all 1,774 accepted dialogue records, 109 intro rows
+  and 835 label occurrences pass their source checks. All 45 focused tests
+  pass; 564 compatibility views match with zero catalog issues. An initially
+  stale generated dialogue view was synchronized before the final test pass.
+
+## 2026-11-06 — Jigoku-hen DLC translation started (source only)
+
+- Unwrapped all29 supplied PS3 Jigoku-hen DLC archives in ignored work/dlc/:
+  DLC0301–0324 plus0327–0331,24 scenarios and five gift packs. The native
+  Lua reader found5633 text records (including repeated location labels,
+  not5633 unique spoken lines). Original ZIPs, installed games and licenses
+  remain unchanged; nothing was installed or repackaged.
+- Translated and reviewed the first206 records: DLC0301's92+89 records and
+  the five shared gift scenes'25 occurrences. Added seven canonical English
+  groups, stable source definitions and generated compatibility bindings.
+  Used existing glossary tokens, normalized the Jindai banner reference,
+  preserved runtime names/links and checked measured dialogue widths.
+- Independent accuracy/editorial/proofreading review corrected a negative
+  question whose following 'Yes' was ambiguous, and restored Suzune's
+  definite self-deprecation and its continuation into the next record.
+  Bare names absent from the glossary remain documented terminology-review
+  items, not invented token bindings. No existing glossary spelling changed.
+- Added separate source-hashed DLC bindings and check_jigoku_dlc.py. They
+  intentionally do not enroll EDAT payloads in the disc SDAT build pipeline.
+  Seven regression tests cover native identities/counts, corrupted binding
+  rejection, runtime tokens, gift consistency and this delivery boundary.
+- The additive catalog registrar previously refused an existing compact
+  local JSON row because a full serialization would reformat it. Legacy
+  bindings now append with existing bytes preserved; parsed round-trip,
+  duplicate/layout guards and three regression tests protect that behavior.
+- Validation:29 tests pass (seven DLC, three additive-registration and19
+  shared-localization tests); all550 compatibility views pass, zero catalog
+  issues and no pending compatibility exports. No in-game fit test performed.
+- Remaining:5427 records across23 scenarios, DLC-specific menu/mission/title
+  coverage, packaging and live testing. No full DLC translation, Vita port,
+  playable package, complete build, installation or publication is claimed.
+
+## 2026-11-06 — Vita3K mission/UI parity source repair (unbuilt)
+
+- Screenshot8be3be3b: reproduced missing displayed Hibiki defeat-condition
+  keys and a dropped SR line in the shipped Vita reader. The October parity
+  pass covered180 later mission messages but did not give older groups the
+  same alias/escape/numbering handling. All proven native mission bodies now
+  use five shared groups and fail preparation on missing/conflicting keys.
+- Corrected the four shared Episode5 SR variants' line alignment: the first
+  line keeps the enemy boundary restriction, the second is `Clear the map.`.
+  The old reflow made PS3 lose the restriction on split draws and made Vita
+  reject the conflicting second-line translation. Whole and split output
+  now reassemble identically on both platforms.
+- Ported18 source-matched Trade List descriptions, command aliases and ten
+  composed Newtype skill levels. Added bare native episode/title metadata,
+  including fullwidth Latin and Mystery Gift titles, and resolved the native
+  Pilot Swap/support caption and plural preset-squad conflicts. Existing
+  singular RPW pilot names and platform-specific display layouts are retained.
+- Added a native mission coverage gate, actual ARM drawer regression and a
+  broader PS3 exact-source/native-delivery audit. Unknown mission strings and
+  contradictory continuations fail instead of silently reverting to Japanese.
+  This does not claim exhaustive live-rendering or machine-code parity.
+- Validation:93 focused tests pass across the new parity gate, PS3 mission
+  checks, Vita renderer, screenshot/menu reports, existing art/parity,
+  runtime names, startup and category safeguards. The candidate has6901 UI keys
+  (6735 before),1531 mission keys covering294 native message variants and
+  365 line keys. All2413 source-matched PS3 UI keys are accounted for;
+  all543 localization compatibility views pass with zero issues.
+- Source/tests only: no game build, installation, release, upload or catalog
+  change. Existing public0.9.3 and0.9.2 Vita packages are unchanged.
+
 ## 2026-10-20 — v0.9.3 published and verified
 
 - User authorized building and publicly publishing both PS3 and Vita.

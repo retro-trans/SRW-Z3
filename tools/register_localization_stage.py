@@ -78,6 +78,31 @@ def mid_of(group, index):
     return group + ":r_" + hashlib.sha256(identity.encode("utf-8")).hexdigest()[:16]
 
 
+def append_legacy_documents(raw, additions):
+    """Append bindings without reformatting existing compact/manual rows.
+
+    The local legacy template can contain deliberately compact JSON. A
+    full serialization is unnecessary for this additive operation. Validate
+    both the old layout and the complete parsed result before returning it.
+    """
+    before = json.loads(raw.decode('utf-8'))
+    if set(before) != {'schema', 'documents'} or not before['documents']:
+        raise ValueError('Unsupported legacy document layout')
+    if set(additions) & set(before['documents']):
+        raise ValueError('Legacy bindings already exist')
+    newline = b'\r\n' if raw.endswith(b'\r\n') else b'\n'
+    suffix = newline + b'  }' + newline + b'}' + newline
+    if not raw.endswith(suffix):
+        raise ValueError('Unsupported legacy closing layout')
+    lines = localization.dump(additions).splitlines()[1:-1]
+    added = newline.join(('  ' + line).encode('utf-8') for line in lines)
+    result = raw[:-len(suffix)] + b',' + newline + added + suffix
+    wanted = dict(before, documents=dict(before['documents'], **additions))
+    if json.loads(result.decode('utf-8')) != wanted:
+        raise ValueError('Legacy append does not round trip')
+    return result
+
+
 def plan(path):
     group = os.path.basename(path)[:-len(".json")]
     record = read(path)
@@ -108,9 +133,11 @@ def register(paths, write=False):
     receipt_path = os.path.join(ROOT, "localization", "compatibility.json")
     manifest, legacy, receipt = read(manifest_path), read(legacy_path), read(receipt_path)
 
-    # Proof that rewriting these three does not reformat anybody else's rows.
-    for path, value in ((manifest_path, manifest), (legacy_path, legacy),
-                        (receipt_path, receipt)):
+    # Legacy is appended byte-preservingly below; other controls still need
+    # the standard layout for write_text's line-ending-preserving rewrite.
+    with open(legacy_path, 'rb') as stream:
+        legacy_raw = stream.read()
+    for path, value in ((manifest_path, manifest), (receipt_path, receipt)):
         # Read with newline translation, since write_text puts them back.
         with io.open(path, encoding="utf-8") as stream:
             if stream.read() != localization.dump(value):
@@ -149,6 +176,9 @@ def register(paths, write=False):
         pending.append((group, view, definitions, locale, template))
         print("%-16s %5d records  %s" % (group, len(record["LINES"]), view))
 
+    new_legacy = append_legacy_documents(legacy_raw, {
+        view: dict(format='json', template=template)
+        for group, view, definitions, locale, template in pending})
     if not write:
         print("DRY RUN: %d groups would be registered" % len(pending))
         return 0
@@ -172,9 +202,10 @@ def register(paths, write=False):
                 stream.write(body)
             written.append(target)
             receipt["files"][view] = localization.sha(body)
-        for path, value in ((manifest_path, manifest), (legacy_path, legacy),
-                            (receipt_path, receipt)):
+        for path, value in ((manifest_path, manifest), (receipt_path, receipt)):
             write_text(path, value)
+        with open(legacy_path, 'wb') as stream:
+            stream.write(new_legacy)
     except Exception:
         for target in written:
             os.remove(target)

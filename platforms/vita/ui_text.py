@@ -391,7 +391,7 @@ def native_sources(port):
     # Read only the native OPERATE_TBL string table, never dialogue/comment
     # matches, and leave the scripts and gameplay conditions unchanged.
     mission=set();squads=set()
-    import squad_names
+    import squad_names, mission_conditions
     for name in sorted(n for n in port.audit if n.startswith('DATA/STAGE/') and n.endswith('.cpk')):
         archive=port.cpk(name);entry=next((e for e in archive.files if e['id']==1),None)
         if entry is None:continue
@@ -404,7 +404,7 @@ def native_sources(port):
         if not table:continue
         for match in re.finditer(r'^\s*"([^"\r\n]*)"\s*,',table.group(1),re.M):
             value=match.group(1)
-            for text in (value,value.replace('\\n','\n').replace('ポ\\イント','ポイント')):
+            for text in {value} | mission_conditions.displayed_variants(value.replace('\\n','\n')):
                 mission.add(text.encode('cp932'))
     port.native_mission_sources=mission
     strings.update(mission)
@@ -524,6 +524,15 @@ def prepare(port):
             except (ValueError,UnicodeError):skipped['unsupported_encoding']+=1
     rows={};groups=Counter()
     for key,choices in candidates.items():
+        # These native preset squad names collided with singular RPW pilot
+        # names. RPW's per-record adapter owns the latter; retain the shared
+        # plural squad caption only for a proven Lua team-name field.
+        if key in getattr(port,'native_squad_names',()) and key in {
+                'ブランチメンバー'.encode('cp932'),'機械獣'.encode('cp932')}:
+            squad=[(v,mid) for v,mid in choices if mid.startswith('squad_names_hook:')]
+            if squad and len({v for v,mid in squad})==1:
+                details.append(dict(status='native_preset_squad_preferred',messages=[mid for v,mid in choices]))
+                choices=squad
         # Adding a group must not withdraw a previously unambiguous Vita key.
         # Existing context adapters below still own their scoped overrides.
         legacy=[(v,mid) for v,mid in choices if mid.split(':',1)[0] not in PARITY_GROUPS]
@@ -536,12 +545,14 @@ def prepare(port):
             # or episode headings. Prefer them ONLY for a proven native widget
             # key. Never silently choose a winner for other ambiguous strings.
             widget_choices=[(v,mid) for v,mid in choices if mid.startswith('ui_aiddata:')]
-            # Resolve only the two reported caption conflicts, using existing
+            # Resolve only these reviewed caption conflicts, using existing
             # shared wording. A later widget layout pass fits each local row.
             preferred={'修理':'ui_eboot:r_80a0b2a84e05d81a',
+                       'のせかえ':'ui_hook:r_e9a11621911acb19',
                        '移動':'ui_hook:r_428c2116ac3071b1',
                        '能力':'ui_hook:r_04e815a8d425827d',
                        '回復：\n回復：':'ui.map_popup_layout:r_f9b35564aafcd2e7',
+                       '援攻．\n援防．':'ui.map_popup_layout:r_0f01041fe7997827',
                        '精神コマンド':'ui_hook:r_7bea3023abbf8a94',
                        '援攻．':'ui.map_popup_layout:r_7cc540f65f4d3eec',
                        '援防．':'ui.map_popup_layout:r_e96afa13f4c5fa9c'}
@@ -577,6 +588,18 @@ def prepare(port):
     require(all(k not in rows or rows[k]==v for k,v in extra.items()),'PS3 parity key conflict')
     rows.update(extra);groups['parity_native_keys']=len(extra)
     import runtime_headings
+    title_exceptions=[]
+    if 'scenario_titles' in port.catalog.manifest['groups']:
+        titles=runtime_headings.title_hooks(executable,info)
+        for source,en in titles.items():
+            key=source.encode('cp932');value=encoded(en,port.mapping)
+            if key in rows and rows[key]!=value:
+                # A native menu caption (e.g. Guidance) already owns this
+                # key. Keep its tested wording, not a metadata-title override.
+                title_exceptions.append(source)
+                continue
+            rows[key]=value
+        groups['native_bare_titles']=len(titles)
     headings=runtime_headings.hooks(executable,info,port.catalog) if 'scenario_titles' in port.catalog.manifest['groups'] else {}
     for source,en in headings.items():
         key=source.encode('cp932');value=encoded(en,port.mapping)
@@ -671,5 +694,6 @@ def prepare(port):
     audit.update(native_widget_records=widget_count,native_preset_squad_names=len(getattr(port,'native_squad_names',())),
         skipped=dict(skipped),groups=dict(groups),bindings=details,
         ps3_parity=parity,
+        preserved_title_captions=title_exceptions,
         warning='Exact full strings only; dynamic fragments, centering, widths and in-game paths remain unverified')
     return candidate,audit

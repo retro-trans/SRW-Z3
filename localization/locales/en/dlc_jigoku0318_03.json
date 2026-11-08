@@ -1,0 +1,574 @@
+{
+  "schema": 1,
+  "language": "en",
+  "messages": {
+    "dlc_jigoku0318_03:r_caaab7bad760e16d": {
+      "text": "Salon",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_99b162aa6aa286a2": {
+      "text": "Salon",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_58fb02434a1c40b2": {
+      "text": "Salon",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_1c0f94acd5a8a143": {
+      "text": "　\n　～ $$地球連邦軍$$ $$極東支部$$ ～\n　～ Base Salon ～",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_1263541f4071624e": {
+      "text": "$$カレン$$\n「Hey...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_3bc300bbdc277d82": {
+      "text": "$$葵$$\n「What is it?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_38762a09460d8b6b": {
+      "text": "$$カレン$$\n「If there's a Miss $c,\n　why not have a Mister $c, too?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_7ab28e70b4d4f641": {
+      "text": "$$葵$$\n「I like that idea.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_b05f6a6e8f3d9b24": {
+      "text": "$$チェーン$$\n「But wouldn't Captain $$アムロ$$ win hands down?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_ec335e69f984b8b3": {
+      "text": "$$いぶき$$\n「You've picked the favorite right off the bat.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_0abcaf0c31978670": {
+      "text": "$$チェーン$$\n「He's a legendary ace with a mature, gentle smile\n　and a gentleman's manners...\n　He's perfect for Mister $c.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_1d6bc48b7f246730": {
+      "text": "$$ファ$$\n「$$カミーユ$$ is just as good.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_1af20fccc3c53cfc": {
+      "text": "$$さやか$$\n「So is $$甲児$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_f951916061232dcd": {
+      "text": "$$フェルト$$\n「$$刹那$$ has...grown, too.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_4d863c3fb88a4c39": {
+      "text": "$$ロゼ$$\n「$$マーズ$$ has the most loving heart in the universe.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_44f4742c3dcce39a": {
+      "text": "$$マリー$$\n「$$アレルヤ$$ is kind, too.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_9e701cdeb3842c21": {
+      "text": "$$クラン$$\n「M-$$ミシェル$$ has his good points, too,\n　despite how he acts!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_6fd81f4abebe60c5": {
+      "text": "$$モーム$$\n「I choose Master $$桂$$, no matter what anyone says!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_da2132b5038ec737": {
+      "text": "$$くらら$$\n「...Girls in love are a force to be reckoned with...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_495d61d3ec7e16f2": {
+      "text": "$$Ｃ．Ｃ．$$\n「$$ミコノ$$, aren't you going to nominate $$アマタ$$?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_5cd353758cfe474d": {
+      "text": "$$ミコノ$$\n「Huh...Um...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_a653c8dec4c0f06f": {
+      "text": "$$Ｃ．Ｃ．$$\n「What about you, $$アスカ$$?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_86d493e37a9799a7": {
+      "text": "$$アスカ$$\n「I-I don't care about $$ナナヒカリ$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_09d0fcc600cdd3df": {
+      "text": "$$レイ#333$$\n「No one...mentioned $$碇$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_182faded068c15ed": {
+      "text": "$$Ｃ．Ｃ．$$\n「$$ミレーヌ$$...\n　Which of your two men will you nominate?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_9c206d19bfda4bd5": {
+      "text": "$$ミレーヌ$$\n「Mister $c represents the team, right?\n　Then I choose Captain $$ジェフリー$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_6e558bc69acf5bf3": {
+      "text": "$$モニカ$$\n「I agree.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_d60d0818e965232f": {
+      "text": "$$ボビー$$\n「What are you talking about?\n　It's got to be $$オズマ$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_5b23687574286204": {
+      "text": "$$キャシー$$\n「Captain $$ボビー$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_6fd86c96891ea942": {
+      "text": "$$ボビー$$\n「$$キャシー$$...Let's join forces on this one.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_43e4e548c0b28376": {
+      "text": "$$キャシー$$\n「Understood.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_d80a9688790ed583": {
+      "text": "$$渓$$\n「Come to think of it,\n　$c has lots of great guys.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_708bea61e3c43ada": {
+      "text": "$$マオ$$\n「Strong men are attractive men.\n　That's only natural.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_7b6f159eeaf4de0f": {
+      "text": "$$スズネ$$\n「They're strong-willed men who risk their lives\n　in battle...They really are wonderful.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_0827963cfd706e8d": {
+      "text": "$$ハサウェイ$$\n「...The women over there seem pretty excited.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_ff6f8bdca2dd2bc9": {
+      "text": "$$カツ$$\n「Quiet, $$ハサウェイ$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_3f4035fd9db81258": {
+      "text": "$$ハサウェイ$$\n「Huh...?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_567b361a454c4b73": {
+      "text": "$$カツ$$\n「I won't hear them if they mention my name...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_d22851aaafbbf8fc": {
+      "text": "$$ハサウェイ$$\n「Oh...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_352534f64413d954": {
+      "text": "$$モロイ$$\n（Why...? I was fairly popular\n　at $$聖天使学園$$.\n　Why hasn't anyone mentioned my name...?）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_79f2664edb1af798": {
+      "text": "$$リディ$$\n（What's going on...?\n　I'm $$ロンド・ベル$$'s rising star.\n　How can no one have mentioned me...?）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_a62c4e7f3c09f7ed": {
+      "text": "$$クルツ$$\n（You don't need to be shy, boss.\n　Hurry up and say my name!）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_1c5aa0d15ae24846": {
+      "text": "$$キタン$$\n（$$ヨーコ$$!\n　Am I not good enough for you!?）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_53bb64ee17750ee2": {
+      "text": "$$ギミー$$\n（P-please...!\n　Even if it's just $$ダリー$$,\n　someone say my name!）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_7a7add80fde475ba": {
+      "text": "$$ギュネイ$$\n（$$クェス$$...!\n　We're part of $c now, too!\n　Hurry up and say my name!）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_b2befefdbed1393d": {
+      "text": "$$ＡＧ$$\n「You're all wonderfully frustrated...\n　This should produce some high-quality $$Ｚチップ$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_2103f6df2ea2e447": {
+      "text": "$$ギュネイ$$\n「Get lost, comedian robot.\n　You only complicate things.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_a12e3e130d896ff7": {
+      "text": "$$ＡＧ$$\n「Oh? And here I came\n　to offer you some advice...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_b6f7b219eb4bd64b": {
+      "text": "$$リディ$$\n「Advice?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_91bf33c27ad39f0a": {
+      "text": "$$ＡＧ$$\n「To be precise, how to attract women.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_ee220318b96ab538": {
+      "text": "$$カツ$$\n「Tell us!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_ce1b55e526b6277a": {
+      "text": "$$ＡＧ$$\n「The answer is, of course...strength!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_c304df6888eb78f7": {
+      "text": "$$ハサウェイ$$\n「Strength...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_c26958634526e597": {
+      "text": "$$ＡＧ$$\n「You usually go unnoticed.\n　An unexpectedly impressive performance\n　would surely make a strong impression.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_cdb750c9d380881a": {
+      "text": "$$リディ$$\n「Don't say we go unnoticed!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_95fda74613c97b39": {
+      "text": "$$クルツ$$\n「That's an enemy attack alert!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_1956994937f8171e": {
+      "text": "$$モロイ$$\n「This is bad! Our main pilots haven't recovered\n　from their injuries in the $$ミケーネ$$ battle!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_48f49f6728c15612": {
+      "text": "$$ＡＧ$$\n「Turn misfortune into opportunity...\n　This is your chance!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_0ebc5a6f1e0f81bf": {
+      "text": "$$リディ$$\n「How is this a chance...!?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_f02c37d91387d0ad": {
+      "text": "$$ＡＧ$$\n「Now is the time to show the ladies your strength!\n　Yes...Please show me your power!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_6bbd5a3c5afb87e0": {
+      "text": "$$キタン$$\n「Our strength...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_9796b3efa401a303": {
+      "text": "$$ギミー$$\n「It's time to show it...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_643b6eebfc0186b3": {
+      "text": "Salon",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_291280e5f7eb9d70": {
+      "text": "Salon",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_32eb462c1b4999cb": {
+      "text": "Salon",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_1f4337d6d393fc37": {
+      "text": "　\n　～ $$地球連邦軍$$ $$極東支部$$ ～\n　～ Base Salon ～",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_4740e748fae085ee": {
+      "text": "$$カツ$$\n「The Mister $c contest was canceled!?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_b76524cd840e1d37": {
+      "text": "$$ファ$$\n「Yes...Captain $$ブライト$$ blew his top.\n　He asked what we thought we were doing\n　at a time like this...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_730ffe18400abfc2": {
+      "text": "$$クルツ$$\n「Not that again!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_ffe0fca26da5cd38": {
+      "text": "$$カレン$$\n「What's wrong with that? Every girl\n　has her own Mister $c in her heart.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_bfb27f9eb2f7073e": {
+      "text": "$$Ｃ．Ｃ．$$\n「Though I'm not sure\n　you qualify for the 'girl' category.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_859dfa27bcaafe30": {
+      "text": "$$カレン$$\n「Do you have to comment on everything!?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_71ebf05996a4b0fd": {
+      "text": "$$モロイ$$\n「No...Then all our hard fighting...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_6214c11b1bca811e": {
+      "text": "$$ギミー$$\n「It was completely pointless!?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_8eaf6f3098ffed12": {
+      "text": "$$柿小路$$\n「It would seem so...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_cf507214fe955d75": {
+      "text": "$$郁絵$$\n「That's not true, sir.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_2113dcbabdfc758a": {
+      "text": "$$郁絵$$\n「You, the managing director and section chief\n　were wonderful today...\n　No, not just today. You always are.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_4b0e43ba6a5f2f5b": {
+      "text": "$$郁絵$$\n「To me, you and the president\n　are always Mister $c.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_6a74519e1fc29c4b": {
+      "text": "$$柿小路$$\n「Th-thank you, $$郁絵$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_5b992878fee054b5": {
+      "text": "$$厚井$$\n「If you feel that way,\n　we have nothing to complain about.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_95a3dd16c2c4cc3e": {
+      "text": "$$木下$$\n「Yes!\n　It's like flowers just burst into bloom in my heart!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_4a14ec0c511c7f0d": {
+      "text": "$$ロゼ$$\n「The same goes for you and your team, Captain.\n　You're all admirable, risking your lives in battle.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_20cf167c0ec0d4d5": {
+      "text": "$$ミカ$$\n「$$ナオト$$, $$アキラ$$, thanks for all your hard work.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_b591d812c96c6c99": {
+      "text": "$$ナオト$$\n「Wh-what's this all of a sudden...?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_e350fa099c1ab072": {
+      "text": "$$アキラ$$\n「Hehe...Still, it feels good to be praised.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_fb05d8e5f1ee93e5": {
+      "text": "$$ケンジ$$\n「Yes. It gives us strength\n　for the battles ahead.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_c33bd700553abf91": {
+      "text": "$$カレン$$\n「You too, $$シャッコ$$.\n　It must be hard always covering for $$キリコ$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_feee5c91826230e1": {
+      "text": "$$シャッコ$$\n「I do it because I want to.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_bccc48e1964ad22d": {
+      "text": "$$Ｃ．Ｃ．$$\n「Don't be shy.\n　It doesn't suit a big man like you.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_f8736aaaa216c766": {
+      "text": "$$シャッコ$$\n「I'm not being shy.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_d1ec2522c87c361d": {
+      "text": "$$Ｃ．Ｃ．$$\n「You can't hide it from me.\n　I've known you ever since $$クメン$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_3599f0a4343fd95c": {
+      "text": "$$エマ$$\n「Well done to you too, Ensign $$リディ$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_3bc7834a5bf3ee76": {
+      "text": "$$リディ$$\n「I only did my duty as a soldier.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_366814efdc8b5800": {
+      "text": "$$ミヒロ$$\n「That's right.\n　You're not a rookie pilot anymore.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_9be1a4c10bb62515": {
+      "text": "$$リディ$$\n「That's how I see it.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_94a88c90e557e16e": {
+      "text": "$$ミヒロ$$\n（Hehe...You're looking pretty cool, Ensign.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_1c208ca0cbf26f28": {
+      "text": "$$ファ$$\n「It sounds like you did well too, $$カツ$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_5b7ee307a700171a": {
+      "text": "$$カツ$$\n「I can't keep tagging along\n　behind $$カミーユ$$ forever.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_8d8f065c932da30a": {
+      "text": "$$ファ$$\n「That's right.\n　I should follow your example, $$カツ$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_f5432119677514f7": {
+      "text": "$$クェス$$\n「$$ハサウェイ$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_4e5c8e989c4a7691": {
+      "text": "$$ハサウェイ$$\n「$$クェス$$...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_adec86483b13599a": {
+      "text": "$$クェス$$\n「Hey, you fought the $$ジェミニス$$, right?\n　And in $$アムロ$$'s $$ガンダム$$, too!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_2cf701bbcde3ec13": {
+      "text": "$$クェス$$\n「That's amazing!\n　Show me the combat data later, okay?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_c17c58fdba72005e": {
+      "text": "$$ハサウェイ$$\n「Sure!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_1fe8564d2b959317": {
+      "text": "$$ギュネイ$$\n「$$クェス$$...I...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_f527e012803f7f1c": {
+      "text": "$$マリーダ$$\n「Don't make a spectacle of yourself, $$ギュネイ$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_4b1247bd3ca4905d": {
+      "text": "$$ギュネイ$$\n「But...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_00c55e25f87b71d0": {
+      "text": "$$マリーダ$$\n「She appreciates your efforts, too.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_338f3b27e51dcc41": {
+      "text": "$$マリーダ$$\n「And so do I.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_d91d4bc2d52b61c4": {
+      "text": "$$ギュネイ$$\n「I-I see...\n　As long as you understand, that's fine.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_0c8ea89b07432421": {
+      "text": "$$クルツ$$\n「Did you see me in action, boss?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_4dbfba00ba7744ee": {
+      "text": "$$マオ$$\n「I don't need to see it.\n　I know you're a man who gets the job done.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_be100a32b731708d": {
+      "text": "$$クルツ$$\n「Hehe...You think so...?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_702f82442fcec8a9": {
+      "text": "$$クルツ$$\n「Like hell I'd say that!\n　Don't tell me you were guzzling booze\n　without even checking on the battle!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_b1e38da4e8775ffe": {
+      "text": "$$マオ$$\n「I was disinfecting my wounds with alcohol.\n　From the inside.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_d2f1bf5ab2f0e41a": {
+      "text": "$$クルーゾー$$\n（Good grief...You never change, $$メリッサ$$...）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_2acc8ade0cc6dfa2": {
+      "text": "$$ダリー$$\n「Welcome back, $$ギミー$$.\n　It sounds like you did well.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_3dad695c99e9e052": {
+      "text": "$$ギミー$$\n「You can tell?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_66d4ae3a21caf881": {
+      "text": "$$ダリー$$\n「We're twins.\n　I can sort of tell, even when we're apart.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_0c18da7b3a37825d": {
+      "text": "$$ギミー$$\n「Hehe...As long as you understand, $$ダリー$$,\n　that's all I need.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_63249745ffae61b6": {
+      "text": "$$ヨーコ$$\n「Do you have anyone like that, $$キタン$$?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_abdb034ae8509702": {
+      "text": "$$キタン$$\n「Huh!?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_3ff2e21207d1d1d3": {
+      "text": "$$ヨーコ$$\n「Someone who understands you,\n　and that's all you could ever ask for.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_e51ecf6d6aa42e75": {
+      "text": "$$キタン$$\n「W-well, yeah...I do.\n　Someone real close, too.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_47ddabb7b60131c2": {
+      "text": "$$ギミー$$\n（It's finally happening!）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_b025267f22788233": {
+      "text": "$$ダリー$$\n（Go for it, $$キタン$$!）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_ec1a06a7023bf72c": {
+      "text": "$$ヨーコ$$\n「You mean...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_8805f96e52aaa462": {
+      "text": "$$キタン$$\n「Y-y...yo...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_124591cb154fae64": {
+      "text": "$$ヨーコ$$\n「You mean $$シモン$$, the party animal?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_7bdb6fecc8b3bde8": {
+      "text": "$$キタン$$\n「Y-yeah! That's right!\n　He's the leader of $$大グレン団$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_4bf9b05b5f948170": {
+      "text": "$$ダリー$$\n（Oh...）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_eaa52d152f444bfd": {
+      "text": "$$ギミー$$\n（You can't seal the deal when it counts!\n　That's why you can't beat $$カミナ$$ or $$シモン$$!）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_b4bc9e9435b58e6f": {
+      "text": "$$ミコノ$$\n「Good work, $$アマタ$$.\n　Here...Have a towel.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_a9227573166977a9": {
+      "text": "$$アマタ$$\n「Thank you, $$ミコノ$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_b0600ab9a9e8559d": {
+      "text": "$$ゼシカ$$\n「Sorry, $$シュレード$$...\n　You had to sortie in my place.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_7cbc63dad295f862": {
+      "text": "$$シュレード$$\n「It was an honor to stand in for you, $$ゼシカ$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_07f53c816e0a51f5": {
+      "text": "$$モロイ$$\n「Uh...Ah...Um...I...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_2d09c6f6a2d990ea": {
+      "text": "$$サザンカ$$\n「You were great, $$モロイ$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_3c5fcfc484a51913": {
+      "text": "$$モロイ$$\n「$$サザンカ$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_0476ffd10c764b0e": {
+      "text": "$$サザンカ$$\n「$$アクエリオン$$ was amazing today.\n　My heart races just remembering it...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_48c6c1ecfea6fe4a": {
+      "text": "$$サザンカ$$\n「Three men in one hot combination!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_03:r_2b3479c4cf0680f4": {
+      "text": "$$モロイ$$\n「$$モロイ$$yy!!」",
+      "status": "translated"
+    }
+  }
+}

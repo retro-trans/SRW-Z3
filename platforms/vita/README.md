@@ -1,5 +1,10 @@
 # Vita — PCSG00264
 
+**2026-11-06 source-only follow-up:** corrected the Vita3K Episode 5 mission
+omissions and expanded PS3 text-binding parity checks. See
+[coverage and validation](COVERAGE.md). Existing public v0.9.3/v0.9.2 Vita
+packages are unchanged; a new game build still needs explicit authorization.
+
 **2026-10-10 unbuilt source update:** the PS3-parity pass adds credits, ending
 cards, later narration, demo titles, Berserk/battle artwork and broader native
 UI bindings. See [coverage and validation](COVERAGE.md). These changes are not

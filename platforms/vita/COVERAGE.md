@@ -1,5 +1,48 @@
 # Vita category port — development test, not a completed release
 
+## 2026-11-06 source-only parity follow-up (after v0.9.3)
+
+The Vita3K Episode 5 report reproduced two real port omissions: the native
+`Hibiki A` preset was translated but its displayed default-name variant was
+not, and disagreeing per-line translations excluded the SR condition's second
+line. The earlier October pass covered the 180 newer mission messages, not
+every older repair group. v0.9.3 reused v0.9.2 Vita game bytes and retains these
+omissions; the changes below are **not in any existing package**.
+
+- `mission_text.py` covers all proven native operation-table messages from
+  the five shared mission-bearing groups, including exact Lua escaping,
+  default-name variants, numbering and line-split draws. Missing translations,
+  line-count mismatches, contradictory shared lines and dropped merge results
+  now stop preparation. No Lua gameplay logic, name buffers or saves change.
+- Episode 5's four shared SR variants now align their English line breaks
+  with Japanese, preserving the boundary restriction and `Clear the map.`.
+  The same content correction applies to PS3.
+- Added the 18 Trade List lore descriptions through source-matched text
+  pairs (not PS3 offsets or reflowed fragment guesses), command aliases,
+  ten composed Newtype required-skill levels, native bare-title metadata
+  including fullwidth Latin and Mystery Gift titles, Pilot Swap/support
+  caption resolution and two plural preset squad names. Singular gameplay
+  names remain handled by the existing per-record RPW adapter.
+- The new `tools/test_vita_mission_parity.py` checks the emitted table for
+  every native mission variant, executes the actual native SJIS drawer for
+  the Episode 5 report and checks reassembly of whole/split SR text. It also
+  audits PS3 exact-text hooks against proven Vita sources and their native
+  delivery paths. Reviewed exceptions are scoped DEF/terrain cells and
+  existing platform-specific compact labels/confirmation spacing; new
+  unaccounted-for source-matched omissions fail the test.
+
+Validation:93 focused tests pass. The in-memory candidate has6,901 UI keys,
+up from6,735;1,531 mission keys cover294 native message variants and365
+complete line keys. The audit accounts for2,413 source-matched PS3 UI keys.
+All543 localization compatibility views validate with zero issues.
+
+This is a text-binding parity gate, not proof that all PS3 machine-code,
+texture/layout or unobserved runtime fixes can be copied to Vita. Existing
+Vita-specific name/battle transport, font, layout, credits and scene-art
+adapters remain separate. Live rendering/playthrough verification is still
+required after an explicitly requested coherent build. No build, install,
+public artifact or catalog change is part of this source pass.
+
 ## PS3 parity source pass — 2026-10-10 (unbuilt)
 
 The incoming `untranslated.zip` contains 50 Vita screenshots; all were reviewed

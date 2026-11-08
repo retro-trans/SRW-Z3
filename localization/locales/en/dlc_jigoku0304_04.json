@@ -1,0 +1,846 @@
+{
+  "schema": 1,
+  "language": "en",
+  "messages": {
+    "dlc_jigoku0304_04:r_caaab7bad760e16d": {
+      "text": "$$ワッ太$$\n「So if I beat $$ダイ・ガード$$ here,\n　$$竹尾ゼネラルカンパニー$$ gets the job.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_99b162aa6aa286a2": {
+      "text": "$$ワッ太$$\n「All right, let's do this!\n　To protect our company's coffers\n　and peace on Earth!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_58fb02434a1c40b2": {
+      "text": "$$柿小路$$\n「President!\n　$$ダイ・ガード$$ has appeared!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_1c0f94acd5a8a143": {
+      "text": "$$赤木$$\n「Sorry to keep you waiting, $$ワッ太$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_1263541f4071624e": {
+      "text": "$$木下$$\n「That's the new $$ダイ・ガード$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_3bc300bbdc277d82": {
+      "text": "$$郁絵$$\n「It has the $$グレートノットパニッシャー$$\n　equipped from the start.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_38762a09460d8b6b": {
+      "text": "$$厚井$$\n「That eliminates the time lost changing equipment.\n　Since it's tuned to carry it from the start,\n　its overall balance seems better, too.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_7ab28e70b4d4f641": {
+      "text": "$$百目鬼$$\n「That's $$竹尾ゼネラルカンパニー$$'s $$鉄っつぁん$$ for you!\n　You know your stuff!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_b05f6a6e8f3d9b24": {
+      "text": "$$墨田$$\n「$$赤木$$!\n　$$トライダー$$'s your field test!\n　Don't screw this up!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_ec335e69f984b8b3": {
+      "text": "$$赤木$$\n「Leave it to me!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_0abcaf0c31978670": {
+      "text": "$$ワッ太$$\n「Too bad, $$赤木$$.\n　Your shiny new toy's going to start\n　its career with a loss.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_1d6bc48b7f246730": {
+      "text": "$$赤木$$\n「Not a chance, President $$ワッ太$$!\n　We'll win and let you focus on school!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_1af20fccc3c53cfc": {
+      "text": "$$青山$$\n（I see...\n　So that's another reason $$赤木$$'s so fired up.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_f951916061232dcd": {
+      "text": "$$いぶき$$\n（But saying that to $$ワッ太$$ will only backfire.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_4d863c3fb88a4c39": {
+      "text": "$$ワッ太$$\n「I appreciate the thought, $$赤木$$,\n　but all my employees' livelihoods are on the line!\n　I can't afford to lose!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_44f4742c3dcce39a": {
+      "text": "$$赤木$$\n「I've got my pride as an adult, too!\n　I'm not losing!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_9e701cdeb3842c21": {
+      "text": "$$飯塚$$\n「Give it your best, $$アカテン$$ and $$仮免$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_6fd81f4abebe60c5": {
+      "text": "$$城田$$\n「Let the mock battle begin!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_da2132b5038ec737": {
+      "text": "$$ワッ太$$\n「Here I coooome, $$ダイ・ガード$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_495d61d3ec7e16f2": {
+      "text": "$$赤木$$\n「Let's settle this, $$トライダー$$!!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_5cd353758cfe474d": {
+      "text": "$$ワッ太$$\n「H-He got me!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_a653c8dec4c0f06f": {
+      "text": "$$赤木$$\n「How's that, $$ワッ太$$?!\n　$$ダイ・ガード$$ wins!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_86d493e37a9799a7": {
+      "text": "$$ワッ太$$\n「Not yet!\n　$$トライダー$$ and $$竹尾ゼネラルカンパニー$$\n　aren't beaten yet!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_09d0fcc600cdd3df": {
+      "text": "$$青山$$\n「That's our schoolboy president!\n　He's got some real guts!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_182faded068c15ed": {
+      "text": "$$いぶき$$\n「But $$赤木$$'s no slouch in that department either!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_9c206d19bfda4bd5": {
+      "text": "$$赤木$$\n「That's right!\n　No one's beating me in guts and spirit!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_6e558bc69acf5bf3": {
+      "text": "$$赤木$$\n「Whoa!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_d60d0818e965232f": {
+      "text": "$$ワッ太$$\n「How's that, $$赤木$$?!\n　$$トライダー$$ wins!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_5b23687574286204": {
+      "text": "$$赤木$$\n「Not yet, $$ワッ太$$!\n　$$ダイ・ガード$$ and I can still fight!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_6fd86c96891ea942": {
+      "text": "$$赤木$$\n「Now the real fight begins!\n　Here I come, $$ワッ太$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_43e4e548c0b28376": {
+      "text": "$$ワッ太$$\n「That's the $$赤木$$ I know!\n　But $$竹尾ゼネラルカンパニー$$ is going to win!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_d80a9688790ed583": {
+      "text": "$$青山$$\n「This could take a while...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_708bea61e3c43ada": {
+      "text": "$$いぶき$$\n「They're both carrying their companies' hopes.\n　Neither can afford to lose so easily.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_7b6f159eeaf4de0f": {
+      "text": "$$赤木$$\n「You're good, $$ワッ太$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_0827963cfd706e8d": {
+      "text": "$$ワッ太$$\n「So are you, $$赤木$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_ff6f8bdca2dd2bc9": {
+      "text": "$$赤木$$\n「But we're the ones who'll win!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_3f4035fd9db81258": {
+      "text": "$$ワッ太$$\n「That's my line!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_567b361a454c4b73": {
+      "text": "$$赤木$$\n「Now the real fight begins!\n　Here I come, $$ワッ太$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_d22851aaafbbf8fc": {
+      "text": "$$ワッ太$$\n「Come on, $$赤木$$!\n　Let's finish this!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_352534f64413d954": {
+      "text": "$$赤木$$\n「$$竹尾ゼネラルカンパニー$$'s $$シャトル$$!\n　Are you here to help him?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_79f2664edb1af798": {
+      "text": "$$ワッ太$$\n「Vice President!\n　This is a man-to-man showdown!\n　Stay out of it!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_a62c4e7f3c09f7ed": {
+      "text": "$$柿小路$$\n「That's not why we're here, President!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_1c5aa0d15ae24846": {
+      "text": "$$いぶき$$\n「Black $$アクシオ$$s!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_53bb64ee17750ee2": {
+      "text": "$$青山$$\n「$$ファイヤバグ$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_7a7add80fde475ba": {
+      "text": "FB Trooper\n「Now then... Let's take those two out\n　to make our next job easier.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_b2befefdbed1393d": {
+      "text": "FB Trooper\n「Right. With them around,\n　our mission in $$第２新東京市$$\n　would get complicated.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_2103f6df2ea2e447": {
+      "text": "FB Trooper\n「How convenient for us\n　that they're both here together.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_a12e3e130d896ff7": {
+      "text": "$$城田$$\n「$$赤木$$, $$ワッ太$$!\n　A group of suspected terrorists has appeared!\n　Pull back!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_b6f7b219eb4bd64b": {
+      "text": "$$ワッ太$$\n「What?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_91bf33c27ad39f0a": {
+      "text": "$$飯塚$$\n「You have no contract with the military.\n　You are under no obligation to fight them.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_ee220318b96ab538": {
+      "text": "$$赤木$$\n「What are you saying, Instructor?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_ce1b55e526b6277a": {
+      "text": "$$赤木$$\n「Contracts can wait!\n　If they're going to attack $$お台場$$,\n　we'll take them on!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_c304df6888eb78f7": {
+      "text": "$$赤木$$\n「You don't object, $$いぶき$$, $$青山$$?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_c26958634526e597": {
+      "text": "$$いぶき$$\n「Of course not.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_cdb750c9d380881a": {
+      "text": "$$青山$$\n「We can't put the people who came to see\n　$$ダイ・ガード$$ versus $$トライダー$$ in danger.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_95fda74613c97b39": {
+      "text": "$$大杉$$\n「Leave evacuating the people nearby to us.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_1956994937f8171e": {
+      "text": "$$大山$$\n「We're counting on you to handle them, $$赤木$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_48f49f6728c15612": {
+      "text": "$$赤木$$\n「Right!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_0ebc5a6f1e0f81bf": {
+      "text": "$$ワッ太$$\n「Hold on, $$赤木$$! I'm not letting\n　$$２１世紀警備保障$$ take all the glory!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_f02c37d91387d0ad": {
+      "text": "$$柿小路$$\n「Naturally, $$竹尾ゼネラルカンパニー$$\n　will fight as well!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_6bbd5a3c5afb87e0": {
+      "text": "$$いぶき$$\n「$$ワッ太$$, Vice President...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_9796b3efa401a303": {
+      "text": "$$青山$$\n「Our two companies really are alike.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_643b6eebfc0186b3": {
+      "text": "$$飯塚$$\n「...In that case, we'll settle your match\n　by how well you suppress these terrorists.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_291280e5f7eb9d70": {
+      "text": "$$ワッ太$$\n「So it's a contest to see whether $$トライダー$$\n　or $$ダイ・ガード$$ takes out more enemies!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_32eb462c1b4999cb": {
+      "text": "$$赤木$$\n「Now we've got two reasons we can't lose!\n　Let's go, $$ワッ太$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_1f4337d6d393fc37": {
+      "text": "$$ワッ太$$\n「Roger!\n　Give us your usual rallying cry, $$赤木$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_4740e748fae085ee": {
+      "text": "$$赤木$$\n「All right! This is a joint operation\n　between $$竹尾ゼネラルカンパニー$$\n　and $$２１世紀警備保障$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_b76524cd840e1d37": {
+      "text": "$$赤木$$\n「Let's do this!\n　Even salarymen can protect the peace!!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_730ffe18400abfc2": {
+      "text": "$$飯塚$$\n「We managed to sort it out...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_ffe0fca26da5cd38": {
+      "text": "$$横沢$$\n「$$佐伯$$, what about the contest?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_bfb27f9eb2f7073e": {
+      "text": "$$佐伯$$\n「The mock battle and the terrorist suppression...\n　$$赤木$$ won both.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_859dfa27bcaafe30": {
+      "text": "$$大山$$\n「Then...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_71ebf05996a4b0fd": {
+      "text": "$$大杉$$\n「Yes.\n　$$２１世紀警備保障$$ wins!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_6214c11b1bca811e": {
+      "text": "$$木下$$\n「N-No...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_8eaf6f3098ffed12": {
+      "text": "$$赤木$$\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_cf507214fe955d75": {
+      "text": "$$ワッ太$$\n「Congratulations, $$赤木$$.\n　You beat me.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_2113dcbabdfc758a": {
+      "text": "$$赤木$$\n「$$ワッ太$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_4b0e43ba6a5f2f5b": {
+      "text": "$$ワッ太$$\n「Don't worry.\n　We'll find a way to get by.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_6a74519e1fc29c4b": {
+      "text": "$$ワッ太$$\n「But since you beat us,\n　you'd better do a good job protecting the peace.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_5b992878fee054b5": {
+      "text": "$$赤木$$\n「Yeah. Leave it to me!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_95a3dd16c2c4cc3e": {
+      "text": "$$城田$$\n「It seems we'll be asking $$２１世紀警備保障$$\n　and $$竹尾ゼネラルカンパニー$$\n　to work together on that task.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_4a14ec0c511c7f0d": {
+      "text": "$$柿小路$$\n「B-But... We lost the contest...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_20cf167c0ec0d4d5": {
+      "text": "$$城田$$\n「With groups like $$ファイヤバグ$$ appearing,\n　we'll need to request additional funding.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_b591d812c96c6c99": {
+      "text": "$$飯塚$$\n「If it's approved, we'll likely hire\n　$$竹尾ゼネラルカンパニー$$ as well,\n　despite your loss.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_e350fa099c1ab072": {
+      "text": "$$ワッ太$$\n「$$城田$$, $$飯塚$$!\n　We'll be waiting for that budget approval!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_fb05d8e5f1ee93e5": {
+      "text": "$$赤木$$\n「When that day comes, let's work hard\n　together again, President $$ワッ太$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_c33bd700553abf91": {
+      "text": "$$ワッ太$$\n「Yeah!\n　I'm counting on you again, $$赤木$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_feee5c91826230e1": {
+      "text": "$$飯塚$$\n「We managed to sort it out...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_bccc48e1964ad22d": {
+      "text": "$$横沢$$\n「$$佐伯$$, what about the contest?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_f8736aaaa216c766": {
+      "text": "$$佐伯$$\n「The mock battle and the terrorist suppression...\n　$$赤木$$ has one win and one draw.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_d1ec2522c87c361d": {
+      "text": "$$大山$$\n「Then...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_3599f0a4343fd95c": {
+      "text": "$$大杉$$\n「Yes.\n　$$２１世紀警備保障$$ wins!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_3bc7834a5bf3ee76": {
+      "text": "$$木下$$\n「N-No...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_366814efdc8b5800": {
+      "text": "$$赤木$$\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_9be1a4c10bb62515": {
+      "text": "$$ワッ太$$\n「Congratulations, $$赤木$$.\n　You beat me.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_94a88c90e557e16e": {
+      "text": "$$赤木$$\n「$$ワッ太$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_1c208ca0cbf26f28": {
+      "text": "$$ワッ太$$\n「Don't worry.\n　We'll find a way to get by.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_5b7ee307a700171a": {
+      "text": "$$ワッ太$$\n「But since you beat us,\n　you'd better do a good job protecting the peace.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_8d8f065c932da30a": {
+      "text": "$$赤木$$\n「Yeah. Leave it to me!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_f5432119677514f7": {
+      "text": "$$城田$$\n「It seems we'll be asking $$２１世紀警備保障$$\n　and $$竹尾ゼネラルカンパニー$$\n　to work together on that task.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_4e5c8e989c4a7691": {
+      "text": "$$柿小路$$\n「B-But... We lost the contest...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_adec86483b13599a": {
+      "text": "$$城田$$\n「With groups like $$ファイヤバグ$$ appearing,\n　we'll need to request additional funding.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_2cf701bbcde3ec13": {
+      "text": "$$飯塚$$\n「If it's approved, we'll likely hire\n　$$竹尾ゼネラルカンパニー$$ as well,\n　despite your loss.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_c17c58fdba72005e": {
+      "text": "$$ワッ太$$\n「$$城田$$, $$飯塚$$!\n　We'll be waiting for that budget approval!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_1fe8564d2b959317": {
+      "text": "$$赤木$$\n「When that day comes, let's work hard\n　together again, President $$ワッ太$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_f527e012803f7f1c": {
+      "text": "$$ワッ太$$\n「Yeah!\n　I'm counting on you again, $$赤木$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_4b1247bd3ca4905d": {
+      "text": "$$飯塚$$\n「We managed to sort it out...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_00c55e25f87b71d0": {
+      "text": "$$横沢$$\n「$$佐伯$$, what about the contest?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_338f3b27e51dcc41": {
+      "text": "$$佐伯$$\n「The mock battle and the terrorist suppression...\n　$$赤木$$ has one win and one loss.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_d91d4bc2d52b61c4": {
+      "text": "$$大山$$\n「Then...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_0c8ea89b07432421": {
+      "text": "$$大杉$$\n「Yes.\n　The contest is a draw.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_4dbfba00ba7744ee": {
+      "text": "$$木下$$\n「Then what happens to the contract?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_be100a32b731708d": {
+      "text": "$$ワッ太$$\n「$$赤木$$ and I both gave it our all.\n　Let's leave the rest to $$城田$$ and the others.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_702f82442fcec8a9": {
+      "text": "$$赤木$$\n「$$ワッ太$$'s right.\n　After all this, I won't complain,\n　whatever the outcome.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_b1e38da4e8775ffe": {
+      "text": "$$飯塚$$\n「It seems the two pilots agree.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_d2f1bf5ab2f0e41a": {
+      "text": "$$城田$$\n「Then I believe we can entrust\n　this work to you with confidence.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_2acc8ade0cc6dfa2": {
+      "text": "$$赤木$$\n「Eh...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_3dad695c99e9e052": {
+      "text": "$$城田$$\n「With groups like $$ファイヤバグ$$ appearing,\n　we'll need to request additional funding.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_66d4ae3a21caf881": {
+      "text": "$$飯塚$$\n「If it's approved, we'll likely hire\n　both $$竹尾ゼネラルカンパニー$$\n　and $$２１世紀警備保障$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_0c18da7b3a37825d": {
+      "text": "$$柿小路$$\n「E-Everyone!\n　Our company will be all right!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_63249745ffae61b6": {
+      "text": "$$大杉$$\n「It looks like the best possible outcome\n　for both companies.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_abdb034ae8509702": {
+      "text": "$$赤木$$\n「But terrorists are starting to act up again...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_3ff2e21207d1d1d3": {
+      "text": "$$ワッ太$$\n「Don't worry, $$赤木$$. If $$竹尾ゼネラルカンパニー$$\n　and $$２１世紀警備保障$$ work together,\n　we won't lose to the likes of them!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_e51ecf6d6aa42e75": {
+      "text": "$$赤木$$\n「You're right. When that day comes,\n　let's work hard together again,\n　President $$ワッ太$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_47ddabb7b60131c2": {
+      "text": "$$ワッ太$$\n「Yeah!\n　I'm counting on you again, $$赤木$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_b025267f22788233": {
+      "text": "$$飯塚$$\n「We managed to sort it out...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_ec1a06a7023bf72c": {
+      "text": "$$横沢$$\n「$$佐伯$$, what about the contest?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_8805f96e52aaa462": {
+      "text": "$$佐伯$$\n「The mock battle and the terrorist suppression...\n　Both were draws.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_124591cb154fae64": {
+      "text": "$$大山$$\n「Then...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_7bdb6fecc8b3bde8": {
+      "text": "$$大杉$$\n「Yes.\n　In the end, neither side won.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_4bf9b05b5f948170": {
+      "text": "$$木下$$\n「Then what happens to the contract?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_eaa52d152f444bfd": {
+      "text": "$$ワッ太$$\n「$$赤木$$ and I both gave it our all.\n　Let's leave the rest to $$城田$$ and the others.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_b4bc9e9435b58e6f": {
+      "text": "$$赤木$$\n「$$ワッ太$$'s right.\n　After all this, I won't complain,\n　whatever the outcome.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_a9227573166977a9": {
+      "text": "$$飯塚$$\n「It seems the two pilots agree.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_b0600ab9a9e8559d": {
+      "text": "$$城田$$\n「Then I believe we can entrust\n　this work to you with confidence.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_7cbc63dad295f862": {
+      "text": "$$赤木$$\n「Eh...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_07f53c816e0a51f5": {
+      "text": "$$城田$$\n「With groups like $$ファイヤバグ$$ appearing,\n　we'll need to request additional funding.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_2d09c6f6a2d990ea": {
+      "text": "$$飯塚$$\n「If it's approved, we'll likely hire\n　both $$竹尾ゼネラルカンパニー$$\n　and $$２１世紀警備保障$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_3c5fcfc484a51913": {
+      "text": "$$柿小路$$\n「E-Everyone!\n　Our company will be all right!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_0476ffd10c764b0e": {
+      "text": "$$大杉$$\n「It looks like the best possible outcome\n　for both companies.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_48c6c1ecfea6fe4a": {
+      "text": "$$赤木$$\n「But terrorists are starting to act up again...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_2b3479c4cf0680f4": {
+      "text": "$$ワッ太$$\n「Don't worry, $$赤木$$. If $$竹尾ゼネラルカンパニー$$\n　and $$２１世紀警備保障$$ work together,\n　we won't lose to the likes of them!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_e370696b8936b08c": {
+      "text": "$$赤木$$\n「You're right. When that day comes,\n　let's work hard together again,\n　President $$ワッ太$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_9d7b02c5e728b7aa": {
+      "text": "$$ワッ太$$\n「Yeah!\n　I'm counting on you again, $$赤木$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_9af213fc64e0afec": {
+      "text": "$$飯塚$$\n「We managed to sort it out...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_d7f1c506e78e55ff": {
+      "text": "$$横沢$$\n「$$佐伯$$, what about the contest?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_0c705091f748360e": {
+      "text": "$$佐伯$$\n「The mock battle and the terrorist suppression...\n　$$赤木$$ has one loss and one draw.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_9eb8599304125b2f": {
+      "text": "$$大山$$\n「Then...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_a072aa25e5f521e0": {
+      "text": "$$大杉$$\n「Unfortunately, we lost.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_24e1a808a1609a1a": {
+      "text": "$$いぶき$$\n「No...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_53128ce8f154fd06": {
+      "text": "$$青山$$\n「So the contract goes to $$竹尾ゼネラルカンパニー$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_03b5db9ce98fb8d6": {
+      "text": "$$赤木$$\n「Congratulations, $$ワッ太$$.\n　You beat us.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_3915fb4102f1c1dd": {
+      "text": "$$ワッ太$$\n「$$赤木$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_817b2773b4ed563e": {
+      "text": "$$赤木$$\n「Don't worry. $$２１世紀警備保障$$\n　hasn't earned its reputation for nothing.\n　We won't go under that easily.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_1cc233cbc8c80af7": {
+      "text": "$$赤木$$\n「More importantly, since you beat us,\n　you'd better work hard to protect the peace.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_3ce2f3e58cfdc3ba": {
+      "text": "$$ワッ太$$\n「Leave it to me!\n　I'll work hard enough for you guys, too!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_e180b22d18f48d38": {
+      "text": "$$城田$$\n「It seems we'll be asking $$２１世紀警備保障$$\n　and $$竹尾ゼネラルカンパニー$$\n　to work together on that task.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_e598c2a0b27e7f50": {
+      "text": "$$赤木$$\n「B-But... We lost the contest...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_4d2a9066c4e7b27f": {
+      "text": "$$城田$$\n「With groups like $$ファイヤバグ$$ appearing,\n　we'll need to request additional funding.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_10340119af3ed6db": {
+      "text": "$$飯塚$$\n「If it's approved, we'll likely hire\n　$$２１世紀警備保障$$ as well,\n　despite your loss.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_23a9c7ab620ab112": {
+      "text": "$$ワッ太$$\n「$$城田$$, $$飯塚$$!\n　We'll be waiting for that budget approval!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_4f0aca6deda07883": {
+      "text": "$$赤木$$\n「When that day comes, let's work hard\n　together again, President $$ワッ太$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_8fe40600ce62dfbc": {
+      "text": "$$ワッ太$$\n「Yeah!\n　I'm counting on you again, $$赤木$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_ff4ce5f3cf96b617": {
+      "text": "$$飯塚$$\n「We managed to sort it out...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_d73c21f119847e35": {
+      "text": "$$横沢$$\n「$$佐伯$$, what about the contest?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_89766f5ffaa912d4": {
+      "text": "$$佐伯$$\n「The mock battle and the terrorist suppression...\n　$$赤木$$ lost both.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_c2df6b71e3b4b6ec": {
+      "text": "$$大山$$\n「Then...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_451f726d4299ea35": {
+      "text": "$$大杉$$\n「Unfortunately, we were completely defeated.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_e3d111e8bb190cb1": {
+      "text": "$$いぶき$$\n「No...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_7c0d3c51f9a11ca0": {
+      "text": "$$青山$$\n「So the contract goes to $$竹尾ゼネラルカンパニー$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_ab97c2b2418ea732": {
+      "text": "$$赤木$$\n「Congratulations, $$ワッ太$$.\n　You beat us.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_2ddff5064af78db4": {
+      "text": "$$ワッ太$$\n「$$赤木$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_050d0532c4b24bfe": {
+      "text": "$$赤木$$\n「Don't worry. $$２１世紀警備保障$$\n　hasn't earned its reputation for nothing.\n　We won't go under that easily.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_d583fcea31bdad2e": {
+      "text": "$$赤木$$\n「More importantly, since you beat us,\n　you'd better work hard to protect the peace.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_475f7653621a91b5": {
+      "text": "$$ワッ太$$\n「Leave it to me!\n　I'll work hard enough for you guys, too!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_f228ae702350849b": {
+      "text": "$$城田$$\n「It seems we'll be asking $$２１世紀警備保障$$\n　and $$竹尾ゼネラルカンパニー$$\n　to work together on that task.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_d69dc027cba3003f": {
+      "text": "$$赤木$$\n「B-But... We lost the contest...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_3c3735172a480b72": {
+      "text": "$$城田$$\n「With groups like $$ファイヤバグ$$ appearing,\n　we'll need to request additional funding.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_1f418b5594cea300": {
+      "text": "$$飯塚$$\n「If it's approved, we'll likely hire\n　$$２１世紀警備保障$$ as well,\n　despite your loss.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_f87fb889124bfaef": {
+      "text": "$$ワッ太$$\n「$$城田$$, $$飯塚$$!\n　We'll be waiting for that budget approval!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_79c90de32a79212d": {
+      "text": "$$赤木$$\n「When that day comes, let's work hard\n　together again, President $$ワッ太$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_33f7fd55913419e8": {
+      "text": "$$ワッ太$$\n「Yeah!\n　I'm counting on you again, $$赤木$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_473d9a88b4ca96e7": {
+      "text": "$$ワッ太$$\n「I'm not losing!\n　I'll show you the guts $$トライダー$$ and I have!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_4de6ac85c63bac12": {
+      "text": "$$ワッ太$$\n「I'm not losing!\n　Let's get fired up, $$トライダー$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_4c92652c9b1adf6f": {
+      "text": "$$ワッ太$$\n「Let's do this!\n　A sure-hit, sure-kill attack!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_ce90563a934d49fb": {
+      "text": "$$赤木$$\n「I never thought it would come to this...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_4fb296e63cb1fb46": {
+      "text": "$$ワッ太$$\n「But no holding back, $$赤木$$!\n　If I can't beat $$ダイ・ガード$$,\n　how can I protect peace on Earth?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_6d77e72dbbcd7dfe": {
+      "text": "$$赤木$$\n「I feel the same!\n　Only by beating $$トライダー$$ can I call myself\n　a salaryman who protects the peace!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_9dc59affd40f32fc": {
+      "text": "$$いぶき$$\n「They're both fired up.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_0cea115be526a319": {
+      "text": "$$青山$$\n「They're two of a kind, after all.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_d36072babd12aeb4": {
+      "text": "$$ワッ太$$\n「Here I come, $$赤木$$!\n　A fair fight, head-on!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_09ee921a85025fd3": {
+      "text": "$$赤木$$\n「Come on, $$ワッ太$$!\n　We'll take you on with everything we've got!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_fae689f2a1057b61": {
+      "text": "$$赤木$$\n「Too bad for you guys!\n　Japan's two greatest salaryman robots\n　are right here!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_91c6d0bb53854ecc": {
+      "text": "$$いぶき$$\n「Super robots, sure,\n　but salaryman robots...?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_42a3149105314ab8": {
+      "text": "$$青山$$\n「That doesn't sound strong at all!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_62ecd978c667bd29": {
+      "text": "$$赤木$$\n「That's fine!\n　I'm proud to earn my paycheck\n　as a hero of justice!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_d441e6cc908ac01b": {
+      "text": "$$いぶき$$\n「Well, I agree with you there.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_b2aab8873350ea1f": {
+      "text": "$$青山$$\n「Making sure we get paid is the practical part.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_2c7af4c55d8ac938": {
+      "text": "$$赤木$$\n「Then let's show these terrorists\n　the strength of honest working people!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_653b741d07545dff": {
+      "text": "$$赤木$$\n「Let's go!\n　On behalf of everyone working hard to get by,\n　we'll take you on!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_d584d4b5af55b1cf": {
+      "text": "$$ワッ太$$\n「Compared to $$赤木$$'s $$ダイ・ガード$$,\n　you guys are just toys!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_db0ee69ece206fcd": {
+      "text": "$$ワッ太$$\n「Get ready, villains! I won't go easy on you\n　when you're doing this instead\n　of putting in an honest day's work!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_f97e6925c9e37332": {
+      "text": "$$郁絵$$\n「$$トライダー$$'s number of kills here\n　will decide who wins the competition.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_422861e0b8d77d0c": {
+      "text": "$$木下$$\n「Vice President, Managing Director!\n　Shouldn't our top priority be\n　backing up the president...?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_ef16bcaa2b0e0c45": {
+      "text": "$$柿小路$$\n「What are you saying, $$木下$$?!\n　Our first priority must be\n　keeping the civilians safe!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_2b93cca10f1c36a8": {
+      "text": "$$厚井$$\n「Everyone at $$２１世紀警備保障$$\n　is working hard on the evacuation.\n　We can't let them outdo us!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_7980fd37141d88d0": {
+      "text": "$$木下$$\n「Y-Yes!\n　I was mistaken!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_ac21212c36d2b9ad": {
+      "text": "$$柿小路$$\n「As long as you understand!\n　Now, let's go, everyone!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_a26e2108358af7a4": {
+      "text": "$$柿小路$$\n「$$竹尾ゼネラルカンパニー$$ is here!\n　We have nothing to fear from you villains!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0304_04:r_a8118b2e37aa1382": {
+      "text": "$n\n「Ah!」",
+      "status": "translated"
+    }
+  }
+}

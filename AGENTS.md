@@ -1,21 +1,23 @@
-# Project instructions
+** Organize folder like this **
+work - work folder
+    output - contains the file for testing (iso, zip, etc...)
+    glossary - contains the one or many json files for glossary
+    ui - contains screenshot of actual UI element ingame with label on screenshot if possible, contains files (json,py,...) describe the coordinate, width and height, id and other attributes
+    translation/<language code> - contains the target translation of ui element or dialogues or anything that need translation
+docs - documents
+tools - any tools help with translation
+incoming - outside files that need agent to look into
 
-Follow [CLAUDE.md](CLAUDE.md) and read [HANDOFF.md](HANDOFF.md) for current
-project state. Existing translation, build, installation and changelog rules
-continue to apply.
+** SOME RULES **
+- Avoid contains extensive Japanese scripts (UI elements is fine)
+- Identified each build with version 0.x.y (start at 0.1.0)
+- Always write change log
+- If user told you to remember anything write it down here, make sure to ask user if the new one conflict with old one
+- Be conscious of subscription limit before creating sub-agents
+- When using emulator turn the volume down to zero
+- For console game: make sure the patch only modify things around real hardware boundary, if not sure document any change that could break the game when running on real hardware
+- Keep only latest version output, the other versions keep as xdelta (dcp for dreamcast) but only at most 10 recent version
 
-Before preparing patch releases, read
-[docs/RETRO_TRANS_RELEASES.md](docs/RETRO_TRANS_RELEASES.md). It defines the
-shared Retro Trans manifest, local validation gate, PS3/Vita boundaries and
-private-project workflow.
-
-Every future release must work with Retro Trans (retro-trans/retro-trans-tools).
-Treat the compatibility checklist in docs/RETRO_TRANS_RELEASES.md as a release
-completion gate, including public downloads, catalog discovery and cached-catalog
-upgrade checks. Do not declare a release complete while this gate is failing.
-
-Keep this project private. Editing, testing or preparing artifacts does not
-authorize a version tag, GitHub release, upload, publication, visibility change,
-or addition to the public patch catalog. Do those only when the user explicitly
-requests the relevant action. A local game build still requires the explicit
-build request specified in CLAUDE.md.
+** REMEMBER **
+- Follow the editorial-pass workflow in `BASE_RULES.md` for translated scripts: accuracy review, editorial review for clarity and character voice, then final proofreading.
+- Do not create or publish a GitHub release until the user explicitly requests a release for that build. Translation and local builds do not imply release permission.

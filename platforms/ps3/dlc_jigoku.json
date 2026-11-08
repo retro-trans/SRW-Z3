@@ -1,0 +1,325 @@
+{
+  "schema": 1,
+  "platform": "ps3",
+  "delivery_status": "source_only",
+  "members": [
+    {
+      "source": "work/dlc/jigoku_source/DLC0324/DLC0324_00003.lua",
+      "source_sha256": "cccb42dab39f69bfd881de48caf310ca79d3b96f5d96c465df7631e6e441c753",
+      "group": "dlc_jigoku0324_03",
+      "records": 36
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0324/DLC0324_00004.lua",
+      "source_sha256": "6c5729649edfa6da05ab3b77665b09850694e2a2c382661f9b92188ee56c2a82",
+      "group": "dlc_jigoku0324_04",
+      "records": 56
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0322/DLC0322_00003.lua",
+      "source_sha256": "cc43e38a9da70bd4056f5a901be7ffdda4b2a53a429113c4a599118f3ca6d429",
+      "group": "dlc_jigoku0322_03",
+      "records": 53
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0322/DLC0322_00004.lua",
+      "source_sha256": "8b222f0562a5c1caf231ec2d530a633cde7879feeb127c84ebaace457300a2ca",
+      "group": "dlc_jigoku0322_04",
+      "records": 72
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0323/DLC0323_00003.lua",
+      "source_sha256": "faaa7b4c87b1fbe49288f819d6ad6f9c1e8bd15962efb600b771297752550b87",
+      "group": "dlc_jigoku0323_03",
+      "records": 30
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0323/DLC0323_00004.lua",
+      "source_sha256": "8805e0e2e9e6074d1d929ad8c205eba9e27ef5a35a5b9d4dd219e2bb531f8590",
+      "group": "dlc_jigoku0323_04",
+      "records": 69
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0320/DLC0320_00003.lua",
+      "source_sha256": "4b5c52ca8f449d50ea878992c6adced9721d6871d37e23b2e03d5b4ab37a3d55",
+      "group": "dlc_jigoku0320_03",
+      "records": 104
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0320/DLC0320_00004.lua",
+      "source_sha256": "367f95a3e707f763f5a6c2439113b08ed36245e1d371e416f2c4d00b826ce25b",
+      "group": "dlc_jigoku0320_04",
+      "records": 204
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0321/DLC0321_00003.lua",
+      "source_sha256": "c80bea3edcc2f87cff4dd8bf17f80ef2db995d36617d885a6893737b71f266ff",
+      "group": "dlc_jigoku0321_03",
+      "records": 69
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0321/DLC0321_00004.lua",
+      "source_sha256": "004a45e8283df3b8e19b2f67081d33067627692cb5a101ae277aafce863d9151",
+      "group": "dlc_jigoku0321_04",
+      "records": 198
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0319/DLC0319_00003.lua",
+      "source_sha256": "5e378d1d42aeceaa0343b6a2d148d3a350700366ff288073cf2eef3582312662",
+      "group": "dlc_jigoku0319_03",
+      "records": 182
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0319/DLC0319_00004.lua",
+      "source_sha256": "90f5b40c220b3e2b3668f2a6cd77725096fd7678788ffaded0764b30224df747",
+      "group": "dlc_jigoku0319_04",
+      "records": 73
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0318/DLC0318_00003.lua",
+      "source_sha256": "74eb152f725958fc3d31e61baf9f369890a661263acd6c4cdfd9469dfede760a",
+      "group": "dlc_jigoku0318_03",
+      "records": 142
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0318/DLC0318_00004.lua",
+      "source_sha256": "75063a66c6d32133dce650eb40968e3db618dbf525bf309a200f46f9749c74e9",
+      "group": "dlc_jigoku0318_04",
+      "records": 155
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0315/DLC0315_00003.lua",
+      "source_sha256": "3a4531b14aacfdfbd814497e18ee2f79cf096f0bb84ec39ee51420fdab39eed5",
+      "group": "dlc_jigoku0315_03",
+      "records": 220
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0315/DLC0315_00004.lua",
+      "source_sha256": "bfa68aa05fcc25e8d80d537ac0d059a106d0d32150e4144ba51a237c6ae6c195",
+      "group": "dlc_jigoku0315_04",
+      "records": 195
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0316/DLC0316_00003.lua",
+      "source_sha256": "974fc32f886c753815661b3a2f8fecd2d1283ae714ed5158b4d8e4bf2cfc092d",
+      "group": "dlc_jigoku0316_03",
+      "records": 308
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0316/DLC0316_00004.lua",
+      "source_sha256": "a2c6f63574132393638623408338e743900aceae6a01a615c816c1a147a46630",
+      "group": "dlc_jigoku0316_04",
+      "records": 185
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0317/DLC0317_00003.lua",
+      "source_sha256": "a9e49311a355c68be40a76f195cee4327d6a2b9e00b5826b465a12053fda29cc",
+      "group": "dlc_jigoku0317_03",
+      "records": 95
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0317/DLC0317_00004.lua",
+      "source_sha256": "f191891a3397faa2e31fcc6f44e85b7182b198444817eb7a5f33438fdaafc769",
+      "group": "dlc_jigoku0317_04",
+      "records": 108
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0314/DLC0314_00003.lua",
+      "source_sha256": "d683e1b63e4ebdb102bf365c03ddfde49de30c915931a718a8939108c65238ba",
+      "group": "dlc_jigoku0314_03",
+      "records": 124
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0314/DLC0314_00004.lua",
+      "source_sha256": "34f563aa416874b9da8e7b130e0030e3cf2bb8fc70937174352bcc7420ac53c1",
+      "group": "dlc_jigoku0314_04",
+      "records": 170
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0312/DLC0312_00003.lua",
+      "source_sha256": "a97ef1eafbb1fceaf093152af1558690f64a7c0fa8bf8162a7dbb115a9de65a0",
+      "group": "dlc_jigoku0312_03",
+      "records": 165
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0312/DLC0312_00004.lua",
+      "source_sha256": "b2f1948565787b6f8bc2d905f23b2eb1f5786d4e452ee2b43d794d616e04b13c",
+      "group": "dlc_jigoku0312_04",
+      "records": 61
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0310/DLC0310_00003.lua",
+      "source_sha256": "9d6abae01eb1ad17f69f1b3dcd513bd07e350e6d9cb115fcc258ae3faa7ba347",
+      "group": "dlc_jigoku0310_03",
+      "records": 99
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0310/DLC0310_00004.lua",
+      "source_sha256": "635fb22646d3e45525809c63932de9bea8767bc6f624d5c8ce205ad918251314",
+      "group": "dlc_jigoku0310_04",
+      "records": 96
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0311/DLC0311_00003.lua",
+      "source_sha256": "9354d2f5dbdf1b0dbc5ec8d43be78c7a4242e6ef099ea94de4285463f02939b5",
+      "group": "dlc_jigoku0311_03",
+      "records": 126
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0311/DLC0311_00004.lua",
+      "source_sha256": "97b342b3ee175ead50ba4736e580bd1b14bd83098cbd650916a016b94726e73d",
+      "group": "dlc_jigoku0311_04",
+      "records": 105
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0313/DLC0313_00003.lua",
+      "source_sha256": "553218f32d15b769704d25296a7c8098cccec79ac53812bd76561612c7846b4b",
+      "group": "dlc_jigoku0313_03",
+      "records": 43
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0313/DLC0313_00004.lua",
+      "source_sha256": "f4b9a828530671d8b234b5907eb431157b65a85ff1842d7c2387a2f5fecfb465",
+      "group": "dlc_jigoku0313_04",
+      "records": 99
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0309/DLC0309_00003.lua",
+      "source_sha256": "1fe9a50bd5f162c95943ab3b8858b1a750f6b45264e8994be4d200494e40644f",
+      "group": "dlc_jigoku0309_03",
+      "records": 96
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0309/DLC0309_00004.lua",
+      "source_sha256": "c1c5b278f92f3a804b78533e6bbb18702eb3131121bfbc640efe02712081023e",
+      "group": "dlc_jigoku0309_04",
+      "records": 121
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0306/DLC0306_00003.lua",
+      "source_sha256": "6db61bcafb69d101fb2237895941d1c35ac0d1c7fe791aba0d2833c6e8102fee",
+      "group": "dlc_jigoku0306_03",
+      "records": 98
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0306/DLC0306_00004.lua",
+      "source_sha256": "e832f7a3f0730ad0147612c2a4d5ae5a62fb149a74c86f43893802af18831b72",
+      "group": "dlc_jigoku0306_04",
+      "records": 161
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0307/DLC0307_00003.lua",
+      "source_sha256": "00de268a53c2570dbd86035fcb66285ec27db8b10b503dbef56f4b5fb86e4fec",
+      "group": "dlc_jigoku0307_03",
+      "records": 174
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0307/DLC0307_00004.lua",
+      "source_sha256": "3d51692c471d4f4728cfad9c71b4e4493ee859e768002aecc69bc9144e9db534",
+      "group": "dlc_jigoku0307_04",
+      "records": 54
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0308/DLC0308_00003.lua",
+      "source_sha256": "1d41d7c5fbec674fad378d20ec407325e788709c2178774bd1f96f6b4540b5ad",
+      "group": "dlc_jigoku0308_03",
+      "records": 85
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0308/DLC0308_00004.lua",
+      "source_sha256": "23eb96a03bdc2cc6b27ffc6ebf26204fb43a7a3ec3736066791fe8f912ceed05",
+      "group": "dlc_jigoku0308_04",
+      "records": 123
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0304/DLC0304_00003.lua",
+      "source_sha256": "aa040611f6f05fe864b14f429e9614f30c66834420edfa71732a8fc4ad43edd3",
+      "group": "dlc_jigoku0304_03",
+      "records": 120
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0304/DLC0304_00004.lua",
+      "source_sha256": "a2219fa1541f2b948d735f3df1bc3e40f68fd67d8ace63184692a64d83110fbf",
+      "group": "dlc_jigoku0304_04",
+      "records": 210
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0305/DLC0305_00003.lua",
+      "source_sha256": "1154c725947ecf08e6fd5c6f634d463c8c98ac68542edd2a10bb6b2c5f4c7b81",
+      "group": "dlc_jigoku0305_03",
+      "records": 84
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0305/DLC0305_00004.lua",
+      "source_sha256": "3ada2603484523f95d0b9e7c5c39e88c7e31bb834f5206ff24990a784807a75e",
+      "group": "dlc_jigoku0305_04",
+      "records": 55
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0302/DLC0302_00003.lua",
+      "source_sha256": "e57b544f78c56104fdd8b3ab3b2af73e60dff28ce6cbe971fbb7ad707fa94cb6",
+      "group": "dlc_jigoku0302_03",
+      "records": 128
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0302/DLC0302_00004.lua",
+      "source_sha256": "2a5ab5db6c82fb1090d5a1801d235eb1be205261a9cb30b22e559b27ed1ac8d8",
+      "group": "dlc_jigoku0302_04",
+      "records": 71
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0303/DLC0303_00003.lua",
+      "source_sha256": "13c4221e50ea447933cabf1325db76aa14adbd3712d6a5079ffb9f813d675a73",
+      "group": "dlc_jigoku0303_03",
+      "records": 104
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0303/DLC0303_00004.lua",
+      "source_sha256": "2f84fdf96c251ea0f11a2569eef44753d7ee80e21fdd1562e2053fcaf708da2a",
+      "group": "dlc_jigoku0303_04",
+      "records": 101
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0301/DLC0301_00003.lua",
+      "source_sha256": "6e47c0f0b28ca20d6627b0d7a223bab1fcea9ee694f7aca75c5c81e70853c274",
+      "group": "dlc_jigoku0301_03",
+      "records": 92
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0301/DLC0301_00004.lua",
+      "source_sha256": "523cfcc5f523164d01c83a298f16a47fc32cf3dcb186e65a696aa682afaed962",
+      "group": "dlc_jigoku0301_04",
+      "records": 89
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0327/DLC0327_00003.lua",
+      "source_sha256": "ffe1e4e8af48e8f0c8759f843adaaa1dd8ac376a64e21a01c427d0890d564b99",
+      "group": "dlc_jigoku0327_03",
+      "records": 5
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0328/DLC0328_00003.lua",
+      "source_sha256": "6b251de33f3376d6ea348f67748c93839f28e5509daff4b124047a62609e6b5f",
+      "group": "dlc_jigoku0328_03",
+      "records": 5
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0329/DLC0329_00003.lua",
+      "source_sha256": "3f6a432134f120f7722ad83b1652af99c61f86b874189c2c5e3dd7c6a9eec9e3",
+      "group": "dlc_jigoku0329_03",
+      "records": 5
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0330/DLC0330_00003.lua",
+      "source_sha256": "7332b1cbe21585fcad5f9baa28d913431807136c6ecd5f26a60f46c2a1de2aed",
+      "group": "dlc_jigoku0330_03",
+      "records": 5
+    },
+    {
+      "source": "work/dlc/jigoku_source/DLC0331/DLC0331_00003.lua",
+      "source_sha256": "0b2d42f173508478986b292850354c7c9c27c5e654f26884d6dcc1e12f6fe138",
+      "group": "dlc_jigoku0331_03",
+      "records": 5
+    }
+  ]
+}

@@ -20,7 +20,10 @@ class BonusCenteringTests(unittest.TestCase):
         cls.hooks = eboot.load_ui_hook()
 
     def test_all_single_line_bonus_centers_and_registers(self):
-        self.assertEqual(len(B.rows()), 110)
+        # Current bonus catalog has125 single-line descriptions. DLC titles
+        # are a separate whitelist and must not inflate this count.
+        self.assertEqual(len(B.rows()), 125)
+        self.assertEqual(len(W.pointer_rows()), 125+24)
         examples = [(jp, en) for _,jp,en in B.rows()] + [(B.LOCK, self.hooks[B.LOCK])]
         with patch.object(eboot, 'load_ui_hook', return_value=self.hooks):
             for jp,en in examples:

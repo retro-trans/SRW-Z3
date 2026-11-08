@@ -278,6 +278,23 @@ def load_ui_hook(paths=UI_HOOK_FILES):
             raise ValueError('Conflicting mission condition: ' + row['jp'])
         out[row['jp']] = row['en']
     out.update(mission_conditions.line_hooks(mission_rows))
+    import jigoku_dlc_runtime
+    for jp, en in jigoku_dlc_runtime.hooks().items():
+        if jp in out and out[jp] != en:
+            raise ValueError('Conflicting DLC draw key: ' + jp)
+        out[jp] = en
+        no_line_pairs.add(jp)
+    import bonus_scenario_menu
+    for jp, en in bonus_scenario_menu.hooks().items():
+        if jp in out and out[jp] != en:
+            raise ValueError('Conflicting bonus summary marker: ' + jp)
+        out[jp] = en
+        no_line_pairs.add(jp)
+    import bonus_scenario_notices
+    for jp, en in bonus_scenario_notices.hooks().items():
+        assert jp not in out or out[jp] == en, jp
+        out[jp] = en
+        no_line_pairs.add(jp)
     import episode_heading_hooks
     out.update(episode_heading_hooks.hooks())
     import chapter_narration
@@ -754,6 +771,8 @@ def name_hook(b, segs, names, mapping):
     rod_lo = segs[0]['off']
     rod = bytes(b[rod_lo:rod_lo + segs[0]['filesz']])
     jp_at = {}
+    import jigoku_dlc_runtime
+    prose_only = jigoku_dlc_runtime.prose_only_keys()
     for jp in names:
         try:
             nb = jp.encode('cp932')
@@ -764,7 +783,7 @@ def name_hook(b, segs, names, mapping):
         m = rod.find(NUL + nb + NUL)
         if m >= 0:
             jp_at[jp] = segs[0]['va'] + rod_lo + m + 1
-        elif HOOK_ALL_NAMES and jp in HOOK_ALL_SET:
+        elif HOOK_ALL_NAMES and jp in HOOK_ALL_SET and jp not in prose_only:
             # Pilot / Unit Info draw names the executable never holds (they
             # come from data tables): 853 glossary names -- Catherine Glass
             # among them -- stayed Japanese on those screens. Copy the
@@ -825,6 +844,8 @@ def name_hook(b, segs, names, mapping):
             key_bytes[jp] = (_encode_marked(jp, mapping) if jp in UI_KEY_VWF
                              else credit_keys.get(jp, jp.encode('cp932'))) + NUL
         rows.append((jp, jva, enc))
+    # Strings are byte-addressed, unlike the aligned pointer table. Do not
+    # spend thousands of bytes on padding that neither reader requires.
     keys_at, key_tails = {}, {}
     for nb in sorted(set(key_bytes.values()), key=lambda raw: (-len(raw), raw)):
         jva = key_tails.get(nb)
@@ -835,14 +856,17 @@ def name_hook(b, segs, names, mapping):
                                  % (len(keys_at), cur + len(nb) - limit))
             b[cur:cur + len(nb)] = nb
             jva = _va(segs, cur)
-            for i in range(2, len(nb) - 1, 2):
+            for i in range(1, len(nb) - 1):
                 key_tails.setdefault(nb[i:], jva + i)
-            cur = (cur + len(nb) + 1) & ~1
+            cur += len(nb)
         keys_at[nb] = jva
     # Pass 2: place each distinct English once (source/numbering variants
     # share output), longest first. A string equal to the tail of one already
-    # placed points into it, at even offsets only so pointers stay halfword
-    # aligned: a two-line shot-down quote's second line, which the map
+    # placed points into it, including odd offsets after a newline/markup.
+    # Both name_stub and the native CP932 reader (0x141ec, 0x14458 onward)
+    # read bytes, not aligned halfwords. Exact complete-byte suffix equality
+    # is required; no character is truncated or decoded differently. A
+    # two-line shot-down quote's second line, which the map
     # dialogue window draws alone, IS the tail of the whole quote's English.
     # A pointer reads only up to its NUL, so a shared tail draws exactly its
     # own bytes. The tutorial's trailing "." stays part of its own enc.
@@ -856,9 +880,9 @@ def name_hook(b, segs, names, mapping):
                                  % (len(english_at), cur + len(enc) - limit))
             b[cur:cur + len(enc)] = enc
             eva = _va(segs, cur)
-            for i in range(2, len(enc) - 1, 2):
+            for i in range(1, len(enc) - 1):
                 tail_at.setdefault(enc[i:], eva + i)
-            cur = (cur + len(enc) + 1) & ~1
+            cur += len(enc)
         english_at[enc] = eva
     # Pass 3: the table, in the original order.
     for jp, jva, enc in rows:
@@ -1342,6 +1366,25 @@ def command_labels(b, segs, labels, cur, mapping=None, widths=None, window=True,
     return in_place, repointed, stayed, cur, face, (len(pad.slots) if pad else 0)
 
 
+def intern_text(b, segs, raw, cur, limit, alignment=1):
+    """Reuse exact immutable EXT strings, across UI patchers/encodings.
+
+Search only the already-owned string region, never pointer tables or native
+strings that later patches may change. Full bytes including NUL must match.
+The CP932 and UTF-8 readers both accept byte addresses.
+"""
+    assert raw and raw[-1] == 0 and b'\0' not in raw[:-1]
+    start = _off(segs, NAME_STR)
+    found = b.find(raw, start, cur)
+    if found >= 0:
+        return _va(segs, found), cur
+    if cur + len(raw) > limit:
+        raise ValueError('Immutable UI text exceeds existing extension')
+    assert not any(b[cur:cur + len(raw)]), 'UI string allocation is occupied'
+    b[cur:cur + len(raw)] = raw
+    return _va(segs, cur), (cur + len(raw) + alignment - 1) & ~(alignment - 1)
+
+
 def _label_one(b, segs, m, jp, text, cur, limit, d_lo, d_hi, rod_hi):
     """One occurrence: in place if the UTF-8 fits its slot, else into the
     EXT segment with every .data referent repointed. Returns (kind, cur)."""
@@ -1369,12 +1412,13 @@ def _label_one(b, segs, m, jp, text, cur, limit, d_lo, d_hi, rod_hi):
             return "too long (%d > %d), repoint disabled" % (len(enc), cap), cur
         if not refs:
             return "too long and no referent in .data", cur
-        if cur + len(enc) + 1 > limit:
+        try:
+            target, end = intern_text(b, segs, enc + NUL, cur, limit)
+        except ValueError:
             return "no room in the EXT segment", cur
-        b[cur:cur + len(enc) + 1] = enc + NUL
         for q in refs:                          # 検索 has two; both are labels
-            struct.pack_into(">I", b, q, _va(segs, cur))
-        return "repointed", (cur + len(enc) + 1 + 7) & ~7
+            struct.pack_into(">I", b, q, target)
+        return "repointed", end
 
 
 def ui_labels(b, segs, mapping, cur):
@@ -1599,6 +1643,15 @@ def patch(b, names, mapping, pairs_used=(), widths=None, pair_mapping=None):
     b=trader_upgrade_text.patch(b,mapping)
     import operation_indent
     b=operation_indent.apply(b)
+    import bonus_scenario_menu
+    b,extra_cursor=bonus_scenario_menu.patch_elf(b,mapping,extra_cursor)
+    report['bonus_menu_end'] = extra_cursor
+    import bonus_scenario_notices
+    b,extra_cursor=bonus_scenario_notices.patch(b,extra_cursor)
+    report['bonus_notices_end'] = extra_cursor
+    if widths is not None:
+        bonus_scenario_menu.check_elf(b,mapping,widths)
+        bonus_scenario_notices.check(b,mapping,widths)
     return bytes(b), report
 
 

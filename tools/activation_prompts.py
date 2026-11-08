@@ -111,11 +111,7 @@ def patch(elf, mapping, cursor):
     for key, d, en in rows():
         raw = encoded(key, en, mapping)
         if raw not in shared:
-            assert cursor + len(raw) <= limit, 'Activation prompts exceed unchanged EXT'
-            assert not any(out[cursor:cursor + len(raw)]), 'Activation prompt allocation is occupied'
-            out[cursor:cursor + len(raw)] = raw
-            shared[raw] = eboot._va(segs, cursor)
-            cursor = (cursor + len(raw) + 3) & ~3
+            shared[raw], cursor = eboot.intern_text(out, segs, raw, cursor, limit)
         for pointer in d['context']['pointer_offsets']:
             off = int(pointer, 16)
             struct.pack_into('>I', out, off, shared[raw])
@@ -127,6 +123,10 @@ def patch(elf, mapping, cursor):
         assert out[off:off + len(expected)] == expected, ('Skill suffix copy changed', hex(va))
         out[off:off + len(expected)] = loop + bytes.fromhex('60000000') * ((len(expected) - len(loop)) // 4)
         allowed.update(range(off, off + len(expected)))
+    # Preserve the next patcher's aligned high-water contract without
+    # padding every individual byte-addressed string.
+    cursor = (cursor + 3) & ~3
+    assert cursor <= limit, 'Activation text exceeds extension'
     allowed.update(range(start, cursor))
     assert len(out) == len(elf) and all(a == b or i in allowed for i, (a, b) in enumerate(zip(elf, out)))
     return bytes(out), cursor

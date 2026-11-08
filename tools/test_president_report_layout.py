@@ -31,7 +31,7 @@ def execute(mapping,widths,text,style,cp932=1,date_cards=False,caller=0,extra_ro
         key=jp.encode('cp932')+b'\0';en=eboot._encode_marked(translated[jp],mapping)+b'\0'
         rows.append(struct.pack('>II',ptr,ptr+len(key)))
         put(ptr,key+en);ptr+=len(key)+len(en)
-    for va,jp,en in W.bonus_centering.rows():
+    for va,jp,en in W.pointer_rows():
         put(va,jp.encode('cp932')+b'\0')
         raw=eboot._encode_marked(en,mapping)+b'\0'
         rows.append(struct.pack('>II',va,ptr));put(ptr,raw);ptr+=len(raw)
@@ -164,14 +164,26 @@ class PresidentTests(unittest.TestCase):
             self.assertEqual(execute(self.mapping,self.widths,jp.encode('cp932'),style(28,32),0),(W.SITE+4,640))
 
     def test_candidate_byte_isolation_and_hook_agreement(self):
-        W.check(self.elf,self.mapping)
-        # Also runnable after packing: restore just this patch's own regions.
-        b=bytearray(self.elf);segs=eboot._segments(b)
-        for va,raw in W.regions(self.mapping):
-            p=eboot._off(segs,va)
-            b[p:p+len(raw)]=struct.pack('>I',W.ORIGINAL) if va==W.SITE else bytes(len(raw))
+        # Build a current, minimal hook-table fixture in memory. A frozen
+        # 0.6.3 ELF cannot contain later bonus/DLC whitelist entries.
+        b=bytearray(Path('work/EBOOT_dec.elf').read_bytes())
+        segs=eboot._segments(b);h=segs[0]['hdr']
+        struct.pack_into('>QQ',b,h+32,segs[1]['off'],segs[1]['off'])
+        eboot.add_segment(b);segs=eboot._segments(b)
+        hooks=eboot.load_ui_hook()
+        wanted={jp:hooks[jp] for jp in W.centered_lines()}
+        wanted.update(W.battle_reports.HOOKS)
+        wanted.update({jp:en for _,jp,en in W.pointer_rows()})
+        cursor=eboot._off(segs,eboot.NAME_STR)
+        table=eboot._off(segs,eboot.NAME_TBL)
+        for i,(jp,en) in enumerate(wanted.items()):
+            key=jp.encode('cp932')+b'\0';raw=eboot._encode_marked(en,self.mapping)+b'\0'
+            struct.pack_into('>II',b,table+8*i,eboot._va(segs,cursor),eboot._va(segs,cursor+len(key)))
+            b[cursor:cursor+len(key)+len(raw)]=key+raw
+            cursor+=len(key)+len(raw)
+        struct.pack_into('>II',b,table+8*len(wanted),0,0)
         new=W.apply(b,self.mapping)
-        self.assertEqual(new,self.elf)
+        W.check(new,self.mapping)
         allowed={p+i for va,raw in W.regions(self.mapping)
                  for p in [eboot._off(segs,va)] for i in range(len(raw))}
         self.assertEqual(len(b),len(new))

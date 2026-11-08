@@ -1,8 +1,4 @@
 Ground work:
-- Canonical editable translations now live in `localization/locales/<language>/`
-  (2026-09-14). Preserve stable message IDs and glossary tokens. Follow
-  `localization/README.md`; `translation/` and `analysis/glossary.json` are
-  generated English compatibility views, not a second editable source.
 - Build a glossary DB containing character names, locations and organizations, so that when an agent translates they can find the correct spelling. This keeps the entire translation consistent. If the game has a wiki or any other source on the internet (usually a wiki of the related game/anime) use it to make sure the names are consistent. If there is no entry in the database, ask the orchestrator to research it and add it to the glossary.
 + For each character, research the name, the nickname, the gender, the personality (hothead, noble...) and the position (captain, princess...), and link the source for what you found.
 - Determine the maximum number of characters for each type of text we are going to translate. Better: capture a screen where it appears at maximum (or near maximum) size and measure it.
@@ -14,76 +10,49 @@ When translating dialogue:
 - Agents must report rows-examined vs rows-in-slice. If a row can't be verified even after checking adjacent slices, leave it and say so.
 - If the dialogue refers to another person, do not assume their gender (so do not assume he/she) without knowing who it is. If it is someone unknown, use a gender-neutral term.
 - Do not infer gender from a name.
-- For Baron Ashura, generic he/him is acceptable. Review the scene before
-  changing pronouns: distinguish Ashura as one character from Tristan,
-  Isolde, or the pair before fusion. Use he, she, or they/them only when the
-  referent and context support it; never make a blanket pronoun replacement
-  or infer a pronoun solely from which half of Ashura's portrait is shown.
 - Write the line in full first and let the checker judge it. Do not shorten while drafting because you think it won't fit. After that compress the meaning or abbreviate — never drop the end of the sentence. If it still does not fit, leave the row and flag it.
-- Do not supply what the source omits. Japanese drops the subject constantly and English usually needs one, but where the scene doesn't settle who, prefer a construction that keeps the ambiguity — a passive, an imperative — over inventing "I" or "we".
+- Japanese pro-drop is grammar, not style. Where the scene settles who, English takes the subject — write it. Use "I'm counting on you", not "Count on you". Japanese elides the verb too: use "Is there some reason?", not "Some reason why?" — check a verb survived, not just a subject. Only where the scene genuinely does not settle who should you keep the ambiguity, with a passive or an impersonal construction.
+- Check the DIRECTION before choosing that construction. A speaker asking the listener for help must not become the speaker offering themselves through a bare English imperative ("Count on us"). Name who is asking whom, then pick the form.
+- Restoring a subject is not padding, so do not drop one to save room. Measured across the shipped script: the median line uses 85% of its slot, and the shortest Japanese lines — where subjectless renderings cluster — use only 62%. The room is there.
+- One row in, one row out. Never merge two rows or split one row into two. When one sentence is cut across two rows, cut the English at the matching point. A line that deliberately trails off or is interrupted stays unfinished in English. This covers row boundaries and deliberate fragments only — it does not cancel the pro-drop rule above: a subject or verb that Japanese grammar leaves out is still restored.
+- Dialogue should sound spoken: lively, natural, colloquial. Do not drift into formal or literary English unless the character or the moment really calls for it (an officer giving a report, a villain's speech).
+- Before writing a row, settle two things, briefly. Context: who is speaking to whom, the tone, and which earlier line this one answers or refers to. Decisions: how you are handling the constraint, ambiguity or difficulty in this row. Report any decision that was not obvious.
 
 When translating any kind of text:
-- レコア / レコア・ロンド is **Reccoa / Reccoa Londe**, not Recoa
-  (user correction 2026-10-15). Use the shared glossary tokens in prose;
-  preserve the established surname Londe.
-- Gundam 00's クアンタ is **Qan[T]**, not Quanta. Use $$クアンタ$$ for
-  the short name and retain $$ダブルオークアンタ$$ = **00 Qan[T]** for
-  the full name (user correction 2026-10-13). Do not alter Quantum Burst.
-- Aquarion's 堕天翅 are **Shadow Angels** (singular **Shadow Angel**), not
-  Fallen Wing(s); use $$堕天翅$$ with an external s when plural. 頭翅 is
-  **Toma**, not Head Wing, and ポロン is **Pollon**, not Polon. Keep these
-  shared glossary references; preserve singular people versus the race.
-  Confirmed for the 2026-10-13 screenshot reports.
-- Gundam Unicorn's シャンブロ is **Shamblo**, not Shambro (user correction
-  2026-10-10). Preserve $$シャンブロ$$ in existing prose tokens.
-- Getter Robo Armageddon's 號 is **Go**, not Gou (user correction
-  2026-10-10). Preserve $$號$$ in existing prose tokens; ordinary English
-  go and unrelated characters named Go are not rename targets.
-- ヒルデ・シュバイカー is **Hilde Schbeiker**, not Hilde Schubaker
-  (user correction 2026-10-03). Preserve the shared glossary spelling.
-- The Gundam Unicorn organization エコーズ is **ECOAS**, never Echoes.
-  Use $$エコーズ$$ in prose (user correction 2026-10-02); ordinary echoes
-  are unrelated and must not be replaced.
-- The Sphere title いがみ合う双子 is **Quarreling Twins**, not Feuding Twins
-  or Bickering Twins (user correction 2026-09-29). Use $$いがみ合う双子$$
-  in prose; keep grammatical "the" outside the glossary term.
-- Annalotta Stohls (アンナロッタ / アンナロッタ・ストールス) is female;
-  use she/her when the scene identifies her as the referent. User-confirmed
-  2026-09-29. Do not confuse her with Gadlight in scenes featuring both.
-- Sphere titles use **Sorrowful Maiden**, **Wounded Lion**, **Lying Black
-  Sheep**, and **Inexhaustable Water Gourd**, exactly as specified by the user
-  on 2026-09-28 (including the spelling "Inexhaustable"). Use glossary tokens
-  悲しみの乙女 / 傷だらけの獅子 / 偽りの黒羊 / 尽きぬ水瓶. Do not revert to
-  Maiden of Sorrow, Scarred Lion, False Black Ram, or Water Jar/Bearer variants.
-- The characters ランド and メール are **Rand** and **Mel** (Rand Travis,
-  Mel Beater), not Land and Mail. Use the canonical glossary references;
-  ordinary uses of land/mail and unrelated proper names are unaffected.
-- The lore terms **Sphere** (スフィア) and **Dimensional Power** (次元力)
-  always retain these capitals, including mid-sentence. Use their canonical
-  glossary tokens without `|lc`. Do not apply this rule to an ordinary
-  geometric sphere, "sphere of human life", or Earth-sphere references.
-- The stat 気力 is **Focus**, abbreviated **Foc** in compact labels. Do not
-  call this stat Morale. The separate Spirit command 集中 remains Focus;
-  ordinary references to morale in character dialogue are not stat labels.
 - Do not hesitate to use abbreviations.
 - Do not strip strange characters (control codes, links, placeholders), and when they stand in for text that appears at runtime, count the width they will expand to, not the width they occupy.
+- Translate what the player reads, leave what the game reads. Translate dialogue, narration, sound effects written as words, interjections, proper nouns, and terms set off by quotation marks or brackets. Leave exactly as written: placeholders, control codes, asset labels, IDs, and anything that looks like a variable, tag or path. In a line that mixes both, translate only the language part and keep the rest in place.
+- Do not soften. Carry over every detail and the full force of the original: insults, threats, crude or extreme lines are translated at the same strength. Do not dodge them, tone them down or make them prettier.
 - When the corpus and the wiki disagree, the wiki wins.
 - When a tool (or a search) hands you an existing translation of a similar line, read it to learn how that shape was solved then translate your own line. Don't paste it in as the answer.
 - Count before calling something a majority. And a count can be real and still mislead: a lopsided one often means the material changed rather than that the question is settled. Ask what the source was doing, not only what the number says.
 
-When proofreading:
-- For AI-only quality review, follow `docs/AI_PROOFREADING.md` and use
-  `tools/mqm.py`: freeze canonical text, review 80-row batches with scene
-  context, challenge findings in a fresh AI session, then report accepted
-  penalties separately from uncertainty and platform rendering checks.
-  Call the result AI-assessed MQM, not human-validated quality. Never treat
-  unreviewed rows, empty templates, or missing Japanese as a clean pass.
+Shared review workflow:
+- Review translated scripts in three stages: translation accuracy, editorial pass, then final proofreading. Each stage has its own purpose below. Recheck the accuracy of substantive editorial changes before final proofreading; return issues to the relevant stage rather than treating all review as proofreading.
 - Use agents to fix meaning; use scripts to fix names that are incorrect compared to the glossary.
 - Once a name is fixed by a script, add it to the agents' do-not-touch list, or they keep re-fixing it and disagreeing with each other about the spelling.
 - Apply agent fixes FIRST, run the name script AFTER. Agents work from a stale export, so an agent edit can reintroduce an old spelling.
 - When an agent reports a wrong name, do not just fix that row — scan the whole corpus for that name first. One report usually means dozens of rows, including name fields agents can't edit.
-- Fix what is wrong; leave what is merely different. Do not rewrite a line because you would have phrased it differently.
+- Throughout review, keep approved glossary spellings and all placeholders, control codes and runtime text intact. Preserve one row in, one row out, deliberate fragments and interruptions, and the opening's separately timed text fragments and left/right placement.
+- Judge the complete wording before fitting it to the display. Whenever an edit affects length, verify the actual rendered fit; do not silently cut meaning or the end of a sentence.
+- Report rows examined, edited row IDs and the reasons for substantive changes. Record uncertainties under the stage that found them, including unresolved voice or tone decisions.
+
+When reviewing translation accuracy:
+- Compare the translation with the source in scene order, reading adjacent lines for context. Check the full meaning, missing or added details, speaker/listener direction, established referents, ambiguity where unresolved, emotional force, imagery and deliberate pauses. Do not invent explanations, soften the original or resolve an ambiguity without evidence.
+- Check that English restores subjects and verbs omitted by Japanese grammar wherever the scene establishes them, while preserving deliberate fragments and interruptions.
 - An uncertainty reported is worth more than a clean report. Report the calls you were unsure of even when the row passes — a tie you had to break, a referent you inferred, an existing line that contradicted your brief. The defects that survive review are the ones no check can see, and the agent who made the call is the last person able to see them.
+- Flag every line where you kept the source's omission. A dropped subject leaves a line that parses, fits and reads fine alone, so no script and no reviewer reading English-only will catch it — the translator comparing against the Japanese is the last person who can.
+
+When doing an editorial pass:
+- Read dialogue and narration in scene order, with adjacent lines for context. Improve clarity, flow, natural phrasing, character voice, tone, register and consistent terminology. Dialogue should sound spoken; narration should retain the style and imagery appropriate to the scene.
+- A grammatically correct line may still need rewriting if it sounds awkward, obscures the intended meaning, breaks the character's voice or gives the wrong emotional effect. Make changes for an identifiable problem, preserving the meaning established during accuracy review.
+- Fix what is wrong; leave what is merely different. Do not rewrite a line because you would have phrased it differently.
+- Do not add explanations, invent details, soften the original or replace distinctive imagery with generic prose to make a line smoother. Return uncertain meaning to accuracy review.
+
+When proofreading:
+- Check the final edited text for spelling, grammar, punctuation, typos, accidental duplication or missing words, and formatting errors. Preserve intentional fragments, interruptions and established character speech patterns.
+- Verify glossary spellings and check that edits have not damaged placeholders, control codes, tags or runtime text. Use the shared workflow for any glossary corrections across the corpus.
+- Flag meaning problems for accuracy review and voice, tone or phrasing problems for the editorial pass. Do not make stylistic rewrites as part of proofreading; proofread any text changed by a returned review again.
 
 About scripts:
 - Dry-run every script and read the sample output before it touches the data. Check what it would change, not just how many rows.

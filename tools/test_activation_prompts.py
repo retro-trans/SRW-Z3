@@ -81,7 +81,7 @@ class ActivationPromptsTests(unittest.TestCase):
         ui = archive.read(next(f for f in archive.files if f['id'] == 0))
         check_command_layout.check(new, self.mapping, ui)
         segs = eboot._segments(new)
-        remaining = eboot._off(segs, eboot.EXT_VA) + eboot.EXT_SIZE - report['battle_name_transport_end']
+        remaining = eboot._off(segs, eboot.EXT_VA) + eboot.EXT_SIZE - report['bonus_notices_end']
         self.assertGreater(remaining, 0)
         print('PASS: complete current EBOOT in memory; %d bytes remain after all extensions.' % remaining)
         # Original branch tails and all buffers/name construction remain intact.

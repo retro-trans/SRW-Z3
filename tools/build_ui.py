@@ -215,6 +215,8 @@ def main(argv):
     new = unit_info_currency.apply(new,mapping,widths,blob)
     import startup_menu_layout
     new = startup_menu_layout.apply_ui(new)
+    import bonus_scenario_menu
+    new = bonus_scenario_menu.apply_ui(new,mapping,widths,blob)
     tmp = os.path.join(a.out, "aiddata.member")
     open(tmp, "wb").write(new)
     dst = os.path.join(a.out, NAME)

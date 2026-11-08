@@ -39,7 +39,18 @@ def hooks(port, executable, info, regions, native, existing, blocked=()):
     extras.update(dict(tag_reward_layout.ACTION_ROWS.values()))
     extras.update(dict(tag_reward_layout.TACTICAL_ROWS.values()))
     extras.update({jp:en for jp,en in trader_ui.ROWS.values() if len(jp)>3 and en})
-    for jp,en in extras.items():
+    # These aliases (Cheer/Attune/equipment) are supplied by the shared PS3
+    # adapter, not by the source-bearing command_swap_labels definitions.
+    import command_swap_labels
+    if 'command_swap_labels' in port.catalog.manifest['groups']:
+        extras.update(command_swap_labels.hooks())
+    # Lore descriptions were supplied by a PS3 source extractor rather than
+    # source-bearing catalog definitions. Reuse its text pairs only after an
+    # exact native match, never its offsets or its reflowed per-line pairs.
+    import trade_list_flavor
+    whole_extras=(trade_list_flavor.hooks()
+                  if 'ui.trade_list_flavor' in port.catalog.manifest['groups'] else {})
+    for jp,en in {**extras,**whole_extras}.items():
         raw=jp.encode('cp932')
         # A settings row is split into individual, complete menu lines.
         in_widget=raw in native or any(raw in item.split(b'\n') for item in native)
@@ -51,7 +62,7 @@ def hooks(port, executable, info, regions, native, existing, blocked=()):
         if in_utf8:
             add(jp.encode('utf-8'),en,'shared_ps3_utf8')
             add(ui_text.converted_key(jp,executable,info),en,'shared_ps3_utf8')
-        if in_widget and len(jp.split('\n'))==len(en.split('\n')):
+        if jp not in whole_extras and in_widget and len(jp.split('\n'))==len(en.split('\n')):
             for j,e in zip(jp.split('\n'),en.split('\n')):
                 if j:add(j.encode('cp932'),e,'shared_ps3_widget_line')
 
@@ -80,6 +91,8 @@ def hooks(port, executable, info, regions, native, existing, blocked=()):
             is_native = raw in native or any(b'\0'+raw+b'\0' in r or b'\0'+utf8+b'\0' in r for r in regions)
             if not is_native:
                 continue
+            if raw in getattr(port,'native_mission_sources',()):
+                continue  # the exhaustive mission adapter below owns lines
             en = port.text(port.catalog.text(mid))
             jl,el = jp.split('\n'),en.split('\n')
             if len(jl) != len(el):
@@ -97,20 +110,12 @@ def hooks(port, executable, info, regions, native, existing, blocked=()):
 
     # The shared mission adapter already models exact Lua display escaping,
     # default protagonist variants, numbered conditions and line draw calls.
-    import mission_conditions
-    missions = (mission_conditions.additional_lines()
-                if 'mission_conditions_all' in port.catalog.manifest['groups'] else [])
-    proven=[]
-    native_missions = getattr(port,'native_mission_sources',set())
-    for row in missions:
-        variants=mission_conditions.displayed_variants(row['jp'])
-        if not any(s.encode('cp932') in native_missions for s in variants):
-            continue
-        proven.append(row)
-    for row in mission_conditions.expand(proven):
-        add(row['jp'].encode('cp932'),row['en'],'mission_conditions_all')
-    for jp,en in mission_conditions.line_hooks(proven).items():
-        add(jp.encode('cp932'),en,'mission_conditions_all:line')
+    import mission_text
+    mission_rows,mission_audit=mission_text.hooks(port)
+    for jp,en in mission_rows.items():
+        key=jp.encode('cp932')
+        require(key not in blocked,'Mission rejected by another catalog context: '+jp)
+        add(key,en,'native_mission')
 
     # Native menus concatenate these bounded literals before calling the
     # drawer. Enumerate only complete results, never hook generic fragments.
@@ -118,6 +123,14 @@ def hooks(port, executable, info, regions, native, existing, blocked=()):
         raw=s.encode('cp932')
         return raw in native or any(b'\0'+raw+b'\0' in r for r in regions)
     composed=0
+    import required_skill_levels
+    skill_levels=0
+    if literal(required_skill_levels.PREFIX):
+        require(all(literal(chr(0xff10+n)) for n in range(10)),
+                'Native required-skill numeral inventory changed')
+        for jp,en in required_skill_levels.hooks().items():
+            add(jp.encode('cp932'),en,'shared_required_skill_level')
+            skill_levels+=1
     import record_screen_labels,unlock_reports,trader_upgrade_text
     for jp,en in record_screen_labels.TARGETS.items():
         if any(jp==a+b and literal(a) and literal(b)
@@ -163,7 +176,13 @@ def hooks(port, executable, info, regions, native, existing, blocked=()):
     require(all(k not in existing or existing[k]==v for k,v in narration.items()),'Chapter key conflicts with UI')
     require(all(k not in result or result[k]==v for k,v in narration.items()),'Chapter key conflicts with line')
     result.update(narration)
-    return result,dict(staff_roll=credit_audit,mission_messages=len(proven),
+    for jp,en in mission_rows.items():
+        key=jp.encode('cp932')
+        require(result.get(key,existing.get(key))==encoded(en,port.mapping),
+                'Mission lost during parity merge: '+jp)
+    return result,dict(staff_roll=credit_audit,mission_messages=mission_audit['native_messages'],
+                       mission_coverage=mission_audit,
+                       required_skill_levels=skill_levels,
                        composed_messages=composed,
                        chapter_narration=narration_audit,
                        additional_keys=len(result),excluded_line_conflicts=conflicts,

@@ -1,0 +1,422 @@
+{
+  "schema": 1,
+  "language": "en",
+  "messages": {
+    "dlc_jigoku0303_03:r_caaab7bad760e16d": {
+      "text": "$$クォーター$$ Briefing Room",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_99b162aa6aa286a2": {
+      "text": "$$クォーター$$ Briefing Room",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_58fb02434a1c40b2": {
+      "text": "$$クォーター$$ Briefing Room",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_1c0f94acd5a8a143": {
+      "text": "　\n　\n　　～ $$マクロス・クォーター$$ Briefing Room ～",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_1263541f4071624e": {
+      "text": "$$エイーダ$$\n「Your heart's mine at first strike! Mwah!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_3bc300bbdc277d82": {
+      "text": "$n\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_38762a09460d8b6b": {
+      "text": "$$エイーダ$$\n「Your heart's mine at first strike! Mwah!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_7ab28e70b4d4f641": {
+      "text": "$n\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_b05f6a6e8f3d9b24": {
+      "text": "$$スズネ$$\n「W-what are you watching, $n!?\n　And why are you tied to a chair!?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_ec335e69f984b8b3": {
+      "text": "$n\n「It's footage from $$エイーダ$$'s idol days...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_0abcaf0c31978670": {
+      "text": "$$ジョニー$$\n「We're not done yet, $n. We'll keep\n　watching until you understand $$エイーダ$$'s charm.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_1d6bc48b7f246730": {
+      "text": "$$エイーダ$$\n「Your heart's mine at first strike! Mwah!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_1af20fccc3c53cfc": {
+      "text": "$$エイーダ$$\n「Your heart's mine at first strike! Mwah!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_f951916061232dcd": {
+      "text": "$n\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_4d863c3fb88a4c39": {
+      "text": "$$スズネ$$\n「$n...!\n　Pull yourself together!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_44f4742c3dcce39a": {
+      "text": "$$朔哉$$\n「$n's starting to look like a dead fish...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_9e701cdeb3842c21": {
+      "text": "$$葵$$\n「Isn't this... mind control?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_6fd81f4abebe60c5": {
+      "text": "$$くらら$$\n「I'd call it torture.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_da2132b5038ec737": {
+      "text": "$$ジョニー$$\n「This ends when you admit\n　how charming $$エイーダ$$ is.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_495d61d3ec7e16f2": {
+      "text": "$$エイーダ$$\n「Thank you, $$ジョニー$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_5cd353758cfe474d": {
+      "text": "$$ジョニー$$\n「$$エイーダ$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_a653c8dec4c0f06f": {
+      "text": "$$エイーダ$$\n「$$ジョニー$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_86d493e37a9799a7": {
+      "text": "$$葵$$\n「Nothing we say is going to get\n　through to those two.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_09d0fcc600cdd3df": {
+      "text": "$$スズネ$$\n「But $$エイーダ$$...\n　Are you really sure about retiring as an idol?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_182faded068c15ed": {
+      "text": "$$スズネ$$\n「Some students at our school were upset\n　about you going on hiatus.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_9c206d19bfda4bd5": {
+      "text": "$$エイーダ$$\n「It's all right, $$スズネ$$-sensei.\n　I'm a member of $$チームＤ$$ now.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_6e558bc69acf5bf3": {
+      "text": "$$スズネ$$\n「Come to think of it, $$葵$$, your team\n　was inactive for a while too, wasn't it?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_d60d0818e965232f": {
+      "text": "$$葵$$\n「Yeah, we were.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_5b23687574286204": {
+      "text": "$$朔哉$$\n「Then while $n watches $$エイーダ$$'s videos,\n　how about I tell you the touching story\n　of our comeback?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_6fd86c96891ea942": {
+      "text": "$$くらら$$\n「Whatever, but you'd better make it quick.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_43e4e548c0b28376": {
+      "text": "$$エイーダ$$\n「Your heart's mine at first strike! Mwah!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_d80a9688790ed583": {
+      "text": "$n\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_708bea61e3c43ada": {
+      "text": "$$葵$$\n「If this drags on,\n　$n might have a mental breakdown.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_7b6f159eeaf4de0f": {
+      "text": "Concert Venue",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_0827963cfd706e8d": {
+      "text": "Concert Venue",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_ff6f8bdca2dd2bc9": {
+      "text": "Concert Venue",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_3f4035fd9db81258": {
+      "text": "　\n　\n　　～ $$エイーダ・ロッサ$$ Concert Venue ～",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_567b361a454c4b73": {
+      "text": "$$葵$$\n「$$くらら$$... and $$朔哉$$ and $$ジョニー$$...\n　So $$エイーダ$$ invited all of you too...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_d22851aaafbbf8fc": {
+      "text": "$$くらら$$\n「It's a $$チームＤ$$ reunion, courtesy of $$エイーダ$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_352534f64413d954": {
+      "text": "$$朔哉$$\n「Were you in on this little scheme\n　too, $$ジョニー$$?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_79f2664edb1af798": {
+      "text": "$$ジョニー$$\n「It was $$エイーダ$$'s idea.\n　I only sent everyone the invitations.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_a62c4e7f3c09f7ed": {
+      "text": "$$葵$$\n「Well... fine. We've still got time\n　before the concert starts.\n　Let's catch up.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_1c5aa0d15ae24846": {
+      "text": "$$くらら$$\n「I'm still chasing criminals.\n　Though I'm not nearly as busy\n　as $$正太郎$$ over at $$ＩＣＰＯ$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_53bb64ee17750ee2": {
+      "text": "$$朔哉$$\n「Sounds like he's got it rough.\n　The $$ロボットマフィア$$ remnants and terrorists\n　are stirring up all kinds of trouble in Tokyo.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_7a7add80fde475ba": {
+      "text": "$$ジョニー$$\n「You certainly are a budding journalist.\n　Are you still working as\n　$$イザベル・クロンカイト$$'s assistant?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_b2befefdbed1393d": {
+      "text": "$$朔哉$$\n「We're working separately now.\n　I want to face the world in my own way.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_2103f6df2ea2e447": {
+      "text": "$$葵$$\n「Sounds like you won't be going back\n　to being homeless.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_a12e3e130d896ff7": {
+      "text": "$$朔哉$$\n「We know $$ジョニー$$'s managing $$エイーダ$$.\n　What about you, $$葵$$? What've you been up to?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_b6f7b219eb4bd64b": {
+      "text": "$$ジョニー$$\n「I know $$ウラジミール$$ started a talent agency\n　and asked if you'd go back to modeling,\n　but...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_91bf33c27ad39f0a": {
+      "text": "$$葵$$\n「I've put off giving an answer for now.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_ee220318b96ab538": {
+      "text": "$$くらら$$\n「Are you going back to racing?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_ce1b55e526b6277a": {
+      "text": "$$葵$$\n「I don't think so...\n　There's nothing left for me to do\n　in that world...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_c304df6888eb78f7": {
+      "text": "$$朔哉$$\n「What, are you burned out?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_c26958634526e597": {
+      "text": "$$葵$$\n「...I felt something like this after\n　the $$破界事変$$,\n　but this time it's a little different...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_cdb750c9d380881a": {
+      "text": "$$くらら$$\n「I know how you feel, $$葵$$...\n　Something's been nagging at me lately, too.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_95fda74613c97b39": {
+      "text": "$$ジョニー$$\n「Don't you feel the same, $$朔哉$$?\n　Isn't that why you distanced yourself\n　from $$イザベル$$...?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_1956994937f8171e": {
+      "text": "$$朔哉$$\n「What about you, then, $$ジョニー$$?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_48f49f6728c15612": {
+      "text": "$$ジョニー$$\n「Let's talk about that later.\n　The concert is about to start.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_0ebc5a6f1e0f81bf": {
+      "text": "$$葵$$\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_f02c37d91387d0ad": {
+      "text": "$$くらら$$\n「$$葵$$...?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_6bbd5a3c5afb87e0": {
+      "text": "$$葵$$\n「What is this feeling...?\n　It's like there's a hole in my chest...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_9796b3efa401a303": {
+      "text": "$$葵$$\n「It's just like that thirst I felt\n　before I ever piloted $$ダンクーガ$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_643b6eebfc0186b3": {
+      "text": "$$くらら$$\n「Yeah...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_291280e5f7eb9d70": {
+      "text": "$$エイーダ$$\n「Good evening, $$香港$$!\n　It's me, $$エイーダ・ロッサ$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_32eb462c1b4999cb": {
+      "text": "$$エイーダ$$\n「Thanks for coming to my concert today!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_1f4337d6d393fc37": {
+      "text": "$$エイーダ$$\n「But today...\n　I have something important to tell you all.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_4740e748fae085ee": {
+      "text": "$$朔哉$$\n「What's this, $$ジョニー$$?\n　Is she announcing she's dating her manager?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_b76524cd840e1d37": {
+      "text": "$$ジョニー$$\n「Quiet, $$朔哉$$...\n　Something's wrong...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_730ffe18400abfc2": {
+      "text": "$$くらら$$\n「What's this...!?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_ffe0fca26da5cd38": {
+      "text": "$$朔哉$$\n「We're being attacked from outside!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_bfb27f9eb2f7073e": {
+      "text": "$$葵$$\n「...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_859dfa27bcaafe30": {
+      "text": "$$ジョニー$$\n「Where are you going, $$葵$$!?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_71ebf05996a4b0fd": {
+      "text": "$$葵$$\n「I'm going outside to see what's happening!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_6214c11b1bca811e": {
+      "text": "Concert Venue",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_8eaf6f3098ffed12": {
+      "text": "Concert Venue",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_cf507214fe955d75": {
+      "text": "Concert Venue",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_2113dcbabdfc758a": {
+      "text": "$$エイーダ$$\n「Everyone, please stay calm!\n　You're all going to be all right!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_4b0e43ba6a5f2f5b": {
+      "text": "$$エイーダ$$\n「Also, I know this is a strange time\n　to say this, but...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_6a74519e1fc29c4b": {
+      "text": "$$エイーダ$$\n「As of today, I, $$エイーダ・ロッサ$$,\n　am retiring as an idol!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_5b992878fee054b5": {
+      "text": "$$クォーター$$ Briefing Room",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_95a3dd16c2c4cc3e": {
+      "text": "$$クォーター$$ Briefing Room",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_4a14ec0c511c7f0d": {
+      "text": "$$クォーター$$ Briefing Room",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_20cf167c0ec0d4d5": {
+      "text": "　\n　\n　　～ $$マクロス・クォーター$$ Briefing Room ～",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_b591d812c96c6c99": {
+      "text": "$$スズネ$$\n「So that's the story behind\n　$$エイーダ・ロッサ$$'s retirement,\n　the famous '$$香港$$ Night of Tears.'」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_e350fa099c1ab072": {
+      "text": "$$エイーダ$$\n「Yes. After that, we immediately\n　went on duty as members of $$ミスリル$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_fb05d8e5f1ee93e5": {
+      "text": "$$ジョニー$$\n「Which led the public to believe\n　$$エイーダ$$ had gone missing.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_c33bd700553abf91": {
+      "text": "$$朔哉$$\n「Rumors said she'd eloped. Her hotshot\n　manager, 'Mr. J,' was in the spotlight\n　for a while, too.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_feee5c91826230e1": {
+      "text": "$$ジョニー$$\n「I'm sorry, $$エイーダ$$. I've needlessly\n　tarnished your reputation for when\n　you return to being an idol...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_bccc48e1964ad22d": {
+      "text": "$$エイーダ$$\n「It's all right, $$ジョニー$$. I'd rather\n　be your $$エイーダ$$ and no one else's\n　than an idol for the whole world.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_f8736aaaa216c766": {
+      "text": "$$ジョニー$$\n「$$エイーダ$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_d1ec2522c87c361d": {
+      "text": "$$エイーダ$$\n「$$ジョニー$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_3599f0a4343fd95c": {
+      "text": "$$くらら$$\n「Every time... How do they do it?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_3bc7834a5bf3ee76": {
+      "text": "$$葵$$\n「Whatever, but things are starting\n　to look bad over here.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_366814efdc8b5800": {
+      "text": "$$エイーダ$$\n「Your heart's mine at first strike! Mwah!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_9be1a4c10bb62515": {
+      "text": "$$エイーダ$$\n「Your heart's mine at first strike! Mwah!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_94a88c90e557e16e": {
+      "text": "$$エイーダ$$\n「Your heart's mine at first strike! Mwah!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_1c208ca0cbf26f28": {
+      "text": "$n\n「Mwah! Mwah! Mwah! Mwah!.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_5b7ee307a700171a": {
+      "text": "$$スズネ$$\n「$n!!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_8d8f065c932da30a": {
+      "text": "$$ジョニー$$\n「It seems he's finally understood $$エイーダ$$'s charm.\n　He must feel like he's ascending to heaven.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_f5432119677514f7": {
+      "text": "$$葵$$\n「Yeah. He does look like he's got\n　one foot in heaven already.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_4e5c8e989c4a7691": {
+      "text": "$$くらら$$\n「Goodbye, $n...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_adec86483b13599a": {
+      "text": "$$朔哉$$\n「She really shot right through his heart...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_2cf701bbcde3ec13": {
+      "text": "$$エイーダ$$\n「Your heart, one shot, one kill! Mwah!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0303_03:r_c17c58fdba72005e": {
+      "text": "$$スズネ$$\n「$n!!」",
+      "status": "translated"
+    }
+  }
+}

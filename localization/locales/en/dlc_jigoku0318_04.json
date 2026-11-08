@@ -1,0 +1,626 @@
+{
+  "schema": 1,
+  "language": "en",
+  "messages": {
+    "dlc_jigoku0318_04:r_caaab7bad760e16d": {
+      "text": "$$レイアム$$\n「All units are in position.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_99b162aa6aa286a2": {
+      "text": "$$オットー$$\n「How should I put this...\n　It's a rather unassuming lineup.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_58fb02434a1c40b2": {
+      "text": "$$レイアム$$\n（That includes you, Captain.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_1c0f94acd5a8a143": {
+      "text": "$$オットー$$\n「So why aren't they in formation?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_1263541f4071624e": {
+      "text": "$$ミヒロ$$\n「Ah, yes...They say\n　they'll fight more efficiently on their own.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_3bc300bbdc277d82": {
+      "text": "$$レイアム$$\n「In my opinion, their morale is high,\n　so we should leave them as they are.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_38762a09460d8b6b": {
+      "text": "$$オットー$$\n「We're in no position to be picky.\n　We'll manage somehow.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_7ab28e70b4d4f641": {
+      "text": "$$柿小路$$\n「Let's do this, Director, $$木下$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_b05f6a6e8f3d9b24": {
+      "text": "$$木下$$\n「Yes! Now's the time\n　to show them what we're made of!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_ec335e69f984b8b3": {
+      "text": "$$厚井$$\n（Both the executive vice president\n　and section chief fell for $$ＡＧ$$'s spiel...）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_0abcaf0c31978670": {
+      "text": "$$ナオト$$\n「Let's give it our best too, Captain.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_1d6bc48b7f246730": {
+      "text": "$$アキラ$$\n「That's right.\n　We're aiming for Mister $c.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_1af20fccc3c53cfc": {
+      "text": "$$ケンジ$$\n「D-don't get the wrong idea.\n　That's not why we sortied.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_f951916061232dcd": {
+      "text": "$$ミカ$$\n（The captain's always so calm,\n　but now he's flustered...）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_4d863c3fb88a4c39": {
+      "text": "$$シャッコ$$\n「I don't know what the others are after.\n　I'll just do my job.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_44f4742c3dcce39a": {
+      "text": "$$リディ$$\n「That's just what I'd expect of a $$クエント$$ mercenary.\n　I'll learn from your honesty.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_9e701cdeb3842c21": {
+      "text": "$$リディ$$\n（That sort of steadiness\n　is probably what I'm missing.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_6fd81f4abebe60c5": {
+      "text": "$$カツ$$\n「I borrowed the $$ゼータ$$ from $$カミーユ$$.\n　Even I...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_da2132b5038ec737": {
+      "text": "$$ハサウェイ$$\n「$$アムロ$$'s $$νガンダム$$...\n　I'll show I can handle it.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_495d61d3ec7e16f2": {
+      "text": "$$クルーゾー$$\n「$$ウルズ$$ 6, what's going on here?\n　Explain the situation.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_5cd353758cfe474d": {
+      "text": "$$クルツ$$\n「Our pride as men is on the line, sir.\n　So today, I'll be fighting up front.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_a653c8dec4c0f06f": {
+      "text": "$$クルーゾー$$\n「I don't quite understand,\n　but morale is certainly unusually high.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_86d493e37a9799a7": {
+      "text": "$$キタン$$\n「Sorry, $$クルツ$$!\n　The great $$キタン$$ will be taking the lead!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_09d0fcc600cdd3df": {
+      "text": "$$ギミー$$\n「Not so fast, $$キタン$$!\n　It's my time to shine!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_182faded068c15ed": {
+      "text": "$$ギュネイ$$\n「Every last one of you...\n　Do you understand the situation?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_9c206d19bfda4bd5": {
+      "text": "$$カツ$$\n「Then what are you doing here?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_6e558bc69acf5bf3": {
+      "text": "$$ギュネイ$$\n「We're short on forces.\n　Those of us left have to handle this.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_d60d0818e965232f": {
+      "text": "$$リディ$$\n「You're not being honest with yourself either.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_5b23687574286204": {
+      "text": "$$ギュネイ$$\n（This is my chance to show that brat\n　$$ハサウェイ$$ how strong I am, too.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_6fd86c96891ea942": {
+      "text": "$$ハサウェイ$$\n（$$ギュネイ・ガス$$...\n　He's the one person I can't lose to.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_43e4e548c0b28376": {
+      "text": "$$モロイ$$\n「Let's go, everyone!\n　Are you ready!?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_d80a9688790ed583": {
+      "text": "$$アマタ$$\n「$$モロイ$$ is...really fired up.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_708bea61e3c43ada": {
+      "text": "$$シュレード$$\n「What a fine appassionato.\n　Let's leave everything to him today.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_7b6f159eeaf4de0f": {
+      "text": "$$レイアム$$\n「The $$ジェミニス$$ are coming!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_0827963cfd706e8d": {
+      "text": "$$オットー$$\n「All units, prepare to intercept!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_ff6f8bdca2dd2bc9": {
+      "text": "$$オットー$$\n「$$ガドライト・メオンサム$$ is here!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_3f4035fd9db81258": {
+      "text": "$$ガドライト$$\n「Huh...$$イミテーションボーイ$$ isn't here...?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_567b361a454c4b73": {
+      "text": "$$アンナロッタ$$\n「This is our chance, $$ガドライト$$.\n　If we strike them down now...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_d22851aaafbbf8fc": {
+      "text": "$$ガドライト$$\n「Then it wouldn't be a game...\n　I'm not so keen on winning that I'd cheat.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_352534f64413d954": {
+      "text": "$$アンナロッタ$$\n「$$ガドライト$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_79f2664edb1af798": {
+      "text": "$$ガドライト$$\n「Sorry, honey.\n　I'm heading home for today.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_a62c4e7f3c09f7ed": {
+      "text": "$$アンナロッタ$$\n「That man...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_1c5aa0d15ae24846": {
+      "text": "$$レイアム$$\n「$$ガドライト・メオンサム$$ is withdrawing.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_53bb64ee17750ee2": {
+      "text": "$$オットー$$\n「I don't understand, but that's a relief.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_7a7add80fde475ba": {
+      "text": "$$カツ$$\n「That guy...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_b2befefdbed1393d": {
+      "text": "$$クルツ$$\n「So we're not worth getting fired up over!?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_2103f6df2ea2e447": {
+      "text": "$$リディ$$\n「He'll pay for that!!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_a12e3e130d896ff7": {
+      "text": "$$アンナロッタ$$\n「Wh-what is this fighting spirit...!?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_b6f7b219eb4bd64b": {
+      "text": "$$ジェミニス$$\n「What shall we do, Major $$アンナロッタ$$?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_91bf33c27ad39f0a": {
+      "text": "$$アンナロッタ$$\n「We'll complete the mission on our own!\n　Follow me!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_ee220318b96ab538": {
+      "text": "$$キタン$$\n「On your own, huh?\n　Don't you look down on us!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_ce1b55e526b6277a": {
+      "text": "$$ギミー$$\n「Come and get us!\n　We'll show you a man's pride!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_c304df6888eb78f7": {
+      "text": "$$クルーゾー$$\n「All units, let's go!\n　Make them pay for underestimating us!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_c26958634526e597": {
+      "text": "$$モロイ$$\n「Sir! Yes, sir!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_cdb750c9d380881a": {
+      "text": "$$ギュネイ$$\n「I'll prove my true strength here!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_95fda74613c97b39": {
+      "text": "$$ハサウェイ$$\n「I won't lose!\n　I'm going for their commander's unit!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_1956994937f8171e": {
+      "text": "$$オットー$$\n「All units, attack!\n　Don't let the $$ジェミニス$$ have their way!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_48f49f6728c15612": {
+      "text": "$$レイアム$$\n「I've confirmed all enemies are destroyed.\n　There appear to be no reinforcements.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_0ebc5a6f1e0f81bf": {
+      "text": "$$オットー$$\n「Good work, everyone.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_f02c37d91387d0ad": {
+      "text": "$$レイアム$$\n「Excellent work, Captain.\n　I never expected the $$ネェル・アーガマ$$\n　to take down the enemy commander's unit.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_6bbd5a3c5afb87e0": {
+      "text": "$$オットー$$\n「Yes...Commander $$ブライト$$\n　entrusted me with the front line.\n　This is the least I could do.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_9796b3efa401a303": {
+      "text": "$$ミヒロ$$\n（The captain seems\n　a little more dependable lately...）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_643b6eebfc0186b3": {
+      "text": "$$オットー$$\n「Recall all units.\n　We're returning to the $$極東支部$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_291280e5f7eb9d70": {
+      "text": "$$ミヒロ$$\n「Understood.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_32eb462c1b4999cb": {
+      "text": "$$木下$$\n「We took down their commander's unit.\n　Today's honors go to us!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_1f4337d6d393fc37": {
+      "text": "$$厚井$$\n「It was practically a fluke.\n　Don't let it go to your head.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_4740e748fae085ee": {
+      "text": "$$柿小路$$\n「What's wrong with that, Director?\n　Let's bask in the glow of victory for now.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_b76524cd840e1d37": {
+      "text": "$$柿小路$$\n「Come along, everyone!\n　Mister $c seems as good as decided.\n　Let's head home.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_730ffe18400abfc2": {
+      "text": "$$郁絵$$\n「Yes, sir.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_ffe0fca26da5cd38": {
+      "text": "$$ナオト$$\n「We took down the enemy commander's unit...\n　That ought to boost our reputation.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_bfb27f9eb2f7073e": {
+      "text": "$$アキラ$$\n「Mister $c is ours too, right, Captain?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_859dfa27bcaafe30": {
+      "text": "$$ケンジ$$\n「Y-yes...I suppose.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_71ebf05996a4b0fd": {
+      "text": "$$ミカ$$\n（Hehe...So the captain did care after all.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_6214c11b1bca811e": {
+      "text": "$$オットー$$\n「Well done, $$シャッコ$$.\n　You took down their commander's unit.\n　You're the hero of this battle.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_8eaf6f3098ffed12": {
+      "text": "$$シャッコ$$\n「I just did my job.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_cf507214fe955d75": {
+      "text": "$$レイアム$$\n（That's just what I'd expect from a $$クエント$$ mercenary.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_2113dcbabdfc758a": {
+      "text": "$$ミヒロ$$\n（He's rather dashing...）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_4b0e43ba6a5f2f5b": {
+      "text": "$$オットー$$\n「Well done, Ensign $$リディ$$.\n　You took down their commander's unit.\n　You're the hero of this battle.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_6a74519e1fc29c4b": {
+      "text": "$$リディ$$\n「Thank you, Captain.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_5b992878fee054b5": {
+      "text": "$$リディ$$\n（Maybe that puts me in the lead\n　for Mister $c.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_95a3dd16c2c4cc3e": {
+      "text": "$$ミヒロ$$\n（Ensign $$リディ$$ looks like\n　he's thinking something he shouldn't...）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_4a14ec0c511c7f0d": {
+      "text": "$$オットー$$\n「Well done, $$カツ$$.\n　You took down their commander's unit.\n　You're the hero of this battle.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_20cf167c0ec0d4d5": {
+      "text": "$$カツ$$\n「Thank you, Captain!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_b591d812c96c6c99": {
+      "text": "$$カツ$$\n（I did it...I did it!\n　I can do it if I try!）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_e350fa099c1ab072": {
+      "text": "$$カツ$$\n（Now I should be nominated\n　for Mister $c, too!）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_fb05d8e5f1ee93e5": {
+      "text": "$$オットー$$\n「Well done, $$ハサウェイ$$.\n　You took down their commander's unit.\n　You're the hero of this battle.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_c33bd700553abf91": {
+      "text": "$$ハサウェイ$$\n「It was probably just luck.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_feee5c91826230e1": {
+      "text": "$$ギュネイ$$\n「Tch...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_bccc48e1964ad22d": {
+      "text": "$$ハサウェイ$$\n（I did it, Dad! I did it, $$クェス$$!\n　I really did it!）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_f8736aaaa216c766": {
+      "text": "$$ハサウェイ$$\n（$$クェス$$!\n　You'll think a little better of me now, right?）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_d1ec2522c87c361d": {
+      "text": "$$オットー$$\n「Well done, $$ウルズ$$ 6.\n　You took down their commander's unit.\n　You're the hero of this battle.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_3599f0a4343fd95c": {
+      "text": "$$クルツ$$\n「With my skills, there's nothing surprising\n　about it, sir.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_3bc7834a5bf3ee76": {
+      "text": "$$クルーゾー$$\n「Don't get carried away, $$ウェーバー$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_366814efdc8b5800": {
+      "text": "$$クルツ$$\n（My reputation's gone through the roof!\n　Add my good looks to that,\n　and Mister $c is mine!）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_9be1a4c10bb62515": {
+      "text": "$$クルツ$$\n（Eat your hearts out, $$ロックオン$$, $$青山$$, $$ミシェル$$!\n　Now I'm a cut above you guys!）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_94a88c90e557e16e": {
+      "text": "$$オットー$$\n「Well done, $$ウルズ$$ 1.\n　You took down their commander's unit.\n　You're the hero of this battle.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_1c208ca0cbf26f28": {
+      "text": "$$クルーゾー$$\n「I only carried out my mission, sir.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_5b7ee307a700171a": {
+      "text": "$$クルツ$$\n「Well, well. You're trying to look cool...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_8d8f065c932da30a": {
+      "text": "$$クルーゾー$$\n「Did you say something, $$ウェーバー$$?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_f5432119677514f7": {
+      "text": "$$クルツ$$\n「No, nothing!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_4e5c8e989c4a7691": {
+      "text": "$$クルツ$$\n（Just you wait, Lieutenant.\n　One day I'll find your weakness\n　and pay you back for everything.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_adec86483b13599a": {
+      "text": "$$オットー$$\n「Well done, $$キタン$$.\n　You took down their commander's unit.\n　You're the hero of this battle.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_2cf701bbcde3ec13": {
+      "text": "$$キタン$$\n「That was a piece of cake!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_c17c58fdba72005e": {
+      "text": "$$キタン$$\n（Were you watching, $$ヨーコ$$!?\n　Did you see the great $$キタン$$ in action!?）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_1fe8564d2b959317": {
+      "text": "$$ギミー$$\n（I hope this helps $$キタン$$\n　make a move on $$ヨーコ$$...）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_f527e012803f7f1c": {
+      "text": "$$オットー$$\n「Well done, $$ギミー$$.\n　You took down their commander's unit.\n　You're the hero of this battle.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_4b1247bd3ca4905d": {
+      "text": "$$ギミー$$\n「Thank you!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_00c55e25f87b71d0": {
+      "text": "$$キタン$$\n「Tch...I'll let you have this one, $$ギミー$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_338f3b27e51dcc41": {
+      "text": "$$ギミー$$\n（Hehe...Maybe I'm a little closer\n　to catching up with $$シモン$$ now...）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_d91d4bc2d52b61c4": {
+      "text": "$$オットー$$\n「Well done, $$ギュネイ・ガス$$.\n　You took down their commander's unit.\n　You're the hero of this battle.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_0c8ea89b07432421": {
+      "text": "$$ギュネイ$$\n「It's nothing for a $$ニュータイプ$$ like me.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_4dbfba00ba7744ee": {
+      "text": "$$ハサウェイ$$\n「I don't think that's what being\n　a $$ニュータイプ$$ is about...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_be100a32b731708d": {
+      "text": "$$ギュネイ$$\n（Say what you like.\n　Now $$クェス$$ is sure to appreciate me.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_702f82442fcec8a9": {
+      "text": "$$オットー$$\n「Well done, $$モロイ$$.\n　You took down their commander's unit.\n　You're the hero of this battle.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_b1e38da4e8775ffe": {
+      "text": "$$モロイ$$\n「$$モロイ$$yy!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_d2f1bf5ab2f0e41a": {
+      "text": "$$アマタ$$\n「Y-you're really fired up, $$モロイ$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_2acc8ade0cc6dfa2": {
+      "text": "$$シュレード$$\n「Though there were a few impure notes mixed in.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_3dad695c99e9e052": {
+      "text": "$$アンナロッタ$$\n「Th-they overwhelmed me with their fighting spirit!\n　What are these people!?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_66d4ae3a21caf881": {
+      "text": "$$アンナロッタ$$\n「We're retreating for today!\n　I'll never forget this humiliation!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_0c18da7b3a37825d": {
+      "text": "$$レイアム$$\n「The enemy commander's unit is retreating.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_63249745ffae61b6": {
+      "text": "$$オットー$$\n「Good...!\n　Now press the attack!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_abdb034ae8509702": {
+      "text": "$$オットー$$\n「Everyone, stay focused!\n　In the name of $$ロンド・ベル$$ and $c,\n　we'll hold this line to the last!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_3ff2e21207d1d1d3": {
+      "text": "$$レイアム$$\n（He's a bit unreliable in peacetime,\n　but at times like this,\n　he really is a ship's captain.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_e51ecf6d6aa42e75": {
+      "text": "$$柿小路$$\n「This isn't about being Mister $c!\n　Let's do this, everyone!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_47ddabb7b60131c2": {
+      "text": "$$厚井$$\n「We're ready when you are, sir!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_b025267f22788233": {
+      "text": "$$木下$$\n「Let's go all out, all out!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_ec1a06a7023bf72c": {
+      "text": "$$郁絵$$\n（Men giving it their all really are wonderful.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_8805f96e52aaa462": {
+      "text": "$$ケンジ$$\n「If $$タケル$$ isn't here,\n　we'll handle this ourselves!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_124591cb154fae64": {
+      "text": "$$ナオト$$\n「You can count on us, Captain!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_7bdb6fecc8b3bde8": {
+      "text": "$$アキラ$$\n「We're members of the $$クラッシャー隊$$, too!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_4bf9b05b5f948170": {
+      "text": "$$ミカ$$\n「Everyone...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_eaa52d152f444bfd": {
+      "text": "$$ロゼ$$\n「Hehe...They're so dependable.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_b4bc9e9435b58e6f": {
+      "text": "$$シャッコ$$\n「I don't understand this\n　Mister $c business, but...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_a9227573166977a9": {
+      "text": "$$シャッコ$$\n「I'll just fight my own battle.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_b0600ab9a9e8559d": {
+      "text": "$$リディ$$\n「I joined the military\n　to make my own way as a pilot!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_7cbc63dad295f862": {
+      "text": "$$リディ$$\n「I'll show you my resolve!\n　One day, I'll be $$ロンド・ベル$$'s ace!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_07f53c816e0a51f5": {
+      "text": "$$カツ$$\n「I couldn't pull $$サラ$$ away from $$シロッコ$$\n　because I wasn't strong enough!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_2d09c6f6a2d990ea": {
+      "text": "$$カツ$$\n「I'll get stronger!\n　I'll never have to regret that again!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_3c5fcfc484a51913": {
+      "text": "$$ハサウェイ$$\n「I don't care about Mister $c!\n　But I want $$クェス$$ to recognize me!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_0476ffd10c764b0e": {
+      "text": "$$ハサウェイ$$\n「I'll get stronger!\n　Stronger than $$ギュネイ$$ or $$シャア$$!!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_48c6c1ecfea6fe4a": {
+      "text": "$$クルツ$$\n「Heh...A sniper trying to stand out\n　really is pretty strange...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_2b3479c4cf0680f4": {
+      "text": "$$クルツ$$\n「But when it counts, I finish it in one shot!\n　That's how I fight!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_e370696b8936b08c": {
+      "text": "$$クルーゾー$$\n「The whole unit seems\n　full of impure thoughts...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_9d7b02c5e728b7aa": {
+      "text": "$$クルーゾー$$\n「...Well, never mind.\n　Desire is proof that we're alive!\n　Everyone, make sure you survive!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_9af213fc64e0afec": {
+      "text": "$$キタン$$\n「Outta my way! $$キタン$$, $$大グレン団$$'s\n　assault commander, is coming through!\n　This is gonna hurt!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_d7f1c506e78e55ff": {
+      "text": "$$キタン$$\n「If they break through us,\n　everyone left at the base will be in danger!\n　We can't afford to lose!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_0c705091f748360e": {
+      "text": "$$ギミー$$\n「Once the fighting starts,\n　there's no time to worry about Mister $c!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_9eb8599304125b2f": {
+      "text": "$$ギミー$$\n「I won't lose!\n　If I let them through, they'll get $$ダリー$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_a072aa25e5f521e0": {
+      "text": "$$ギュネイ$$\n「Watch me, $c! $$クェス$$!\n　This is my chance to show you my strength!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_24e1a808a1609a1a": {
+      "text": "$$ギュネイ$$\n「With $$アムロ・レイ$$ and $$カミーユ$$ absent,\n　I, $$ギュネイ・ガス$$, will crush the enemy!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_53128ce8f154fd06": {
+      "text": "$$モロイ$$\n「$$アマタ$$, $$シュレード$$!\n　Lend me your strength!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_03b5db9ce98fb8d6": {
+      "text": "$$アマタ$$\n「Y-yeah!\n　You got it, $$モロイ$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_3915fb4102f1c1dd": {
+      "text": "$$シュレード$$\n「A trio of men...\n　And the one conducting is a man of passion...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_817b2773b4ed563e": {
+      "text": "$$モロイ$$\n「$$モロイ$$yy!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0318_04:r_1cc233cbc8c80af7": {
+      "text": "$n\n「Ah!」",
+      "status": "translated"
+    }
+  }
+}

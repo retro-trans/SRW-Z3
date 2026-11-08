@@ -1,0 +1,490 @@
+{
+  "schema": 1,
+  "language": "en",
+  "messages": {
+    "dlc_jigoku0309_04:r_caaab7bad760e16d": {
+      "text": "$$アムロ$$\n「Here I come, $$ハサウェイ$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_99b162aa6aa286a2": {
+      "text": "$$ハサウェイ$$\n「Y-yes!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_58fb02434a1c40b2": {
+      "text": "$$ハサウェイ$$\n「Whoa!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_1c0f94acd5a8a143": {
+      "text": "$$アムロ$$\n「Don't let your opponent get in close!\n　You're not ready for close combat yet!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_1263541f4071624e": {
+      "text": "$$ハサウェイ$$\n「Y-yes!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_3bc300bbdc277d82": {
+      "text": "$$アムロ$$\n「Next! $$カツ$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_38762a09460d8b6b": {
+      "text": "$$カツ$$\n「I'm ready!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_7ab28e70b4d4f641": {
+      "text": "$$カツ$$\n「I dodged it!?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_b05f6a6e8f3d9b24": {
+      "text": "$$アムロ$$\n「Too careless!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_ec335e69f984b8b3": {
+      "text": "$$カツ$$\n「Ugh!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_0abcaf0c31978670": {
+      "text": "$$アムロ$$\n「Stay alert, $$カツ$$!\n　You have a bad habit of getting carried away\n　on the battlefield!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_1d6bc48b7f246730": {
+      "text": "$$カツ$$\n「Y-yes!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_1af20fccc3c53cfc": {
+      "text": "$$リディ$$\n（What's gotten into Captain $$アムロ$$...?\n　Training with actual machines,\n　instead of a simulator...）",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_f951916061232dcd": {
+      "text": "$$アムロ$$\n「Ensign $$リディ$$!\n　Focus!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_4d863c3fb88a4c39": {
+      "text": "$$リディ$$\n「Whoa!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_44f4742c3dcce39a": {
+      "text": "$$アムロ$$\n「Don't panic!\n　Make full use of the $$デルタプラス$$'s agility!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_9e701cdeb3842c21": {
+      "text": "$$リディ$$\n「Guh!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_6fd81f4abebe60c5": {
+      "text": "$$アムロ$$\n「Don't go soft because this is training!\n　If you can't control your own mind,\n　you'll lose yourself on the battlefield!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_da2132b5038ec737": {
+      "text": "$$リディ$$\n「R-roger...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_495d61d3ec7e16f2": {
+      "text": "$$アムロ$$\n「$$バナージ$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_5cd353758cfe474d": {
+      "text": "$$バナージ$$\n「Y-yes!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_a653c8dec4c0f06f": {
+      "text": "$$アムロ$$\n「Show me you can activate $$ＮＴ－Ｄ$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_86d493e37a9799a7": {
+      "text": "$$バナージ$$\n「I can't just...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_09d0fcc600cdd3df": {
+      "text": "$$アムロ$$\n「You can't...?\n　Then I'll activate it for you.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_182faded068c15ed": {
+      "text": "$$バナージ$$\n「You mean...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_9c206d19bfda4bd5": {
+      "text": "$$アムロ$$\n「If I send out hostility through my $$サイコ・ウェーブ$$s,\n　$$ＮＴ－Ｄ$$ should activate to kill me.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_6e558bc69acf5bf3": {
+      "text": "$$バナージ$$\n「But if you do that, you'll...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_d60d0818e965232f": {
+      "text": "$$アムロ$$\n「Then show me you can control it...!\n　You won't survive the battles ahead\n　if you let the system swallow you up!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_5b23687574286204": {
+      "text": "$$バナージ$$\n「Ngh!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_6fd86c96891ea942": {
+      "text": "$$リディ$$\n「Wait, Captain!\n　What is this training supposed to accomplish!?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_43e4e548c0b28376": {
+      "text": "$$アムロ$$\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_d80a9688790ed583": {
+      "text": "$$リディ$$\n「I know we don't measure up in your eyes,\n　Captain. But if we keep training like this,\n　someone could get hurt!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_708bea61e3c43ada": {
+      "text": "$$アムロ$$\n「That's still better than dying.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_7b6f159eeaf4de0f": {
+      "text": "$$カツ$$\n「We could... die...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_0827963cfd706e8d": {
+      "text": "$$アムロ$$\n「That's right. Unless you overcome\n　the fear of death inside you,\n　you'll eventually die on the battlefield.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_ff6f8bdca2dd2bc9": {
+      "text": "$$ハサウェイ$$\n「That's...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_3f4035fd9db81258": {
+      "text": "$$アムロ$$\n「If you can't accept that, leave the ship.\n　Unless you want to leave someone grieving.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_567b361a454c4b73": {
+      "text": "$$ハサウェイ$$\n「...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_d22851aaafbbf8fc": {
+      "text": "$$アムロ$$\n「If you die, $$ハサ$$, $$ブライト$$ and $$ミライ$$ will grieve.\n　The same goes for you, $$カツ$$,\n　Ensign $$リディ$$, and $$バナージ$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_352534f64413d954": {
+      "text": "$$アムロ$$\n「You've all seen how someone's death\n　leaves other people grieving.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_79f2664edb1af798": {
+      "text": "$$バナージ$$\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_a62c4e7f3c09f7ed": {
+      "text": "$$リディ$$\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_1c5aa0d15ae24846": {
+      "text": "$$アムロ$$\n「That's the battlefield.\n　That's where we're standing.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_53bb64ee17750ee2": {
+      "text": "$$バナージ$$\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_7a7add80fde475ba": {
+      "text": "$$アムロ$$\n「Do you have something to say, $$バナージ$$?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_b2befefdbed1393d": {
+      "text": "$$バナージ$$\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_2103f6df2ea2e447": {
+      "text": "$$アムロ$$\n「We'll talk later...!\n　I sense hostility approaching!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_a12e3e130d896ff7": {
+      "text": "$$リディ$$\n「$$ネオ・ジオン$$!?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_b6f7b219eb4bd64b": {
+      "text": "$$カツ$$\n「But most of their mobile suits look obsolete!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_91bf33c27ad39f0a": {
+      "text": "$$アムロ$$\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_ee220318b96ab538": {
+      "text": "$$バナージ$$\n「Captain $$アムロ$$...?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_ce1b55e526b6277a": {
+      "text": "$$アムロ$$\n「Be careful.\n　These aren't ordinary soldiers.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_c304df6888eb78f7": {
+      "text": "$$バナージ$$\n「Huh...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_c26958634526e597": {
+      "text": "$$アムロ$$\n「Can't you feel it, $$バナージ$$?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_cdb750c9d380881a": {
+      "text": "$$バナージ$$\n「This overwhelming pressure...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_95fda74613c97b39": {
+      "text": "$$アムロ$$\n「That's right...\n　That's their will... Their obsession.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_1956994937f8171e": {
+      "text": "$$ハサウェイ$$\n「What's with those $$ドム$$s!?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_48f49f6728c15612": {
+      "text": "$$カツ$$\n「Those guys...!\n　Are they trying to make a suicide attack!?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_0ebc5a6f1e0f81bf": {
+      "text": "$$レズン$$\n「That's right! They've been nursing\n　their hatred of the Federation\n　ever since the $$一年戦争$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_f02c37d91387d0ad": {
+      "text": "$$レズン$$\n「When I told them $$アムロ・レイ$$ was with\n　$c, their spirits shot right up!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_6bbd5a3c5afb87e0": {
+      "text": "$$アムロ$$\n「So for them, that war still isn't over...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_9796b3efa401a303": {
+      "text": "$$バナージ$$\n「Even so...!\n　How can they throw their lives away for revenge!?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_643b6eebfc0186b3": {
+      "text": "$$レズン$$\n「Spare me your pretty words!\n　This is war!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_291280e5f7eb9d70": {
+      "text": "$$バナージ$$\n「But... Even so...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_32eb462c1b4999cb": {
+      "text": "$$バナージ$$\n「I'm not here to wage war!!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_1f4337d6d393fc37": {
+      "text": "$$リディ$$\n「$$バナージ$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_4740e748fae085ee": {
+      "text": "$$バナージ$$\n「What good will throwing your lives away do!?\n　Once you're dead, it's all over!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_b76524cd840e1d37": {
+      "text": "$$バナージ$$\n「You're abandoning the people you'll leave behind\n　and every possibility the future holds!\n　That's...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_730ffe18400abfc2": {
+      "text": "$$カツ$$\n「He's right...!\n　He's right...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_ffe0fca26da5cd38": {
+      "text": "$$ハサウェイ$$\n「If I die, it's all over!\n　I won't be able to bring $$クェス$$ back!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_bfb27f9eb2f7073e": {
+      "text": "$$アムロ$$\n（$$バナージ$$'s will to live is spreading\n　through the $$ユニコーン$$.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_859dfa27bcaafe30": {
+      "text": "$$アムロ$$\n（With their keen sensitivity, $$カツ$$ and\n　$$ハサウェイ$$ can feel it and draw strength\n　from it. And...）",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_71ebf05996a4b0fd": {
+      "text": "$$リディ$$\n「Wh-what...? I don't understand it,\n　but I can feel strength welling up inside me...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_6214c11b1bca811e": {
+      "text": "$$アムロ$$\n（So he is one, too...）",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_8eaf6f3098ffed12": {
+      "text": "$$バナージ$$\n「Captain $$アムロ$$!\n　I'm going to stop those people!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_cf507214fe955d75": {
+      "text": "$$アムロ$$\n「Can you do it?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_2113dcbabdfc758a": {
+      "text": "$$バナージ$$\n「I don't want to die, either.\n　And I don't want to watch anyone else\n　die right in front of me...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_4b0e43ba6a5f2f5b": {
+      "text": "$$アムロ$$\n「You and the $$ユニコーン$$ can do it now.\n　Let's settle this before $$デストロイモード$$ runs out.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_6a74519e1fc29c4b": {
+      "text": "$$バナージ$$\n「Yes!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_5b992878fee054b5": {
+      "text": "$$アムロ$$\n「Is it over?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_95a3dd16c2c4cc3e": {
+      "text": "$$バナージ$$\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_4a14ec0c511c7f0d": {
+      "text": "$$アムロ$$\n「It's back in $$ユニコーンモード$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_20cf167c0ec0d4d5": {
+      "text": "$$バナージ$$\n「Captain $$アムロ$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_b591d812c96c6c99": {
+      "text": "$$アムロ$$\n「Don't forget, $$バナージ$$.\n　Whether the $$ユニコーン$$ becomes a killing machine\n　is up to you.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_e350fa099c1ab072": {
+      "text": "$$アムロ$$\n「And if you don't want anyone to die\n　in front of you, get stronger.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_fb05d8e5f1ee93e5": {
+      "text": "$$バナージ$$\n「Was it the same for you, Captain?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_c33bd700553abf91": {
+      "text": "$$アムロ$$\n「...I'm only here today because so many people\n　gave their lives to save mine.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_feee5c91826230e1": {
+      "text": "$$アムロ$$\n「$$リュウ$$, $$マチルダ$$, Captain $$ウッディ$$,\n　$$スレッガー$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_bccc48e1964ad22d": {
+      "text": "$$アムロ$$\n「I still think of them sometimes.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_f8736aaaa216c766": {
+      "text": "$$バナージ$$\n「Captain...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_d1ec2522c87c361d": {
+      "text": "$$アムロ$$\n「But I'm sorry...\n　I may not be ready to give my own life\n　to shield you yet.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_3599f0a4343fd95c": {
+      "text": "$$カツ$$\n「Because you still have to settle things\n　with $$シャア$$?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_3bc7834a5bf3ee76": {
+      "text": "$$アムロ$$\n「Yeah...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_366814efdc8b5800": {
+      "text": "$$ハサウェイ$$\n「It's all right, $$アムロ$$!\n　We'll prove we can protect our own lives!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_9be1a4c10bb62515": {
+      "text": "$$リディ$$\n「A soldier's duty is to keep civilians safe.\n　We can't do that if we get ourselves killed.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_94a88c90e557e16e": {
+      "text": "$$アムロ$$\n「I'm relieved to hear that.\n　I'll be counting on you.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_1c208ca0cbf26f28": {
+      "text": "$$バナージ$$\n「Yes, sir...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_5b7ee307a700171a": {
+      "text": "$$レズン$$\n「Tch...!\n　Looks like they've got more guts\n　than we gave them credit for!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_8d8f065c932da30a": {
+      "text": "$$レズン$$\n「So obsession alone won't beat them!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_f5432119677514f7": {
+      "text": "$$アムロ$$\n「Hurry, $$バナージ$$!\n　Your body will hit its limit in one minute!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_4e5c8e989c4a7691": {
+      "text": "$$バナージ$$\n「I know!\n　I'll find a way in that one minute!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_adec86483b13599a": {
+      "text": "$$アムロ$$\n「Time's up!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_2cf701bbcde3ec13": {
+      "text": "$$バナージ$$\n「Ugh...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_c17c58fdba72005e": {
+      "text": "$$リディ$$\n「Hang in there, $$バナージ$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_1fe8564d2b959317": {
+      "text": "$$アムロ$$\n「Activating $$ＮＴ－Ｄ$$ in an unstable mental state\n　is taking its toll!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_f527e012803f7f1c": {
+      "text": "$$ハサウェイ$$\n「Oh, no...!\n　At this rate, $$バナージ$$ will...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_4b1247bd3ca4905d": {
+      "text": "$$カツ$$\n「He'll be a sitting duck!!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_00c55e25f87b71d0": {
+      "text": "$$リディ$$\n「$$バナージ$$!!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_338f3b27e51dcc41": {
+      "text": "$$アムロ$$\n（As I thought, they're all tense.\n　Those emotional wounds still haven't healed...）",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_d91d4bc2d52b61c4": {
+      "text": "$$アムロ$$\n（It's dangerous for them to face those $$ドム$$s\n　in this state, but...）",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_0c8ea89b07432421": {
+      "text": "$$アムロ$$\n（Now they've rediscovered what it truly means\n　to live, I don't need to worry anymore.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_4dbfba00ba7744ee": {
+      "text": "$$アムロ$$\n（Then I'll fight my own battle, too...!）",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_be100a32b731708d": {
+      "text": "$$リディ$$\n（That feeling earlier...\n　What was it...?）",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_702f82442fcec8a9": {
+      "text": "$$リディ$$\n「Focus on the enemy in front of you, $$リディ$$...!\n　Your job is to defeat $$ジオン$$\n　and bring peace to Earth!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_b1e38da4e8775ffe": {
+      "text": "$$バナージ$$\n「Once you're dead, it's all over...!\n　Your future, your possibilities, everything!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_d2f1bf5ab2f0e41a": {
+      "text": "$$バナージ$$\n「I have to live...! To do what I can\n　with this $$ユニコーン$$! That's the wish\n　I was entrusted with by the one who died!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_2acc8ade0cc6dfa2": {
+      "text": "$$カツ$$\n（$$サラ$$...\n　I can't join you yet...）",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_3dad695c99e9e052": {
+      "text": "$$カツ$$\n「I still have things to do!\n　I don't know what they are yet,\n　but I'll find them!",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_66d4ae3a21caf881": {
+      "text": "$$ハサウェイ$$\n「I won't die...!\n　There's no way I'll die!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_0c18da7b3a37825d": {
+      "text": "$$ハサウェイ$$\n「$$クェス$$!\n　I won't die until I bring you back!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0309_04:r_63249745ffae61b6": {
+      "text": "$n\n「Ah!」",
+      "status": "translated"
+    }
+  }
+}

@@ -1,0 +1,886 @@
+{
+  "schema": 1,
+  "language": "en",
+  "messages": {
+    "dlc_jigoku0315_03:r_caaab7bad760e16d": {
+      "text": "Office",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_99b162aa6aa286a2": {
+      "text": "Office",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_58fb02434a1c40b2": {
+      "text": "Office",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_1c0f94acd5a8a143": {
+      "text": "　\n　\n　　～ $$メリダ島$$: $$ミスリル$$ W. Pacific Sqn HQ Office ～",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_1263541f4071624e": {
+      "text": "$$テッサ$$\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_3bc300bbdc277d82": {
+      "text": "$$マオ$$\n「Hey, $$テッサ$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_38762a09460d8b6b": {
+      "text": "$$テッサ$$\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_7ab28e70b4d4f641": {
+      "text": "$$マオ$$\n「Hey, I'm talking to you...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_b05f6a6e8f3d9b24": {
+      "text": "$$テッサ$$\n「...$$メリッサ$$. Yes, I agreed to have dinner with you,\n　and I gave you permission to come in here\n　so we could meet up.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_ec335e69f984b8b3": {
+      "text": "$$テッサ$$\n「But I never gave you permission to drink or smoke!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_0abcaf0c31978670": {
+      "text": "$$マオ$$\n「Don't be so uptight.\n　I'm off duty already.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_1d6bc48b7f246730": {
+      "text": "$$テッサ$$\n「...Empty beer cans rolling around on the floor,\n　and cigarette butts inside them...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_1af20fccc3c53cfc": {
+      "text": "$$テッサ$$\n「What do you think that gossipy cleaning lady\n　will think if she sees this?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_f951916061232dcd": {
+      "text": "$$マオ$$\n「Colonel $$テスタロッサ$$ must be under so much stress.\n　Poor thing, and she's still so young...\n　Something like that?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_4d863c3fb88a4c39": {
+      "text": "$$テッサ$$\n「I won't stand for everyone thinking\n　I guzzle booze and smoke cigarettes\n　like some cheap bar hostess!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_44f4742c3dcce39a": {
+      "text": "$$テッサ$$\n「Besides, I'm still underage!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_9e701cdeb3842c21": {
+      "text": "$$マオ$$\n「Is that 'cheap bar hostess' supposed to be me?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_6fd81f4abebe60c5": {
+      "text": "$$テッサ$$\n「Who else could I possibly mean?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_da2132b5038ec737": {
+      "text": "$$マオ$$\n「Well, aren't you sweet. So to Her Highness\n　Miss $$テスタロッサ$$, any woman who drinks and smokes\n　is a slut?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_495d61d3ec7e16f2": {
+      "text": "$$テッサ$$\n「Could you stop talking like that?\n　You sound like a gangster in a B movie!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_5cd353758cfe474d": {
+      "text": "$$マオ$$\n「What are you talking about?\n　You're practically a gang boss yourself.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_a653c8dec4c0f06f": {
+      "text": "$$テッサ$$\n「How insulting!\n　I work hard every day to keep people\n　from saying that about $$ミスリル$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_86d493e37a9799a7": {
+      "text": "$$テッサ$$\n「And yet a lowly grunt like you acts this way...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_09d0fcc600cdd3df": {
+      "text": "$$マオ$$\n「A grunt...!\n　A grunt?!\n　How dare you talk down to me like that!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_182faded068c15ed": {
+      "text": "$$テッサ$$\n「That irresponsible attitude makes you a grunt!\n　Show some sense of responsibility!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_9c206d19bfda4bd5": {
+      "text": "$$マオ$$\n「Oh, listen to you!\n　You just hide down at the bottom of the ocean,\n　sitting pretty and barking orders!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_6e558bc69acf5bf3": {
+      "text": "$$テッサ$$\n「What a terrible insult!\n　You don't even know what my job involves!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_d60d0818e965232f": {
+      "text": "$$テッサ$$\n「Of course you don't!\n　An ex-Marine with muscle for brains like you\n　couldn't possibly imagine my responsibilities!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_5b23687574286204": {
+      "text": "$$マオ$$\n「Shut up!\n　Then try putting your body on the line\n　and facing the bullets for once!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_6fd86c96891ea942": {
+      "text": "$$マオ$$\n「Well... That's too much to ask of someone\n　who can't even pilot an $$ＡＳ$$ properly.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_43e4e548c0b28376": {
+      "text": "$$テッサ$$\n「Oh, yes I caaan!\n　I simply choose not to!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_d80a9688790ed583": {
+      "text": "$$マオ$$\n「Ohhh, is that so?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_708bea61e3c43ada": {
+      "text": "$$テッサ$$\n「Yes! Far, far better than a brute like you,\n　who fights on instinct alone and can't even\n　make full use of the $$Ｍ９$$'s capabilities!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_7b6f159eeaf4de0f": {
+      "text": "$$マオ$$\n「You little brat...!\n　Then prove it!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_0827963cfd706e8d": {
+      "text": "$$テッサ$$\n「Huh...?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_ff6f8bdca2dd2bc9": {
+      "text": "$$マオ$$\n「If you're so sure, let's settle it in our $$ＡＳ$$es.\n　If I lose, I'll run a lap around the base\n　stark naked!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_3f4035fd9db81258": {
+      "text": "$$テッサ$$\n「N-Nak... Naked?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_567b361a454c4b73": {
+      "text": "$$マオ$$\n「Well... In your case,\n　I could let you keep your underwear on.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_d22851aaafbbf8fc": {
+      "text": "$$テッサ$$\n「Fine! You're on!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_352534f64413d954": {
+      "text": "$$マオ$$\n「!?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_79f2664edb1af798": {
+      "text": "$$テッサ$$\n「Let's have our $$ＡＳ$$ match, then.\n　I'll be the one\n　to teach you some humility!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_a62c4e7f3c09f7ed": {
+      "text": "$$テッサ$$\n「If I lose, I'll run around naked\n　or do whatever you want!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_1c5aa0d15ae24846": {
+      "text": "$$マオ$$\n「You said it.\n　No taking it back now.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_53bb64ee17750ee2": {
+      "text": "$$マオ$$\n「Then I'll go round up an audience.\n　I'll leave the rules of the match to you.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_7a7add80fde475ba": {
+      "text": "$$テッサ$$\n「Ugh... Uuuu...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_b2befefdbed1393d": {
+      "text": "$$テッサ$$\n「$$メリッサ$$...!\n　I hate you sooo much!!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_2103f6df2ea2e447": {
+      "text": "$$メリダ島$$ Bar",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_a12e3e130d896ff7": {
+      "text": "$$メリダ島$$ Bar",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_b6f7b219eb4bd64b": {
+      "text": "$$メリダ島$$ Bar",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_91bf33c27ad39f0a": {
+      "text": "　\n　\n　　～ $$ダーザ$$ Pub ～",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_ee220318b96ab538": {
+      "text": "$$アンディ$$\n「Did you hear, $$朔哉$$?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_ce1b55e526b6277a": {
+      "text": "$$朔哉$$\n「About Captain $$テスタロッサ$$\n　and $$マオ$$'s $$ＡＳ$$ showdown?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_c304df6888eb78f7": {
+      "text": "$$桂$$\n「Who knew a supply stop on $$メリダ島$$\n　would have such a wonderful event in store?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_c26958634526e597": {
+      "text": "$$青山$$\n「Who are you rooting for, $$シンジ$$?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_cdb750c9d380881a": {
+      "text": "$$シンジ$$\n「Huh... Me...?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_95fda74613c97b39": {
+      "text": "$$シンジ$$\n「$$マオ$$, I guess.\n　She helps me with my training, after all...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_1956994937f8171e": {
+      "text": "$$桂$$\n「I see.\n　So $$シンジ$$ wants to see Captain $$テスタロッサ$$ naked.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_48f49f6728c15612": {
+      "text": "$$シンジ$$\n「H-How did you get that from what I said?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_0ebc5a6f1e0f81bf": {
+      "text": "$$アンディ$$\n「Huh... You haven't heard?\n　The loser has to run around the base naked.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_f02c37d91387d0ad": {
+      "text": "$$シンジ$$\n「Whaaat!!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_6bbd5a3c5afb87e0": {
+      "text": "$$アマタ$$\n「J-Just imagining it...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_9796b3efa401a303": {
+      "text": "$$アマタ$$\n「Wa, waaaaaah!!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_643b6eebfc0186b3": {
+      "text": "$$ミコノ$$\n「A-$$アマタ$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_291280e5f7eb9d70": {
+      "text": "$$アスカ$$\n「That's disgusting...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_32eb462c1b4999cb": {
+      "text": "$$カミーユ$$\n「Still, it'll be an interesting match...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_1f4337d6d393fc37": {
+      "text": "$n\n「Yeah」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_4740e748fae085ee": {
+      "text": "$$ファ$$\n「$$カミーユ$$...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_b76524cd840e1d37": {
+      "text": "$$カレン$$\n「You guys too?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_730ffe18400abfc2": {
+      "text": "$$スザク$$\n「Well, I'm interested too.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_ffe0fca26da5cd38": {
+      "text": "$$カレン$$\n「$$スザク$$!\n　Youuuu!!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_bfb27f9eb2f7073e": {
+      "text": "$$ゼロ$$\n「Calm down, $$カレン$$.\n　Our interest is purely in the match's outcome.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_859dfa27bcaafe30": {
+      "text": "$$カレン$$\n「Huh... Isn't it obvious $$マオ$$ is going to win?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_71ebf05996a4b0fd": {
+      "text": "$$ゼロ$$\n「Ordinarily, yes. But Colonel $$テスタロッサ$$ herself\n　accepted the challenge. I can't imagine\n　she did so without a chance of victory.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_6214c11b1bca811e": {
+      "text": "$$カレン$$\n「Then...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_8eaf6f3098ffed12": {
+      "text": "$$ゼロ$$\n「Precisely. We should assume\n　she has a strategy that guarantees victory.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_cf507214fe955d75": {
+      "text": "$n\n「Captain $$テスタロッサ$$ has $$宗介$$ on her side.\n　I'm sure she'll show us some surprising tactics.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_2113dcbabdfc758a": {
+      "text": "$$ゼロ$$\n「Will strategy triumph, or piloting skill...?\n　Either way, it's endlessly fascinating.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_4b0e43ba6a5f2f5b": {
+      "text": "$$Ｃ．Ｃ．$$\n「...You say all the right things,\n　but I bet there's a lecherous grin\n　under that mask.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_6a74519e1fc29c4b": {
+      "text": "$$ゼロ$$\n「Y-You keep quiet!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_5b992878fee054b5": {
+      "text": "$$Ｃ．Ｃ．$$\n「Well... For you men,\n　it's a rewarding event no matter who wins.\n　Enjoy yourselves.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_95a3dd16c2c4cc3e": {
+      "text": "$$クルツ$$\n「...Are you sure about this, boss?\n　Everyone's way more excited than I expected.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_4a14ec0c511c7f0d": {
+      "text": "$$マオ$$\n「We've had one tough battle after another lately.\n　I'm glad this is giving everyone\n　a chance to blow off some steam.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_20cf167c0ec0d4d5": {
+      "text": "$$クルツ$$\n「That's not what I mean.\n　You know that, don't you, boss?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_b591d812c96c6c99": {
+      "text": "$$マオ$$\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_e350fa099c1ab072": {
+      "text": "$$クルツ$$\n「$$テッサ$$'s spent her whole life\n　having to prove she can do something\n　every time someone says she can't.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_fb05d8e5f1ee93e5": {
+      "text": "$$クルツ$$\n「And you told her she couldn't pilot an $$ＡＳ$$...!\n　That's the one thing you never say to her!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_c33bd700553abf91": {
+      "text": "$$マオ$$\n「I know that!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_feee5c91826230e1": {
+      "text": "$$クルツ$$\n「Oh...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_bccc48e1964ad22d": {
+      "text": "$$マオ$$\n「I know her favorite snacks! The bugs she hates!\n　Her bra size, too!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_f8736aaaa216c766": {
+      "text": "$$マオ$$\n「And I've always hated how she gets\n　so stubborn about proving herself,\n　even when there's no need!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_d1ec2522c87c361d": {
+      "text": "$$クルツ$$\n「You have?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_3599f0a4343fd95c": {
+      "text": "$$マオ$$\n「Yes!\n　Acting like she's some tragic heroine!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_3bc7834a5bf3ee76": {
+      "text": "$$マオ$$\n「She's convinced she can change the world.\n　That's the trouble with kids...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_366814efdc8b5800": {
+      "text": "$$クルツ$$\n「What were you like at her age, boss?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_9be1a4c10bb62515": {
+      "text": "$$マオ$$\n「Hmm... Well, probably...\n　A whole lot dumber than her...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_94a88c90e557e16e": {
+      "text": "$$クルツ$$\n「Heh heh heh heh...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_1c208ca0cbf26f28": {
+      "text": "$$マオ$$\n「What?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_5b7ee307a700171a": {
+      "text": "$$クルツ$$\n「So that's what's really bothering you?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_8d8f065c932da30a": {
+      "text": "$$マオ$$\n「...Yeah... Maybe it is.\n　I... feel inferior to her.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_f5432119677514f7": {
+      "text": "$$クルツ$$\n「...I'm on your side, boss.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_4e5c8e989c4a7691": {
+      "text": "$$マオ$$\n「Huh...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_adec86483b13599a": {
+      "text": "$$クルツ$$\n「$$テッサ$$ has $$宗介$$ with her.\n　Perfect... Let's make it a tag-team match.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_2cf701bbcde3ec13": {
+      "text": "$$マオ$$\n「If we lose, you're running around the base naked too.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_c17c58fdba72005e": {
+      "text": "$$クルツ$$\n「What are you talking about?\n　I'm teaming up with you\n　so I can see $$テッサ$$ naked.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_1fe8564d2b959317": {
+      "text": "$$マオ$$\n「Roger that.\n　But even if I win, as for her...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_f527e012803f7f1c": {
+      "text": "$$クルツ$$\n「Stop!\n　I don't want to hear that right now.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_4b1247bd3ca4905d": {
+      "text": "$$クルツ$$\n「This is a good chance. Let's make her cry uncle\n　and teach her to take life a little easier,\n　whether she likes it or not.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_00c55e25f87b71d0": {
+      "text": "$$マオ$$\n「$$クルツ$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_338f3b27e51dcc41": {
+      "text": "$$クルツ$$\n「Whoa!\n　You don't have to tell me\n　you've fallen for me all over again.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_d91d4bc2d52b61c4": {
+      "text": "$$マオ$$\n「...Do you think anyone says 'uncle' these days?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_0c8ea89b07432421": {
+      "text": "$$クルツ$$\n「Huh? That's what you meant?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_4dbfba00ba7744ee": {
+      "text": "Beach",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_be100a32b731708d": {
+      "text": "Beach",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_702f82442fcec8a9": {
+      "text": "Beach",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_b1e38da4e8775ffe": {
+      "text": "$$宗介$$\n「Colonel!!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_d2f1bf5ab2f0e41a": {
+      "text": "$$テッサ$$\n「P-Piloting an $$ＡＳ$$ is harder than I imagined...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_2acc8ade0cc6dfa2": {
+      "text": "$$宗介$$\n「Y-Yes... Well...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_3dad695c99e9e052": {
+      "text": "$$テッサ$$\n「I'm sorry, Coach.\n　I've caused you so much trouble.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_66d4ae3a21caf881": {
+      "text": "$$宗介$$\n「Well... Colonel...\n　Being called 'Coach' is somewhat...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_0c18da7b3a37825d": {
+      "text": "$$テッサ$$\n「But you are my coach.\n　...If you don't like it,\n　I can call you Mr. $$サガラ$$ instead...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_63249745ffae61b6": {
+      "text": "$$宗介$$\n「I would appreciate that...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_abdb034ae8509702": {
+      "text": "$$テッサ$$\n「Yes, Coach!\n　...I mean, Mr. $$サガラ$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_3ff2e21207d1d1d3": {
+      "text": "$$宗介$$\n「...$$マオ$$ just proposed\n　making this a tag-team match.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_e51ecf6d6aa42e75": {
+      "text": "$$テッサ$$\n「A tag-team match?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_47ddabb7b60131c2": {
+      "text": "$$宗介$$\n「Her partner will be $$クルツ$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_b025267f22788233": {
+      "text": "$$テッサ$$\n「Mr. $$サガラ$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_ec1a06a7023bf72c": {
+      "text": "$$宗介$$\n「I understand.\n　I will serve as your partner, Colonel.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_8805f96e52aaa462": {
+      "text": "$$テッサ$$\n「Yes!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_124591cb154fae64": {
+      "text": "$$宗介$$\n「So, during the match, please do not overexert yourself.\n　If you could concentrate\n　on commanding from the rear...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_7bdb6fecc8b3bde8": {
+      "text": "$$テッサ$$\n「...You think I have no chance\n　of beating $$メリッサ$$ too, don't you, Mr. $$サガラ$$?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_4bf9b05b5f948170": {
+      "text": "$$宗介$$\n「T-that's...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_eaa52d152f444bfd": {
+      "text": "$$テッサ$$\n「It's all right. You don't have to pretend.\n　...But I have to do this.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_b4bc9e9435b58e6f": {
+      "text": "$$テッサ$$\n「If I try and fail, I'll give up.\n　But I want to surprise $$メリッサ$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_a9227573166977a9": {
+      "text": "$$宗介$$\n「Surprise her...?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_b0600ab9a9e8559d": {
+      "text": "$$テッサ$$\n「Yes. If I can do that,\n　running around the base naked\n　is a small price to pay.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_7cbc63dad295f862": {
+      "text": "$$宗介$$\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_07f53c816e0a51f5": {
+      "text": "$$テッサ$$\n「Let me be clear: I don't rely on willpower alone.\n　I do have a way to win.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_2d09c6f6a2d990ea": {
+      "text": "$$宗介$$\n「Huh...?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_3c5fcfc484a51913": {
+      "text": "$$テッサ$$\n「But it's meaningless\n　if I can't manage the basics of piloting an $$ＡＳ$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_0476ffd10c764b0e": {
+      "text": "$$テッサ$$\n「Mr. $$サガラ$$... Please coach me.\n　I... won't give up.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_48c6c1ecfea6fe4a": {
+      "text": "$$宗介$$\n「Understood, Colonel.\n　I will see this through with you to the end.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_2b3479c4cf0680f4": {
+      "text": "$$テッサ$$\n「I'm counting on you, Mr. $$サガラ$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_e370696b8936b08c": {
+      "text": "Office",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_9d7b02c5e728b7aa": {
+      "text": "Office",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_9af213fc64e0afec": {
+      "text": "Office",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_d7f1c506e78e55ff": {
+      "text": "　\n　\n　　～ $$メリダ島$$: $$ミスリル$$ W. Pacific Sqn HQ Office ～",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_0c705091f748360e": {
+      "text": "$$ブライト$$\n「What on earth are you doing, Captain $$テスタロッサ$$?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_9eb8599304125b2f": {
+      "text": "$$テッサ$$\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_a072aa25e5f521e0": {
+      "text": "$$ブライト$$\n「At a critical time like this,\n　you should be keeping your people in line,\n　not leading them in such foolishness...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_24e1a808a1609a1a": {
+      "text": "$$テッサ$$\n「I'm very sorry...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_53128ce8f154fd06": {
+      "text": "$$ブライト$$\n「And that indecent promise\n　to run around the base naked...\n　What were you going to do if you lost?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_03b5db9ce98fb8d6": {
+      "text": "$$テッサ$$\n「A promise is a promise.\n　If that happened...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_3915fb4102f1c1dd": {
+      "text": "$$ブライト$$\n「How heartbroken do you think your late father\n　would be if he heard about this?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_817b2773b4ed563e": {
+      "text": "$$テッサ$$\n「Huh...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_1cc233cbc8c80af7": {
+      "text": "$$ブライト$$\n「You won this time, but the thought\n　of a young girl going through that...\n　I... I...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_3ce2f3e58cfdc3ba": {
+      "text": "$$テッサ$$\n（Come to think of it,\n　Captain $$ブライト$$ has a daughter too...）",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_e180b22d18f48d38": {
+      "text": "$$ジェフリー$$\n「That's enough, Captain $$ブライト$$.\n　Captain $$テスタロッサ$$ seems quite remorseful.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_e598c2a0b27e7f50": {
+      "text": "$$ブライト$$\n「Hmm...\n　As long as you understand...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_4d2a9066c4e7b27f": {
+      "text": "$$テッサ$$\n「I'm truly sorry for causing everyone\n　so much trouble and worry.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_10340119af3ed6db": {
+      "text": "$$ブライト$$\n「That's enough.\n　...Master Sergeant $$マオ$$ has told me what happened.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_23a9c7ab620ab112": {
+      "text": "$$ブライト$$\n「You must take better care of yourself.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_4f0aca6deda07883": {
+      "text": "$$テッサ$$\n「Yes...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_8fe40600ce62dfbc": {
+      "text": "$$ブライト$$\n「Well... You see, Captain...\n　If something was troubling you,\n　I wish you had... come to us too.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_ff4ce5f3cf96b617": {
+      "text": "$$テッサ$$\n「Thank you.\n　I'll do that from now on.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_d73c21f119847e35": {
+      "text": "$$ブライト$$\n「Good...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_89766f5ffaa912d4": {
+      "text": "$$テッサ$$\n「Well then, if you'll excuse me.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_c2df6b71e3b4b6ec": {
+      "text": "$$ブライト$$\n「Whew...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_451f726d4299ea35": {
+      "text": "$$マデューカス$$\n「Thank you, Captain $$ブライト$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_e3d111e8bb190cb1": {
+      "text": "$$オットー$$\n「Well... That was a thankless job.\n　You have my sympathies.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_7c0d3c51f9a11ca0": {
+      "text": "$$ブライト$$\n「It certainly was. It's been a while\n　since I felt that tension\n　that comes with scolding my daughter.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_ab97c2b2418ea732": {
+      "text": "$$Ｆ．Ｓ．$$\n「Which is precisely why\n　you were the right man for the job.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_2ddff5064af78db4": {
+      "text": "$$ブライト$$\n「I envy you, Captain $$ジェフリー$$.\n　All those women on your bridge crew\n　got you the comforting role.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_050d0532c4b24bfe": {
+      "text": "$$ジェフリー$$\n「It seems that came with a perk this time.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_d583fcea31bdad2e": {
+      "text": "$$マデューカス$$\n（That is how it is, Captain.\n　You have many knights watching over you.\n　Please do not forget that.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_475f7653621a91b5": {
+      "text": "$$マデューカス$$\n（It is what my late friend wished as well.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_f228ae702350849b": {
+      "text": "$$マデューカス$$\n（And I shall certainly protect you\n　if Sergeant $$サガラ$$ gets any closer than necessary.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_d69dc027cba3003f": {
+      "text": "$$メリダ島$$ Bar",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_3c3735172a480b72": {
+      "text": "$$メリダ島$$ Bar",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_1f418b5594cea300": {
+      "text": "$$メリダ島$$ Bar",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_f87fb889124bfaef": {
+      "text": "　\n　\n　　～ $$メリダ島$$: $$ダーザ$$ Pub ～",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_79c90de32a79212d": {
+      "text": "$$クルツ$$\n「Look, boss...\n　$$テッサ$$'s here.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_33f7fd55913419e8": {
+      "text": "$$マオ$$\n「I-I know.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_473d9a88b4ca96e7": {
+      "text": "$$テッサ$$\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_4de6ac85c63bac12": {
+      "text": "$$マオ$$\n「From the look of you,\n　you really got chewed out.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_4c92652c9b1adf6f": {
+      "text": "$$テッサ$$\n「$$メリッサ$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_ce90563a934d49fb": {
+      "text": "$$マオ$$\n「I'm sorry I said all those awful things.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_4fb296e63cb1fb46": {
+      "text": "$$テッサ$$\n「U... Uuuu...\n　I'm sorry, $$メリッサ$$...!\n　I'm sorry!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_6d77e72dbbcd7dfe": {
+      "text": "$$テッサ$$\n「I'm so sorry...!\n　For doing something so stupid...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_9dc59affd40f32fc": {
+      "text": "$$マオ$$\n「No... I'm glad I lost.\n　It feels more natural this way, I guess.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_0cea115be526a319": {
+      "text": "$$マオ$$\n「But let's never do this again, okay?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_d36072babd12aeb4": {
+      "text": "$$テッサ$$\n「Yes. I've had enough of $$ＡＳ$$es to last a lifetime.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_09ee921a85025fd3": {
+      "text": "$$宗介$$\n「That settles the matter, then.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_fae689f2a1057b61": {
+      "text": "$$クルツ$$\n「Now all that's left is the boss's forfeit.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_91c6d0bb53854ecc": {
+      "text": "$$宗介$$\n「You were on her team,\n　yet you seem to feel no responsibility at all...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_42a3149105314ab8": {
+      "text": "$$マオ$$\n「...It can't be helped.\n　A promise is a promise.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_62ecd978c667bd29": {
+      "text": "$$テッサ$$\n「No, $$メリッサ$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_d441e6cc908ac01b": {
+      "text": "$$マオ$$\n「It's all right, $$テッサ$$.\n　Think of this as my punishment\n　for being such an idiot.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_b2aab8873350ea1f": {
+      "text": "$$テッサ$$\n「I-I never dealt you the finishing blow!\n　So the match doesn't count!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_2c7af4c55d8ac938": {
+      "text": "$$クルツ$$\n「Whaaat?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_653b741d07545dff": {
+      "text": "$$テッサ$$\n「I'm sure you could have turned it around,\n　even from there, $$メリッサ$$!\n　So... So...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_d584d4b5af55b1cf": {
+      "text": "$$宗介$$\n「...You heard her.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_db0ee69ece206fcd": {
+      "text": "$$クルツ$$\n「I guess that's that.\n　...And I hear Captain $$ブライト$$'s furious,\n　so a rematch is out too.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_f97e6925c9e37332": {
+      "text": "$$アンディ$$\n「N-No way...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_422861e0b8d77d0c": {
+      "text": "$$ボス$$\n「B-But I even brought a camera!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_ef16bcaa2b0e0c45": {
+      "text": "$$朔哉$$\n「Ha... Ha ha...\n　I figured it'd end like this anyway...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_2b93cca10f1c36a8": {
+      "text": "$$マオ$$\n「If anyone lost here,\n　it's you men.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_7980fd37141d88d0": {
+      "text": "$$Ｃ．Ｃ．$$\n「Then let's have them\n　run around the base naked instead.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_ac21212c36d2b9ad": {
+      "text": "$$クルツ$$\n「...You heard her, guys.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_a26e2108358af7a4": {
+      "text": "$$シンジ$$\n「Whaaat!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_a8118b2e37aa1382": {
+      "text": "$$アマタ$$\n「An unexpected counterattack!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_017a56991b7b8ca4": {
+      "text": "$$Ｃ．Ｃ．$$\n「$$ルルーシュ$$.\n　You can keep your cape and mask on.\n　Nothing else, though.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_ad3e1db3419665fb": {
+      "text": "$$ゼロ$$\n「What did you say?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_0149e3a5f2e5ef78": {
+      "text": "$$スザク$$\n「We've lost, $$ゼロ$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_3ad10e705167a3fa": {
+      "text": "$$ゼロ$$\n「Y-You...?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_bdc546b199c80996": {
+      "text": "$$ミシェル$$\n「I guess there's no getting out of this.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_22c8caf8c08c5119": {
+      "text": "$$シモン$$\n「Sadly, we've been beaten fair and square.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_9c13714b3efbc7a8": {
+      "text": "$$竜馬$$\n「If we're men, we have to admit defeat gracefully.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_96f156e19b53fc09": {
+      "text": "$$桂$$\n「Then let's strip down and do our part\n　for Captain $$テスタロッサ$$ and $$マオ$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_feb0390bba7fe1fb": {
+      "text": "$$クルツ$$\n「Let's do it, guys!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0315_03:r_8a78bcec22029401": {
+      "text": "$$テッサ$$\n「I-I hate all of you sooo much!!」",
+      "status": "translated"
+    }
+  }
+}

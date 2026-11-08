@@ -1,0 +1,402 @@
+{
+  "schema": 1,
+  "language": "en",
+  "messages": {
+    "dlc_jigoku0313_04:r_caaab7bad760e16d": {
+      "text": "$n\n「Where are we...?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_99b162aa6aa286a2": {
+      "text": "$$ＡＧ$$\n「Inside the simulation I prepared.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_58fb02434a1c40b2": {
+      "text": "$$シン$$\n「Sure, having this many players at once\n　is impressive, but if that's all...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_1c0f94acd5a8a143": {
+      "text": "$$アルト$$\n「Don't be like that.\n　$$ＡＧ$$ went to all this trouble for us.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_1263541f4071624e": {
+      "text": "$$ガムリン$$\n「This is quite an advanced simulation.\n　Fighting here should feel\n　no different from actual combat.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_3bc300bbdc277d82": {
+      "text": "$$甲児$$\n「Well then, $$ＡＧ$$...\n　Hurry up and send in the enemies.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_38762a09460d8b6b": {
+      "text": "$$ワッ太$$\n「Sorry, but with this lineup,\n　we'll finish this in no time.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_7ab28e70b4d4f641": {
+      "text": "$$ＡＧ$$\n「Understood!\n　Here we go!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_b05f6a6e8f3d9b24": {
+      "text": "$$桂$$\n「Wh-what!?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_ec335e69f984b8b3": {
+      "text": "$$アマタ$$\n「Amazing...!\n　It's an all-star enemy team!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_0abcaf0c31978670": {
+      "text": "$$宗介$$\n「Those $$ＡＳ$$ units!\n　$$ガウルン$$ and $$タクマ$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_1d6bc48b7f246730": {
+      "text": "$$カミーユ$$\n「It looks like all of $$ネオ・ジオン$$'s\n　ace pilots are here, too.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_1af20fccc3c53cfc": {
+      "text": "$$シンジ$$\n「Multiple $$使徒$$s appearing at once...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_f951916061232dcd": {
+      "text": "$$正太郎$$\n「$$グーラ$$ is here, too!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_4d863c3fb88a4c39": {
+      "text": "$$ロジャー$$\n「$$ベック$$ and $$シュバルツ$$...\n　Quite an extravagant lineup.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_44f4742c3dcce39a": {
+      "text": "$$ＡＧ$$\n「Well, everyone?\n　Do you like the little surprise\n　I've prepared for you?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_9e701cdeb3842c21": {
+      "text": "$$タケル$$\n「$$ＡＧ$$ prepared all that enemy data?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_6fd81f4abebe60c5": {
+      "text": "$$スズネ$$\n「He's gathered all the opponents\n　we've struggled against...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_da2132b5038ec737": {
+      "text": "$n\n「But if we can't beat these guys,\n　we won't stand a chance against what comes next.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_495d61d3ec7e16f2": {
+      "text": "$$竜馬$$\n「That's the spirit, $n.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_5cd353758cfe474d": {
+      "text": "$$アムロ$$\n「All units, spread out! Don't let your guard\n　down just because this is a simulation.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_a653c8dec4c0f06f": {
+      "text": "$$バナージ$$\n「Yes!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_86d493e37a9799a7": {
+      "text": "$$ゼロ$$\n「For the sake of the battles ahead,\n　we must win this one!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_09d0fcc600cdd3df": {
+      "text": "$$葵$$\n「Roger that...!\n　Let's do this!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_182faded068c15ed": {
+      "text": "$$ノリコ$$\n「I'll give it everything I've got!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_9c206d19bfda4bd5": {
+      "text": "$n\n「Thanks, $$ＡＧ$$...!\n　We'll make full use of your data!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_6e558bc69acf5bf3": {
+      "text": "$$ＡＧ$$\n「Ha ha ha! I hope that enthusiasm\n　lasts to the very end! Now, let's get\n　down to business... Business, business!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_d60d0818e965232f": {
+      "text": "$$ＡＧ$$\n「And we're done!\n　YOU WIN! ...Congratulations.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_5b23687574286204": {
+      "text": "$$ＡＧ$$\n「You certainly live up to your reputation.\n　I never expected you to defeat\n　all those enemies...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_6fd86c96891ea942": {
+      "text": "$n\n「Hey, $$ＡＧ$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_43e4e548c0b28376": {
+      "text": "$$ＡＧ$$\n「What is it, $n?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_d80a9688790ed583": {
+      "text": "$n\n「Since this is a simulation,\n　we can't actually get injured, right?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_708bea61e3c43ada": {
+      "text": "$$ＡＧ$$\n「Well, yes... To make it feel real,\n　I do deliver a simulated shock to your body\n　whenever you take damage.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_7b6f159eeaf4de0f": {
+      "text": "$n\n「So, basically, it hurts,\n　but you can't die.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_0827963cfd706e8d": {
+      "text": "$$ゼロ$$\n「Oh...?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_ff6f8bdca2dd2bc9": {
+      "text": "$$葵$$\n「Now that's good to know.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_3f4035fd9db81258": {
+      "text": "$$甲児$$\n「We should take this chance to thank $$ＡＧ$$\n　for everything he's done for us.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_567b361a454c4b73": {
+      "text": "$$ＡＧ$$\n「Ah... Um... I'll have to decline!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_d22851aaafbbf8fc": {
+      "text": "$n\n「Don't be shy, $$ＡＧ$$!\n　Take every last round!!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_352534f64413d954": {
+      "text": "$$宗介$$\n（Working with this man...\n　We are perfectly in sync.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_79f2664edb1af798": {
+      "text": "$$キリコ$$\n（$$相良宗介$$...\n　Is he the same kind of man as me?）",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_a62c4e7f3c09f7ed": {
+      "text": "$$ガムリン$$\n「This is a good opportunity, $$アルト$$!\n　Let's see how far you've come!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_1c5aa0d15ae24846": {
+      "text": "$$アルト$$\n「Roger, Captain!\n　I can't stay a fledgling forever!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_53bb64ee17750ee2": {
+      "text": "$$ワッ太$$\n「Let's do it, $$正太郎$$!\n　Class 5-3 Formation!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_7a7add80fde475ba": {
+      "text": "$$正太郎$$\n「What's that supposed to be!?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_b2befefdbed1393d": {
+      "text": "$$ワッ太$$\n「Any formation we use together\n　is a Class 5-3 Formation!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_2103f6df2ea2e447": {
+      "text": "$$カミーユ$$\n「We'll attack together, $$シン$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_a12e3e130d896ff7": {
+      "text": "$$シン$$\n「Roger! Let's show them the power\n　of $c's golden duo!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_b6f7b219eb4bd64b": {
+      "text": "$$カミーユ$$\n（When did we get that name...!?）",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_91bf33c27ad39f0a": {
+      "text": "$$ヒイロ$$\n「I'll transmit the $$ゼロシステム$$'s\n　data to you as well.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_ee220318b96ab538": {
+      "text": "$$刹那$$\n「$$ウイングゼロ$$ and the $$ダブルオーライザー$$...\n　Is this the power of $$ガンダム$$\n　that $$イオリア・シュヘンベルグ$$ envisioned...!?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_ce1b55e526b6277a": {
+      "text": "$$ゼロ$$\n「With both our multi-lock-on systems,\n　we could theoretically attack every enemy\n　on this battlefield at once.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_c304df6888eb78f7": {
+      "text": "$$キラ$$\n「$$ゼロ$$...\n　I'm counting on your tactical command.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_c26958634526e597": {
+      "text": "$$アムロ$$\n「Sharpen your senses, $$バナージ$$...!\n　Think of the $$ユニコーン$$ as\n　an extension of your own body!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_cdb750c9d380881a": {
+      "text": "$$バナージ$$\n「I'll try, Captain $$アムロ$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_95fda74613c97b39": {
+      "text": "$$葵$$\n「$n!\n　I'm not as demure as $$スズネ$$-sensei!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_1956994937f8171e": {
+      "text": "$n\n「That's fine, $$葵$$!\n　$$スズネ$$-sensei throws fits sometimes, too!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_48f49f6728c15612": {
+      "text": "$$スズネ$$\n「Hey, $n!\n　What's that supposed to mean!?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_0ebc5a6f1e0f81bf": {
+      "text": "$$シモン$$\n「Let's show them, $$竜馬$$!\n　A strike with all our soul behind it!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_f02c37d91387d0ad": {
+      "text": "$$竜馬$$\n「Yeah! With you at my side,\n　we can blast through anyone!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_6bbd5a3c5afb87e0": {
+      "text": "$$ヴィラル$$\n「These two...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_9796b3efa401a303": {
+      "text": "$$隼人$$\n「Nobody beats them for hotheadedness.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_643b6eebfc0186b3": {
+      "text": "$$赤木$$\n「$$ロジャー$$! Let's do a combination attack\n　with the $$ノットパニッシャー$$ and $$サドン・インパクト$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_291280e5f7eb9d70": {
+      "text": "$$ロジャー$$\n「Not a bad idea.\n　Let's honor each other's professionalism!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_32eb462c1b4999cb": {
+      "text": "$$いぶき$$\n（An office worker and a negotiator...）",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_1f4337d6d393fc37": {
+      "text": "$$青山$$\n（Neither one's supposed to\n　specialize in combat, though...）",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_4740e748fae085ee": {
+      "text": "$$桂$$\n「Show me, $$アマタ$$!\n　Let's see $$アクエリオン$$'s power of love!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_b76524cd840e1d37": {
+      "text": "$$アマタ$$\n「You can't just spring that on me!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_730ffe18400abfc2": {
+      "text": "$$桂$$\n「Speed matters in romance, too!\n　Dawdle, and someone else will steal her away!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_ffe0fca26da5cd38": {
+      "text": "$$アマタ$$\n「I'll remember that!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_bfb27f9eb2f7073e": {
+      "text": "$$タケル$$\n「Every one of them is a tough opponent!\n　Stay sharp, $$甲児$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_859dfa27bcaafe30": {
+      "text": "$$甲児$$\n「Leave it to me! If we lose,\n　$$ＡＧ$$ will rat us out to our moms!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_71ebf05996a4b0fd": {
+      "text": "$$ノリコ$$\n「Let's go, $$シンジ$$!\n　Are you ready?!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_6214c11b1bca811e": {
+      "text": "$$シンジ$$\n「Yes.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_8eaf6f3098ffed12": {
+      "text": "$$ノリコ$$\n「I can't hear you!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_cf507214fe955d75": {
+      "text": "$$シンジ$$\n「Huh?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_2113dcbabdfc758a": {
+      "text": "$$ノリコ$$\n「Hard work and guts are the basics of battle!\n　Say it from the gut! Once more!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_4b0e43ba6a5f2f5b": {
+      "text": "$$シンジ$$\n「Yes!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_6a74519e1fc29c4b": {
+      "text": "$$ノリコ$$\n「Good!\n　Then let's go!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_5b992878fee054b5": {
+      "text": "$$宗介$$\n「Even knowing he is only data,\n　his very presence irritates me...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_95a3dd16c2c4cc3e": {
+      "text": "$$宗介$$\n「I already know its weak point!\n　I will target it!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_4a14ec0c511c7f0d": {
+      "text": "$$正太郎$$\n（$$グーラ$$...!\n　I'll become stronger than you\n　so I can stop you!）",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_20cf167c0ec0d4d5": {
+      "text": "$$カミーユ$$\n「If I can't beat this one,\n　I won't be able to face that person...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_b591d812c96c6c99": {
+      "text": "$$アムロ$$\n「Unpolished, but good moves...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_e350fa099c1ab072": {
+      "text": "$$アムロ$$\n（$$シャア$$... Will you make $$クェス$$\n　suffer the same fate as $$ララァ$$?）",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_fb05d8e5f1ee93e5": {
+      "text": "$$バナージ$$\n「Even knowing she's only data,\n　fighting $$マリーダ$$ is...!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_c33bd700553abf91": {
+      "text": "$$シンジ$$\n「I've fought this enemy before...!\n　I know I can win!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_feee5c91826230e1": {
+      "text": "$$シンジ$$\n「I should be able to win!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_bccc48e1964ad22d": {
+      "text": "$$キリコ$$\n（$$フィアナ$$ is with that woman...）",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_f8736aaaa216c766": {
+      "text": "$$キリコ$$\n（A man haunted by the $$レッドショルダー$$'s ghost...\n　I have no business with you.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_d1ec2522c87c361d": {
+      "text": "$$アマタ$$\n（I have to win! To protect $$ミコノ$$,\n　I can't lose to this guy!）",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_3599f0a4343fd95c": {
+      "text": "$$ロジャー$$\n「I never expected to fight you\n　in a virtual world.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_3bc7834a5bf3ee76": {
+      "text": "$$ロジャー$$\n「Though perhaps no one can truly say\n　what's virtual and what's real.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_366814efdc8b5800": {
+      "text": "$$ロジャー$$\n「$$ＡＧ$$ has outdone himself.\n　He even recreated that man's\n　petty thuggery perfectly.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_9be1a4c10bb62515": {
+      "text": "$$ロジャー$$\n「This is a virtual world.\n　I can crush him without a second thought!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_94a88c90e557e16e": {
+      "text": "$$赤木$$\n「Simulation or not,\n　$$ダイ・ガード$$ handles the $$ヘテロダイン$$s!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_1c208ca0cbf26f28": {
+      "text": "$n\n「Before I take down $$ガドライト$$,\n　I'll settle things with you!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_5b7ee307a700171a": {
+      "text": "$n\n「Here I come, $$アンナロッタ$$!\n　You'll be my stepping stone!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0313_04:r_8d8f065c932da30a": {
+      "text": "$n\n「Ah!」",
+      "status": "translated"
+    }
+  }
+}

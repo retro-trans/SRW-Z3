@@ -54,13 +54,12 @@ def patch(blob, cursor):
     segs = eboot._segments(out)
     limit = eboot._off(segs, eboot.EXT_VA) + eboot.EXT_SIZE
     strings = {}
+    # Longest first permits exact suffix reuse for short speaker forms.
+    for raw in sorted({encoded(mid) + b'\0' for mid, _, _ in rows()},
+                      key=lambda value: (-len(value), value)):
+        strings[raw], cursor = eboot.intern_text(out, segs, raw, cursor, limit)
     for mid, _, refs in rows():
         raw = encoded(mid) + b'\0'
-        if raw not in strings:
-            assert cursor + len(raw) <= limit, 'Battle speaker text exceeds existing extension'
-            out[cursor:cursor + len(raw)] = raw
-            strings[raw] = eboot._va(segs, cursor)
-            cursor = (cursor + len(raw) + 3) & ~3
         for ref in refs:
             struct.pack_into('>I', out, ref, strings[raw])
     check(out)

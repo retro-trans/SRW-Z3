@@ -1,0 +1,422 @@
+{
+  "schema": 1,
+  "language": "en",
+  "messages": {
+    "dlc_jigoku0320_03:r_caaab7bad760e16d": {
+      "text": "$$ラー・カイラム$$ Hangar",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_99b162aa6aa286a2": {
+      "text": "$$ラー・カイラム$$ Hangar",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_58fb02434a1c40b2": {
+      "text": "$$ラー・カイラム$$ Hangar",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_1c0f94acd5a8a143": {
+      "text": "　\n　\n　　　　　　～ $$ラー・カイラム$$ Hangar ～",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_1263541f4071624e": {
+      "text": "$$アマタ$$\n「$$ミコノ$$...I think the battles ahead\n　will be far tougher than anything\n　we've faced before.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_3bc300bbdc277d82": {
+      "text": "$$ミコノ$$\n「$$アマタ$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_38762a09460d8b6b": {
+      "text": "$$アマタ$$\n「But I...I'll protect you no matter what, $$ミコノ$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_7ab28e70b4d4f641": {
+      "text": "$$ミコノ$$\n「Thank you, $$アマタ$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_b05f6a6e8f3d9b24": {
+      "text": "$$アマタ$$\n「$$ミコノ$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_ec335e69f984b8b3": {
+      "text": "$$カミーユ$$\n「The decisive battle...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_0abcaf0c31978670": {
+      "text": "$$ファ$$\n「Let's do our best, $$カミーユ$$.\n　And...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_1d6bc48b7f246730": {
+      "text": "$$カミーユ$$\n「What is it?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_1af20fccc3c53cfc": {
+      "text": "$$ファ$$\n「Make sure you come back.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_f951916061232dcd": {
+      "text": "$$カミーユ$$\n「Yeah...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_4d863c3fb88a4c39": {
+      "text": "$$タケル$$\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_44f4742c3dcce39a": {
+      "text": "$$ロゼ$$\n「Are you thinking about $$マーグ#pilot$$?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_9e701cdeb3842c21": {
+      "text": "$$タケル$$\n「You can tell?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_6fd81f4abebe60c5": {
+      "text": "$$ロゼ$$\n「That's almost always what you're thinking\n　when you look like that, $$マーズ$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_da2132b5038ec737": {
+      "text": "$$ロゼ$$\n「Don't forget, $$マーズ$$.\n　You're not the only one fighting\n　to carry on $$マーグ#pilot$$'s wishes.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_495d61d3ec7e16f2": {
+      "text": "$$タケル$$\n「Thanks, $$ロゼ$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_5cd353758cfe474d": {
+      "text": "$$チェーン$$\n「Captain $$アムロ$$,\n　the $$νガンダム$$'s adjustments are complete.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_a653c8dec4c0f06f": {
+      "text": "$$アムロ$$\n「That was quick, $$チェーン$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_86d493e37a9799a7": {
+      "text": "$$チェーン$$\n「I wanted to be of help to you, Captain,\n　even if only a little.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_09d0fcc600cdd3df": {
+      "text": "$$アムロ$$\n「I see...\n　Thank you, $$チェーン$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_182faded068c15ed": {
+      "text": "$$ノイン$$\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_9c206d19bfda4bd5": {
+      "text": "$$ゼクス$$\n「What's wrong, $$ノイン$$?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_6e558bc69acf5bf3": {
+      "text": "$$ノイン$$\n「Nothing...\n　I'm just happy to be walking\n　the same path as you...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_d60d0818e965232f": {
+      "text": "$$ゼクス$$\n「I see...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_5b23687574286204": {
+      "text": "$$エイーダ$$\n「$$ジョニー$$...I love you...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_6fd86c96891ea942": {
+      "text": "$$ジョニー$$\n「What's the matter, $$エイーダ$$?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_43e4e548c0b28376": {
+      "text": "$$エイーダ$$\n「Oh...I...I must have been thinking out loud.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_d80a9688790ed583": {
+      "text": "$$ジョニー$$\n「It's all right, $$エイーダ$$.\n　You can call on me whenever you need me.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_708bea61e3c43ada": {
+      "text": "$$エイーダ$$\n「$$ジョニー$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_7b6f159eeaf4de0f": {
+      "text": "$$ジョニー$$\n「$$エイーダ$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_0827963cfd706e8d": {
+      "text": "$$さやか$$\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_ff6f8bdca2dd2bc9": {
+      "text": "$$甲児$$\n「What's wrong, $$さやか$$?\n　Why are you grabbing my arm all of a sudden...?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_3f4035fd9db81258": {
+      "text": "$$さやか$$\n「It's nothing.\n　But...let me stay like this a little longer.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_567b361a454c4b73": {
+      "text": "$$甲児$$\n「Sure. If my arm's good enough,\n　you can borrow it anytime.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_d22851aaafbbf8fc": {
+      "text": "$$さやか$$\n「Then...maybe I'll reserve it forever...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_352534f64413d954": {
+      "text": "$$甲児$$\n「Huh...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_79f2664edb1af798": {
+      "text": "$$スズネ$$\n「.........」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_a62c4e7f3c09f7ed": {
+      "text": "$n\n「What's wrong, $$スズネ$$-sensei?\n　You seem upset...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_1c5aa0d15ae24846": {
+      "text": "$$スズネ$$\n「I feel like the team's moral standards\n　have been slipping lately...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_53bb64ee17750ee2": {
+      "text": "$$スズネ$$\n「Couples flirting everywhere...Add the pairs\n　who are more than friends but not quite lovers,\n　and those in denial...I can't bear to watch.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_7a7add80fde475ba": {
+      "text": "$n\n「...Isn't that only natural? With the decisive\n　battle coming, everyone's emotions are running high.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_b2befefdbed1393d": {
+      "text": "$$ミサト$$\n「You're awfully relaxed, $n.\n　Did something nice happen with that nurse?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_2103f6df2ea2e447": {
+      "text": "$n\n「Huh...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_a12e3e130d896ff7": {
+      "text": "$$ミサト$$\n「There's no need to hide it.\n　Everyone on the team already knows.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_b6f7b219eb4bd64b": {
+      "text": "$$ミサト$$\n「Of course $$スズネ$$-sensei would be upset\n　if the partner she risks her life with\n　got himself a girlfriend.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_91bf33c27ad39f0a": {
+      "text": "$$スズネ$$\n「This has nothing to do with $n!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_ee220318b96ab538": {
+      "text": "$$ミサト$$\n「Now, now. Calm down. You'll wear yourself out\n　getting jealous of what teenagers do.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_ce1b55e526b6277a": {
+      "text": "$$スズネ$$\n「I'm...not quite as philosophical\n　about these things as you yet, $$ミサト$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_c304df6888eb78f7": {
+      "text": "$$ミサト$$\n「What's that...supposed to mean?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_c26958634526e597": {
+      "text": "$$スズネ$$\n「Anyway! I think the team's current state\n　is dangerous!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_cdb750c9d380881a": {
+      "text": "$$スズネ$$\n「If we sortie like this,\n　all these distractions could put\n　the entire team in danger.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_95fda74613c97b39": {
+      "text": "$n\n（This is bad...\n　$$スズネ$$-sensei's stress is building up again.）",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_1956994937f8171e": {
+      "text": "$$ミサト$$\n「Hmm...Well, you might have a point,\n　$$スズネ$$-sensei.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_48f49f6728c15612": {
+      "text": "$$スズネ$$\n「Right?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_0ebc5a6f1e0f81bf": {
+      "text": "$$ミサト$$\n「This is a good opportunity.\n　Maybe I'll make a few changes\n　to the next recon team's lineup...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_f02c37d91387d0ad": {
+      "text": "$$ミサト$$\n「Will you help me, $$スズネ$$-sensei?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_6bbd5a3c5afb87e0": {
+      "text": "$$スズネ$$\n「Gladly!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_9796b3efa401a303": {
+      "text": "$n\n（I've got a bad feeling about this...）",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_643b6eebfc0186b3": {
+      "text": "$$ラー・カイラム$$ Hangar",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_291280e5f7eb9d70": {
+      "text": "$$ラー・カイラム$$ Hangar",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_32eb462c1b4999cb": {
+      "text": "$$ラー・カイラム$$ Hangar",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_1f4337d6d393fc37": {
+      "text": "　\n　\n　　　　　　～ $$ラー・カイラム$$ Hangar ～",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_4740e748fae085ee": {
+      "text": "$$ミサト$$\n「It sounds like that recon mission\n　got pretty rough, $$スズネ$$-sensei.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_b76524cd840e1d37": {
+      "text": "$$スズネ$$\n「No, everyone did their best,\n　so there were no major problems.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_730ffe18400abfc2": {
+      "text": "$$カレン$$\n「And it sounds like you enjoyed\n　some perks of the job, $$スズネ$$-sensei.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_ffe0fca26da5cd38": {
+      "text": "$$スズネ$$\n「Oh, $$カレン$$!」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_bfb27f9eb2f7073e": {
+      "text": "$$ミサト$$\n「I'll hear all about that later.\n　It'll make a nice accompaniment to my drinks.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_859dfa27bcaafe30": {
+      "text": "$$スズネ$$\n「Please go easy on me.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_71ebf05996a4b0fd": {
+      "text": "$$ミサト$$\n「Come on, $$カレン$$. Let's go.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_6214c11b1bca811e": {
+      "text": "$$カレン$$\n「Huh...Aren't you going to dig any deeper?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_8eaf6f3098ffed12": {
+      "text": "$$ミサト$$\n「It seems someone else\n　is even more curious than we are.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_cf507214fe955d75": {
+      "text": "$$カレン$$\n「Oh...Got it.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_2113dcbabdfc758a": {
+      "text": "$$ミサト$$\n「See you, $$スズネ$$-sensei.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_4b0e43ba6a5f2f5b": {
+      "text": "$$スズネ$$\n「Someone's curious...?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_6a74519e1fc29c4b": {
+      "text": "$n\n「$$スズネ$$-sensei...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_5b992878fee054b5": {
+      "text": "$$スズネ$$\n「Oh...$n, thanks for submitting\n　the $$ジェニオン$$'s combat data.\n　I had to report to $$ミサト$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_95a3dd16c2c4cc3e": {
+      "text": "$n\n「It's fine.\n　It wasn't much trouble.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_4a14ec0c511c7f0d": {
+      "text": "$$スズネ$$\n「By the way, $n...\n　Didn't you have something you wanted to ask me?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_20cf167c0ec0d4d5": {
+      "text": "$n\n「...Never mind.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_b591d812c96c6c99": {
+      "text": "$$スズネ$$\n「You can't leave me hanging like that.\n　Now I'm curious. Tell me, $n.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_e350fa099c1ab072": {
+      "text": "$n\n「...Well...It's not me.\n　Everyone else seems to want to know...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_fb05d8e5f1ee93e5": {
+      "text": "$n\n「$$スズネ$$-sensei...Are you seeing anyone?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_c33bd700553abf91": {
+      "text": "$$スズネ$$\n「Huh...?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_feee5c91826230e1": {
+      "text": "$n\n「Isn't there someone at your university,\n　or somewhere else we don't know about?」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_bccc48e1964ad22d": {
+      "text": "$$スズネ$$\n「...Unfortunately, no.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_f8736aaaa216c766": {
+      "text": "$n\n「Then is there someone you're interested in?\n　I think $$ロックオン$$, $$クルツ$$ or $$青山$$\n　would be a good match.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_d1ec2522c87c361d": {
+      "text": "$$スズネ$$\n「Hehe...You sound like an old aunt\n　trying to arrange a marriage.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_3599f0a4343fd95c": {
+      "text": "$n\n「That's not what I meant...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_3bc7834a5bf3ee76": {
+      "text": "$$スズネ$$\n「Someone I'm interested in...\n　Let's see...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_366814efdc8b5800": {
+      "text": "$$スズネ$$\n「Right now, maybe $$アドヴェント$$.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_9be1a4c10bb62515": {
+      "text": "$n\n「Huh...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_94a88c90e557e16e": {
+      "text": "$$スズネ$$\n「A mysterious man who swoops in\n　whenever we're in trouble...\n　He's a true hero.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_1c208ca0cbf26f28": {
+      "text": "$n\n「I see...\n　$$アドヴェント$$...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_5b7ee307a700171a": {
+      "text": "$$スズネ$$\n「You're curious about him too, aren't you, $n?\n　He's the mysterious hero who comes to your rescue.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_8d8f065c932da30a": {
+      "text": "$n\n「When you put it that way, I guess so...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_f5432119677514f7": {
+      "text": "$$スズネ$$\n「But I won't have time for romance for a while.\n　World peace comes first...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_4e5c8e989c4a7691": {
+      "text": "$$スズネ$$\n「And above all, to finish my teaching practicum,\n　I've got to do something\n　about one troublesome student.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_adec86483b13599a": {
+      "text": "$n\n「Ngh...」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_2cf701bbcde3ec13": {
+      "text": "$$スズネ$$\n「Let's do our best, $n.\n　In battle, at school and in our private lives.」",
+      "status": "translated"
+    },
+    "dlc_jigoku0320_03:r_c17c58fdba72005e": {
+      "text": "$$スズネ$$\n（But I really am curious about $$アドヴェント$$...\n　It's not worry or doubt.\n　It's something much deeper...）",
+      "status": "translated"
+    }
+  }
+}

@@ -19,7 +19,15 @@ JP_VAS = (0x6F4F30, 0x6F4F50)
 
 
 def centered_lines():
-    return list(gift_reports.centered_lines()) + [bonus_centering.LOCK]
+    import bonus_scenario_notices
+    return list(gift_reports.centered_lines()) + [bonus_centering.LOCK] + list(bonus_scenario_notices.hooks())
+
+
+def pointer_rows():
+    # DLC titles use the same native-before-substitution centering path.
+    # Keep the bonus-description catalog's own coverage contract unchanged.
+    import bonus_scenario_menu
+    return bonus_centering.rows() + bonus_scenario_menu.titles()
 
 
 def bonus_table(mapping):
@@ -180,7 +188,7 @@ def regions(mapping,date_cards=False):
     data=b''.join(strings(mapping))+b''.join(jp.encode('cp932')+b'\0'
                                            for jp in centered_lines())+b'\0'
     data += bytes(bonus_table(mapping) - DATA - len(data))
-    data += b''.join(struct.pack('>I', va) for va, _, _ in bonus_centering.rows()) + bytes(4)
+    data += b''.join(struct.pack('>I', va) for va, _, _ in pointer_rows()) + bytes(4)
     assert DATA+len(data)<=END
     return [(SITE,struct.pack('>I',eboot._ppc()['b'](CAVE-SITE))),
             (CAVE,stub(mapping,date_cards)),(DATA,data)]
@@ -214,7 +222,7 @@ def check(elf,mapping):
         jp,en=struct.unpack_from('>II',elf,p)
         if not jp:break
         key=bytes(eboot._cstr(elf,eboot._off(segs,jp)))
-        if key in {s.encode('cp932') for s in centered_lines()} | {jp.encode('cp932') for _,jp,_ in bonus_centering.rows()}:
+        if key in {s.encode('cp932') for s in centered_lines()} | {jp.encode('cp932') for _,jp,_ in pointer_rows()}:
             assert not en&0xc0000000,'Reward centering requires an exact hook'
         entries[bytes(eboot._cstr(elf,eboot._off(segs,jp)))]=eboot._cstr(elf,eboot._off(segs,en&0x3fffffff))
         p+=8
@@ -225,7 +233,7 @@ def check(elf,mapping):
     for jp in centered_lines():
         en=eboot.load_ui_hook()[jp]
         assert entries[jp.encode('cp932')]==eboot._encode_marked(en,mapping),jp
-    for va,jp,en in bonus_centering.rows():
+    for va,jp,en in pointer_rows():
         assert eboot._cstr(elf,eboot._off(segs,va))==jp.encode('cp932')
         assert entries[jp.encode('cp932')]==eboot._encode_marked(en,mapping),jp
     print('PASS: President/reward/bonus centering wrapper and exact English hook agreement.')

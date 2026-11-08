@@ -1203,20 +1203,20 @@
       "status": "imported"
     },
     "ui_hook:r_a25bf2676ecf9d83": {
-      "text": "Clear the map without letting any enemy\ncross the line before the map's edge.",
-      "status": "imported"
+      "text": "Let no enemy cross the line before the map's edge.\nClear the map.",
+      "status": "translated"
     },
     "ui_hook:r_237a0288b42dce20": {
-      "text": "1. Clear the map without letting any enemy\ncross the line before the map's edge.",
-      "status": "imported"
+      "text": "1. Let no enemy cross the line before the map's edge.\nClear the map.",
+      "status": "translated"
     },
     "ui_hook:r_0556e8a22779ea8e": {
-      "text": "2. Clear the map without letting any enemy\ncross the line before the map's edge.",
-      "status": "imported"
+      "text": "2. Let no enemy cross the line before the map's edge.\nClear the map.",
+      "status": "translated"
     },
     "ui_hook:r_09d377101a48d92a": {
-      "text": "3. Clear the map without letting any enemy\ncross the line before the map's edge.",
-      "status": "imported"
+      "text": "3. Let no enemy cross the line before the map's edge.\nClear the map.",
+      "status": "translated"
     },
     "ui_hook:r_11517cc7b0494dbf": {
       "text": "Have a specific pilot shoot down 5 or more\nenemies before the map is cleared.\nKills can be checked in the Battle Report.",

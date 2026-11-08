@@ -9,7 +9,7 @@ TITLES=0x81328CA4
 RECORDS=0x813291A4
 
 
-def hooks(executable,info,catalog):
+def inventory(executable,info):
     text,tbase=segment(executable,info,0);data,dbase=segment(executable,info,1)
     translations={unicodedata.normalize('NFKC',r['Japanese']):r['English'] for r in shared.scenario_title.ROWS}
     translations.update({unicodedata.normalize('NFKC',jp):en for jp,en in shared.EXTRA.items()})
@@ -27,6 +27,17 @@ def hooks(executable,info,catalog):
         if 0<=index<159:records.add((number,index))
     require((1,0) in records and (10,16) in records and titles[16][0]=='魔王の誘い',
             'Unexpected native episode identities')
+    return titles,records
+
+
+def title_hooks(executable,info):
+    # The native menus also draw bare titles. Composed-heading coverage alone
+    # missed fullwidth Latin titles and Mystery Gift 1-7.
+    return dict(inventory(executable,info)[0])
+
+
+def hooks(executable,info,catalog):
+    titles,records=inventory(executable,info)
     out={};template=catalog.text('ui.episode_heading_hooks:numbered_heading')
     for number,index in sorted(records):
         jp,en=titles[index]
