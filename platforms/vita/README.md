@@ -1,21 +1,23 @@
 # Vita — PCSG00264
 
-**2026-11-06 source-only follow-up:** corrected the Vita3K Episode 5 mission
-omissions and expanded PS3 text-binding parity checks. See
-[coverage and validation](COVERAGE.md). Existing public v0.9.3/v0.9.2 Vita
-packages are unchanged; a new game build still needs explicit authorization.
+**2026-11-08 v0.9.5:** the authorized full rebuild includes the Episode 5
+mission fixes, expanded PS3 text-binding parity checks and corrected native
+captions. All 589 build files and both patch bundles pass local verification.
+See [coverage and validation](COVERAGE.md) and [release status](../../docs/RELEASING.md).
+Existing v0.9.3/v0.9.2 packages remain unchanged. No fresh physical-Vita or
+Vita3K gameplay verification is claimed; PS3 DLC is not Vita DLC support.
 
-**2026-10-10 unbuilt source update:** the PS3-parity pass adds credits, ending
+**Historical 2026-10-10 source update:** the PS3-parity pass adds credits, ending
 cards, later narration, demo titles, Berserk/battle artwork and broader native
 UI bindings. See [coverage and validation](COVERAGE.md). These changes are not
 in the public test18 patch or existing local packages. A complete Vita build
 still requires an explicit user request; live rendering remains unverified.
 
-## Current public physical-Vita workflow: Retro Trans 0.5.4+
+## Current physical-Vita workflow: Retro Trans
 
 Use [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest)
 with your original PCSG00264 v01.00 PKG and matching NoNpDrm work.bin to create
-the rePatch folder. The app downloads one verified 15.1 MB patch ZIP; you can
+the rePatch folder. The app downloads one verified component-patch ZIP; you can
 also select that ZIP directly. No decrypted-folder preparation or personal
 auth dump is required. See [the player guide](../../docs/VITA_WORK_BIN.md).
 

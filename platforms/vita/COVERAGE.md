@@ -1,4 +1,19 @@
-# Vita category port — development test, not a completed release
+# Vita category port — coverage and validation
+
+## 2026-11-08 v0.9.5 build
+
+The authorized complete build includes the source-only parity work described
+below. All 589 output files pass hash/CRC verification; 155 hardware rePatch
+deltas and 160 Vita3K component deltas pass complete round trips. The final
+native table contains 6,914 UI keys, including 1,531 mission keys covering
+294 native messages and 365 line keys. Nine delivery regression tests pass,
+including 2,456 exact-source bindings and the Z Chips/Angels/Space Monsters
+native-caption conflicts. Per-unit singular names and custom names are preserved.
+
+Original-PKG integration and public release validation are tracked separately
+in `work/output/verification-0.9.5`. No fresh gameplay or physical-Vita test
+is implied. PS3 DLC and its executable-only bonus-menu adapters are not Vita
+DLC support. Historical coverage notes below describe their dated builds.
 
 ## 2026-11-06 source-only parity follow-up (after v0.9.3)
 
@@ -7,7 +22,7 @@ The Vita3K Episode 5 report reproduced two real port omissions: the native
 not, and disagreeing per-line translations excluded the SR condition's second
 line. The earlier October pass covered the 180 newer mission messages, not
 every older repair group. v0.9.3 reused v0.9.2 Vita game bytes and retains these
-omissions; the changes below are **not in any existing package**.
+omissions; the changes below were source-only then and are included in v0.9.5.
 
 - `mission_text.py` covers all proven native operation-table messages from
   the five shared mission-bearing groups, including exact Lua escaping,

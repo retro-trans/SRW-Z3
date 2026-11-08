@@ -1,12 +1,27 @@
 # Changelog
 
-## 0.9.5 — release preparation — 2026-11-08
+## 0.9.5 — published; catalog enrollment blocked — 2026-11-08
+
+- Published PS3 + Vita at 08:51:39 UTC, release 438133077. Exactly 12 patch-only
+  assets; all uploaded identities and actual GitHub API downloads match. Prior
+  release assets and catalog identities are unchanged. Private source was not pushed.
+- Both PS3 ISO round trips, all 29 DLC delivery tests, all Vita component round
+  trips and actual public tools 0.5.22 original-PKG integrations pass. Hardware
+  overlay verifies 156 files; native Vita3K installation verifies 589 files.
+- Retro Trans 0.5.22 is published and its packaged tests/update checks pass.
+- Remaining blocker: GitHub normal release-download URLs return HTTP 504,
+  including v0.9.3 and the official Vita runtime. Catalog workflow 42464714818
+  failed three attempts without changing the catalog. Normal public discovery
+  and live/cached 0.9.5 routes remain unverified; release work is NOT complete.
+  See docs/validation/0.9.5.md. No installation or fresh gameplay test performed.
 
 - Release parity regression caught three Vita caption conflicts: Z Chips versus
   the singular glossary term, and Angels/Space Monsters versus singular unit
   names. Prefer the existing shared UI caption only for a verified native
   widget, and plural team captions only for native team fields. Preserve RPW
   per-unit names. Expand exact-delivery regression assertions; rebuild Vita.
+- Corrected Vita regression: all nine tests pass, including2,456 exact-source
+  delivery checks and all294 native operation messages.6,914 UI keys emitted.
 
 - User authorized public PS3 and Vita releases, including pending translation
   fixes, plus Retro Trans DLC integration and its companion tools release.
@@ -15,8 +30,8 @@
   as verified deltas only, requiring the matching English base and owned DLC.
 - Vita rebuild includes shared text changes and mission-condition parity fixes.
   PS3 DLC and its executable-only menu adapters are not Vita DLC support.
-- Build, package and public-download validation are in progress; this entry
-  does not yet claim publication, installation or physical-hardware testing.
+- Build/package validation is complete; remaining public download/catalog gates
+  are recorded above. No physical-hardware testing is claimed.
 
 ## 2026-11-08 — Local Retro Trans DLC integration
 

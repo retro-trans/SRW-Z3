@@ -1,14 +1,26 @@
 # Jigoku-hen DLC integration — 2026-11-08
 
-Implemented locally in `E:/Projects/retro-trans-tools`. No release, push,
-catalog publication, installation or complete game rebuild occurred.
+Retro Trans 0.5.22 and Z3 0.9.5 are published. The complete PS3 build, hardware
+ISO and all 29 matched DLC packs pass local verification; all public assets
+downloaded through GitHub API match local hashes. No installation was performed.
+Normal release-download URLs currently return HTTP 504, and catalog workflow
+42464714818 failed three attempts. Automatic public DLC discovery and catalog
+enrollment remain unverified; do not declare release work complete yet.
+
+Current patch-only bundle: `work/output/retro-trans-dlc-0.9.5/`
+`SRW-Z3-v0.9.5-PS3-DLC-patches.zip` (2,308,098 bytes; SHA-256
+`0c32761d2939ba3e6fd2ccd95fe5cf915ec08771945ab179c3ba69bb4828830a`).
+All 29 deltas, subset/current-input delivery, original preservation and wrong
+base refusal pass. Proof: `work/output/retro-trans-dlc-integration-0.9.5/INTEGRATION-RESULT.json`.
+Includes the pending Bonus Scenario menu/notices, narration and Axio fixes
+through the matching complete 0.9.5 base. PS3 DLC is not Vita DLC support.
 
 The **PS3 DLC** tab accepts an original EDAT folder, exact English ISO/game
 folder, optional local patch ZIP, and new output directory. It handles any
 nonempty subset of the 29 supplied packs (0301–0324, 0327–0331). It does not
 supply missing gifts or unlock DLC.
 
-## Local test artifacts
+## Historical 0.9.4 local test artifacts
 
 - `work/output/retro-trans-dlc-0.9.4-test1/` contains the patch profile,
   `SRW-Z3-v0.9.4-PS3-DLC-patches.zip` (2,308,098 bytes), proof and checksums.
@@ -19,7 +31,7 @@ The sibling tools suite ran 343 tests successfully (4 platform-dependent skips).
 After the final immutable-catalog checks, 18 DLC and 43 catalog tests passed
 again. Existing app/other-platform routes remain covered by that suite.
 
-This repackages the existing verified **0.9.4**, not the later source-only
+That earlier test repackaged verified **0.9.4**, not the later source-only
 bonus-menu/notices, narration-reflow or Axio fixes. Those need the next
 authorized coherent game/DLC build. Do not mix this bundle with other fonts
 or executable, even when version labels look identical.
@@ -30,9 +42,9 @@ Use the sibling Retro Trans Python environment and
 `tools/build_retro_trans_dlc.py` with:
 
 ```text
---package work/jigoku_dlc_0.9.4_20261106
---snapshot work/ps3_hardware_0.9.4_dlc_20261106/snapshot
---iso work/ps3_hardware_0.9.4_dlc_20261106/SRW-Z3-English-0.9.4-hardware-test1.iso
+--package work/output/jigoku_dlc_0.9.5_private
+--snapshot work/output/ps3_hardware_0.9.5/snapshot
+--iso work/output/ps3_hardware_0.9.5/SRW-Z3-English-0.9.5-hardware-test1.iso
 --out work/output/<new-patch-folder>
 ```
 

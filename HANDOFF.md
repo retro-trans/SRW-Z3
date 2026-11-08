@@ -1,5 +1,62 @@
 # Handoff
 
+**CURRENT 2026-11-08 15:55 — releases published, external download blocker:**
+- Z3 v0.9.5 PUBLIC at08:51:39UTC, release438133077; public tag6906734 remains
+  public docs only. Tools v0.5.22 PUBLIC. Never push root private sources.
+- PS3/Vita builds, all deltas, actual public EXE rePatch156 and PKG589-file
+  integrations PASS. Original inputs/licenses unchanged. No local installation.
+- All12 uploaded assets and actual GitHub API downloads match local hashes.
+  Prior release assets/catalog identities unchanged. Proof:
+  work/output/verification-0.9.5/PUBLIC-API-PARTIAL.json.
+- BLOCKER: normal github.com release-download URLs return HTTP504, also for
+  oldv0.9.3 and officialVita3K runtime. Catalog workflow42464714818 failed all
+  three attempts on download504; no catalog edits committed. Do not claim
+  Automatic/DLC discovery or0.9.5 catalog enrollment complete.
+- Resume when GitHub downloads recover: rerun catalog workflow42464714818,
+  verify success, then run work/output/verify095.py public. Earlier public
+  attempts stopped before cached-client creation; can rerun safely. The API
+  downloads are atwork/output/verification-0.9.5/gh-public-downloads.
+- Public scripts:publish095.py already completed; DO NOT recreate release or
+  replace assets. Complete proofs/docs only. Helpers/package095.py completed;
+  do not rerun build/package modes into existing output folders.
+- Local ISO:work/output/ps3_hardware_0.9.5/SRW-Z3-English-0.9.5-hardware-test1.iso.
+  Local PKG:work/output/SRW-Z3-Vita3K-English-0.9.5.pkg (verified, not installed).
+- Earlier orchestration entries below are historical and superseded.
+
+**Active release orchestration (2026-11-08):**
+- Public tools 0.5.22: https://github.com/retro-trans/retro-trans-tools/releases/tag/v0.5.22 .
+  Release source843ef18; proof commit8aebcd6 pushed to tools main. Worktree is
+  E:/Projects/retro-trans-tools-release-0.5.22, retaining published0.5.21 RVZ.
+  README DLC addition is still a local docs edit there. Preserve original
+  sibling codex/game-library working tree and unrelated Android/Mac files.
+- PS3 full build succeeded:work/output/build_0.9.5_ps3. Session46617 runs
+  work/output/package095.py ps3: hardware package dry/write, private29-DLC
+  repack, patch-only DLC bundle, real DLC delivery tests, then original and
+  public0.9.3 ISO deltas. ISO is still being written/verified; don't use it yet.
+- Session74190 runs corrected Vita full build followed by package095.py vita.
+  Sourcebd7c48e, outputwork/vita/english_0.9.5_20261108. Earlier aborted attempt
+  produced no output. Initial dry-run passed; corrected nine-test parity passed.
+- After packaging run work/output/verify095.py repatch and pkg (original PKG
+  integration), then assemble and prepublish. Snapshot mode already saved
+  previous release/catalog identities atwork/output/verification-0.9.5.
+- Public assets must be exactly12 files inwork/output/release-0.9.5, never
+  private full images/EDATs/licenses. Draft noteswork/output/RELEASE-0.9.5.md.
+  Publish via known public docs commit69067342257c57374d1f564066c12c78c7ac2f89;
+  NEVER push root source branch. Verify upload hashes before publishing.
+- Then dispatch tools catalog.yml forretro-trans/SRW-Z3, wait for success and
+  run verify095.py public (actual downloads, anonymous Vita/DLC, old routes).
+  Update changelog/handoff/release evidence with final results. No installation
+  has been performed; new physical-console gameplay remains unverified.
+
+**0.9.5 corrected Vita regression PASS:** All nine parity tests pass;2,456
+PS3 exact-source keys have checked native delivery.6,914 Vita UI keys include
+all1,531 mission keys/294 source messages/365 line keys and159 native titles.
+Private Vita build source bd7c48e3ca497796536b81be42e08cf28cfb52d1;
+PS3 source remains a94864f06866e77ab442f21a574c19592a111df5. Shared catalog
+hash is unchanged (173fe2d2de94324c15066c30a41a05b720a4adcd9d79ba9f42e78ecc0bb7bc51).
+Full Vita build restarted after passing tests. Package orchestration/proofs
+live under work/output/package095.py and verify095.py (private helpers).
+
 **0.9.5 validation follow-up:** PS3 full build passed and packaging is running.
 Vita preflight passed but the independent native-delivery regression caught
 Z Chips/Angels/Space Monsters conflicts. Stopped only owned Vita build process

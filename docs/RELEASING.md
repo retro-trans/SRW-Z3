@@ -12,6 +12,24 @@ private testing and public catalog enrollment are separate steps; publication,
 tags and uploads require an explicit user request.
 
 
+## Public release: 0.9.5 (2026-11-08) — enrollment incomplete
+
+Published 08:51:39 UTC, release 438133077:
+https://github.com/retro-trans/SRW-Z3/releases/tag/v0.9.5.
+12 patch-only assets cover PS3 original/0.9.3 ISO routes, hardware Vita rePatch,
+Vita3K PKG and optional PS3 DLC. All builds, local round trips, 29-DLC delivery,
+actual public Retro Trans 0.5.22 original-PKG integrations, uploaded hashes and
+actual GitHub API downloads pass. Existing releases remain unchanged.
+Private PS3 source a94864f / Vita source bd7c48e remain local; public tag6906734
+uses existing public docs. No full games/DLC/licenses or private source upload.
+
+GitHub normal download URLs return HTTP504 (including old v0.9.3). Catalog
+workflow42464714818 failed all three attempts without changing catalog data.
+Public discovery and live/cached0.9.5 route validation are still required;
+this release is published but the mandatory integration gate is NOT complete.
+No emulator installation or fresh gameplay test. See [notes](releases/0.9.5.md)
+and [validation](validation/0.9.5.md).
+
 ## Public release: 0.9.3 (2026-10-20)
 
 Published15:57:19UTC, release418584027:
