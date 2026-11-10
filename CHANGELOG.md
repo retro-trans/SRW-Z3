@@ -1,5 +1,12 @@
 # Changelog
 
+## Release documentation — 2026-11-10
+
+- Added a prominent every-update PS3/RPCS3 installation-data cleanup note to
+  v0.9.6 and the release-writing guide. Name only BLJS10256_DATA; explicitly
+  protect game DATA folders, Vita files, saves, DLC and licenses. Documentation
+  only: no game/cache deletion, rebuild, new release, or asset replacement.
+
 ## 0.9.6 — published 2026-11-08
 
 - Public PS3 + Vita release438345287 at15:49:07UTC. All12 patch-only assets

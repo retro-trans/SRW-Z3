@@ -1,5 +1,17 @@
 # Build and release numbering
 
+## Required update notice (2026-11-10)
+
+Include a prominent notice in every PS3 release: after every patch update,
+close the game/emulator, back up and delete only the installed game-data folder
+`dev_hdd0/game/BLJS10256_DATA` before starting the updated game. It is recreated
+on launch. Old installation data can override updated translations. Load an
+in-game save after a fresh boot, not an emulator save state.
+
+Never shorten this to "delete DATA": explicitly protect `PS3_GAME/USRDIR/DATA`,
+Vita DATA folders, saves, DLC (`NPJB00520`), licenses and other games. This is a
+PS3/RPCS3 instruction, not a Vita update step.
+
 PS3 builds now require the [dual-target packaging workflow](../platforms/ps3/README.md#required-dual-target-packaging-2026-09-19):
 use the hardware-wrapped snapshot for both console delivery and RPCS3, never
 the raw-ELF intermediate. The user-confirmed hardware baseline is local .15;
