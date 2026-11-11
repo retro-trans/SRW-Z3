@@ -1,5 +1,12 @@
 # Changelog
 
+## Release documentation — 2026-11-11
+
+- Expanded the public v0.9.6 PS3 DLC instructions with the complete Retro Trans
+  workflow: base-game Automatic patching, DLC field selections, automatic patch
+  discovery, output verification, EDAT installation and PS3 cache cleanup.
+  Documentation only; release assets and game builds are unchanged.
+
 ## Release documentation — 2026-11-10
 
 - Added a prominent every-update PS3/RPCS3 installation-data cleanup note to
