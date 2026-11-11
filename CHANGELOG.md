@@ -1,11 +1,33 @@
 # Changelog
 
+## Unreleased — PS3 bonus-menu fixes, 2026-11-11
+
+- Added the seven missing gift titles (native menu entries 0325–0331) to the
+  canonical English catalog and exact title-centering hooks. All 31 native
+  bonus-menu titles must now have a translation; missing entries fail checks.
+- Fixed exposed M180/M181 synopsis markers: the released hook handled separate
+  lines, but the native menu composes both lines and the reward into one string.
+  Replaced line-only entries with complete-summary, newline-delimited prefix
+  matches for all25 summaries, expanding at draw time while preserving the 256-byte
+  buffer, rewards and existing 4 KiB scratch limit.
+- Reproduced the old behavior with the shipped v0.9.6 PPC draw stub; the focused
+  tests now execute the composed buffers instead of only splitting them in
+  Python. Source-only fix; no ISO, DLC bundle, installation or release changed.
+
 ## Release documentation — 2026-11-11
 
 - Expanded the public v0.9.6 PS3 DLC instructions with the complete Retro Trans
   workflow: base-game Automatic patching, DLC field selections, automatic patch
   discovery, output verification, EDAT installation and PS3 cache cleanup.
   Documentation only; release assets and game builds are unchanged.
+
+## DLC input investigation — 2026-11-11
+
+- Compared the tester's rejected DLC0301.EDAT with the supported original:
+  equal file size/content ID, but NPD v3/free-license versus v4/local-license
+  and different encrypted content. Recorded the evidence and remaining
+  payload-equivalence uncertainty in docs/validation/ps3-dlc0301-tester-20261111.md.
+  Inputs, hash guards, game builds, installations and public assets unchanged.
 
 ## Release documentation — 2026-11-10
 

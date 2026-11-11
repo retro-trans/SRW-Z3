@@ -1,5 +1,23 @@
 # Handoff
 
+**CURRENT SOURCE FIX — PS3 bonus-menu gift report, 2026-11-11:**
+- Tester resolved the prior unsupported EDAT by installing a supported input.
+  New screenshots show Japanese gift names and exposed M180/M181 summaries.
+- Seven native gift titles 0325–0331 were missing from `bonus_scenario_menu.titles()`.
+  They are now canonical entries in bonus_scenario_menu; all 31 titles are
+  required and centered. Definitions under localization/messages remain private.
+- Reproduced marker leak with the shipped0.9.6 PPC stub: native menu passes
+  both markers plus LF/reward together, but old keys only matched each line.
+  Composed prefix hooks replace line-only entries for all25 summaries without enlarging native
+  buffers; no generic marker or unknown-string fallback was introduced.
+- Tests/check details: docs/validation/ps3-bonus-menu-20261111.md.
+  Six focused tests, three centering tests (180 PPC cases), two suffix-storage
+  tests and catalog/596 compatibility-view checks pass. Full executable
+  preflight in memory passes with6,919 entries and only7 extension bytes free
+  using the frozen0.9.6 atlas; recheck capacity on the eventual full build.
+  Source only: do not rebuild/install/publish until requested. This requires a
+  future base-game build, not just replacing the existing DLC patch ZIP.
+
 **COMPLETE — public v0.9.6, 2026-11-08:**
 - Published15:49:07UTC, release438345287:
   https://github.com/retro-trans/SRW-Z3/releases/tag/v0.9.6.

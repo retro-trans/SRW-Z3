@@ -285,7 +285,10 @@ def load_ui_hook(paths=UI_HOOK_FILES):
         out[jp] = en
         no_line_pairs.add(jp)
     import bonus_scenario_menu
-    for jp, en in bonus_scenario_menu.hooks().items():
+    bonus_hooks = bonus_scenario_menu.hooks()
+    UI_PREFIX.update(bonus_hooks)
+    bonus_hooks.update({jp: en for _, jp, en in bonus_scenario_menu.titles()})
+    for jp, en in bonus_hooks.items():
         if jp in out and out[jp] != en:
             raise ValueError('Conflicting bonus summary marker: ' + jp)
         out[jp] = en

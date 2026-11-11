@@ -2,7 +2,7 @@
 
 The native constructor (0x13d1f8) copies the summary and appends rewards into
 256 bytes. Never put expanded English in that buffer. Two short marker lines
-retain its line count; the per-line drawer expands them after composition.
+retain its line count; a draw hook expands the complete composed synopsis.
 Only the 25 distinct summaries in the 31-entry DLC menu table are touched.
 """
 import struct
@@ -68,20 +68,40 @@ def summaries():
 
 
 def hooks():
-    return {key: en for _, _, _, lines in summaries() for key, en in lines}
+    """The native constructor appends LF + reward to the complete summary.
+
+    Per-line hooks cannot match that buffer. Expand only the complete
+    LF-terminated marker pair at draw time, in the existing
+    4 KiB hook scratch area; leave the native 256-byte buffer/reward untouched.
+    Store the English once, not duplicate whole and per-line entries: the
+    translation extension must retain its existing hardware allocation.
+    """
+    result = {}
+    for _, _, _, lines in summaries():
+        key = '\n'.join(k for k, _ in lines)
+        english = '\n'.join(en for _, en in lines)
+        result[key + '\n'] = english + '\n'
+    return result
 
 
 def titles():
     cat = localization.english()
     definitions = cat.document('localization/messages/scenario_titles.json')['messages']
     translated = {d['source']: cat.text(mid) for mid, d in definitions.items()}
+    original = Path('work/EBOOT_dec.elf').read_bytes()
+    for mid, d, en in rows():
+        if d['context']['role'] != 'title':
+            continue
+        off = int(d['context']['offset'], 16)
+        raw = d['source'].encode('cp932') + b'\0'
+        assert original[off:off+len(raw)] == raw, mid
+        translated[d['source']] = en
     result = []
     for native in sources().values():
         for va, jp in native['titles']:
-            # 0325/0326 are native gift entries, not part of the installed set.
-            # All titles with accepted canonical translations opt in.
-            if jp in translated:
-                result.append((va, jp, translated[jp]))
+            assert jp in translated, 'Untranslated bonus-menu title: ' + jp
+            result.append((va, jp, translated[jp]))
+    assert len(result) == 31
     return tuple(result)
 
 
@@ -155,7 +175,7 @@ def check_ui(blob, mapping, widths):
 
 def check_elf(blob, mapping, widths):
     import eboot
-    entries = {}
+    entries, prefix_entries = {}, {}
     segs = eboot._segments(blob)
     at = eboot._off(segs, eboot.NAME_TBL)
     while True:
@@ -165,6 +185,9 @@ def check_elf(blob, mapping, widths):
         if not en & 0xc0000000:
             entries[bytes(eboot._cstr(blob,eboot._off(segs,jp)))] = bytes(
                 eboot._cstr(blob,eboot._off(segs,en)))
+        elif (en & 0xc0000000) == 0x80000000:
+            prefix_entries[bytes(eboot._cstr(blob,eboot._off(segs,jp)))] = bytes(
+                eboot._cstr(blob,eboot._off(segs,en & 0x3fffffff)))
         at += 8
     for mid, off, native, lines in summaries():
         raw = '\n'.join(key for key,_ in lines).encode('cp932')
@@ -173,11 +196,17 @@ def check_elf(blob, mapping, widths):
         for p in native['pointers']:
             assert struct.unpack_from('>I',blob,p)[0] == off+0x10000, mid
         for key,en in lines:
-            assert entries[key.encode('cp932')] == dg.encode_mixed(en,mapping), mid
             assert ink(en,mapping,widths,28) <= 975, (mid,en)
+    for key, en in hooks().items():
+        encoded = dg.encode_mixed(en, mapping, newline=b'\n')
+        assert prefix_entries[key.encode('cp932')] == encoded, key
+        assert len(encoded) + 256 < 4096, 'Expanded synopsis exceeds hook scratch'
+    for _, jp, en in titles():
+        assert entries[jp.encode('cp932')] == dg.encode_mixed(en, mapping), jp
+        assert ink(en, mapping, widths, 28) <= 620, jp
     fmt = localization.message(GROUP+':unlock_format')
     target = struct.unpack_from('>I',blob,FORMAT_POINTER)[0]
     expected = b'%d'.join(dg.encode_mixed(part,mapping) for part in fmt.split('%d'))
     assert eboot._cstr(blob,eboot._off(segs,target)) == expected
     assert ink(fmt.replace('%d','60'),mapping,widths,25) < 200
-    print('PASS: 25 DLC summaries, short native buffers, reward boundary and locked status.')
+    print('PASS: 31 DLC titles, 25 composed summaries, native buffers and rewards.')
