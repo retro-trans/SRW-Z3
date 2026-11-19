@@ -190,6 +190,8 @@ def apply(data,port):
     parity=parity_widgets.apply(data,out,port,allowed)
     import report_layout
     report_menu=report_layout.apply(data,out,port,allowed)
+    import combat_report_fixes
+    combat_reports=combat_report_fixes.apply(data,out,port,allowed)
     require(len(out)==len(data) and all(a==b or i in allowed for i,(a,b) in enumerate(zip(data,out))),
             'Widget patch changed an unrelated byte')
     return bytes(out),dict(status='native_widget_layout_candidate',source_sha256=SOURCE_SHA,
@@ -200,6 +202,7 @@ def apply(data,port):
         menu_followup=menu,
         ps3_parity=parity,
         report_menu=report_menu,
+        combat_reports=combat_reports,
         pointers_and_section_sizes_preserved=True,runtime_tested=False)
 
 

@@ -69,7 +69,7 @@ def hooks(port, executable, info, regions, native, existing, blocked=()):
     # ASSF and executable messages can be split by line before reaching the
     # draw hook. Use only aligned canonical lines; never guess reflow pairs.
     no_line_pairs={'parts_desc_hook','skill_hook','ability_hook','spirit_hook',
-                   'bonus_descriptions','destroy_quotes','activation_prompts',
+                   'bonus_descriptions','activation_prompts',
                    'weapon_requirement_runtime','trader_upgrade_text',
                    'mission_conditions_hook','song_deployment_labels',
                    'command_swap_labels','map_weapon_info'}
@@ -102,7 +102,10 @@ def hooks(port, executable, info, regions, native, existing, blocked=()):
                     continue
                 # A complete displayed widget line is safe even when short;
                 # prose fragments require the same conservative PS3 threshold.
-                if raw not in native and len(j.strip('　 ')) < 6:
+                # Retreat quotes are a reviewed line-aligned catalog. Their
+                # short second lines are complete utterances too; the native
+                # map dialogue drawer receives them separately.
+                if group!='destroy_quotes' and raw not in native and len(j.strip('　 ')) < 6:
                     continue
                 for source in {j,j.strip('　 ')}:
                     for key in (source.encode('cp932'),ui_text.converted_key(source,executable,info)):

@@ -1,5 +1,27 @@
 # Changelog
 
+## Unreleased — Vita combat report fixes, 2026-11-19
+
+- Clarified Episode 37's SR condition: the three-turn deadline starts after
+  the objective changes. Preserved Maximum Break and the optional combined
+  attacks, glossary token and three native display lines.
+- Kept the single-line Trident-yaki action description and its DLC variant on
+  one line, retaining the main-pilot target, 40 SP recovery and once-per-stage
+  restriction. Longer inventory-description variants remain separate.
+- Bound both native weapon-requirement warning layers to the shared English
+  text, with measured placement for the colored word "requirements".
+- Enabled source-matched, complete-line delivery for the retreat-quote catalog
+  on Vita. Kamille's report now reads "I can't hold out any longer...! / I'm
+  pulling back!"; this is a retreat, not a character death. Existing whole
+  message bindings remain available.
+- Aligned five Sub Order templates around their original live-number gaps,
+  fixing the overlapping Order Result digit without changing number widgets.
+- The PS3/Vita parity regression also caught the seven November 11 bonus gift
+  titles missing from Vita discovery. Enrolled their shared catalog with exact
+  native source matching.
+- Source fixes and in-memory checks only; no game build, install or release.
+  Validation details: docs/validation/vita-combat-reports-20261119.md.
+
 ## Unreleased — PS3 bonus-menu fixes, 2026-11-11
 
 - Added the seven missing gift titles (native menu entries 0325–0331) to the

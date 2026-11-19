@@ -40,7 +40,7 @@ GROUPS=('ui_hook','ui_utf8','ui_eboot','abilities','spirit_hook','skill_hook',
 # PS3's later shared UI additions were never enrolled in the Vita reader.
 # Enrollment is discovery, not unconditional replacement: prepare still requires
 # a complete, bounded native source key and rejects conflicts/control formats.
-PARITY_GROUPS=('bonus_descriptions','battle_effect_labels','command_swap_labels',
+PARITY_GROUPS=('bonus_descriptions','bonus_scenario_menu','battle_effect_labels','command_swap_labels',
         'map_weapon_info','song_deployment_labels','activation_prompts',
         'trader_upgrade_text','trader_spirit_prompts','weapon_requirement_runtime',
         'destroy_quotes','ui.ending_teaser','ui.aboard_order_labels',
@@ -682,6 +682,10 @@ def prepare(port):
         extra,battle_name_audit=battle_names.hooks(port,executable,info,regions)
         require(not set(extra).intersection(rows),'Battle nickname alias conflict')
         rows.update(extra);groups['battle_name_aliases']=len(extra)
+    import combat_report_fixes
+    extra=combat_report_fixes.hooks(port,executable,info,regions)
+    require(not set(extra).intersection(rows),'Combat warning alias conflict')
+    rows.update(extra);groups['combat_warning_aliases']=len(extra)
     original,_=load();candidate,audit=patch(original,port.width_bank,rows,birthday=birthday,literal_edits=literals,name_rows=names)
     audit['battle_names']=battle_name_audit
     if 'date_cards' in port.catalog.manifest['groups']:

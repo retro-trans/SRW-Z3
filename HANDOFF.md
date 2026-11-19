@@ -1,5 +1,18 @@
 # Handoff
 
+**CURRENT SOURCE FIX — five combat screenshots, 2026-11-19:**
+- Episode37 SR timing wording clarified; Trident-yaki's one-line action help
+  stays on one line (normal/DLC variants); Kamille retreat wording reviewed.
+- Vita warning base/accent bound with scoped aliases and measured positions;
+  all five Sub Order number gaps retain native placement. Dynamic values,
+  number widgets, colors, section lengths and pointers are preserved.
+- Vita now registers aligned complete retreat-quote lines after proving their
+  whole native source; this fixes the map dialogue path, not battle voices.
+- Bonus gift title catalog enrolled after parity audit caught the prior PS3
+  source fix missing from Vita. No PS3 code or offsets copied to Vita.
+- See docs/validation/vita-combat-reports-20261119.md. No build/install/release;
+  physical-Vita retesting remains required after an authorized future build.
+
 **CURRENT SOURCE FIX — PS3 bonus-menu gift report, 2026-11-11:**
 - Tester resolved the prior unsupported EDAT by installing a supported input.
   New screenshots show Japanese gift names and exposed M180/M181 summaries.
