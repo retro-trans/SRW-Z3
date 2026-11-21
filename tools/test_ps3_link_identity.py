@@ -122,11 +122,15 @@ class IdentityTests(unittest.TestCase):
         cls.old=SOURCE.read_bytes();cls.new=bytearray(cls.old)
         import link_background_layout as L
         L.apply(cls.new,eboot._segments(cls.new),dialogue_scene=True)
-        cls.entries={};c=CPU(cls.old);at=eboot.NAME_TBL
+        cls.entries={};c=CPU(cls.old);at=eboot.NAME_TBL;rows=[]
         while c.u32(at):
             jp,en=c.u32(at),c.u32(at+4)
+            rows.append((jp,en))
             if en<0x40000000:cls.entries[c.string(jp)]=(jp,en,c.string(en))
             at+=8
+        # New geometry lookup uses the shared first-byte index. Keep this
+        # historical fixture's payload and priority, generating only its index.
+        eboot.index_name_entries(cls.new,eboot._segments(cls.new),rows)
     def measure(self,jp,quad,pitch,patched=True,custom=None):
         c=CPU(self.new if patched else self.old);widget=0x2100000;rect=0x2101000;pointer=0x2102000
         raw=jp.encode('cp932') if custom is None else custom

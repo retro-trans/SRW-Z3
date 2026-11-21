@@ -1,5 +1,19 @@
 # Handoff
 
+**CURRENT SOURCE FIX — RPCS3 menu performance, 2026-11-21:**
+- Reporter confirmed RPCS3, but not patch version. Pilot List FPS reportedly
+  fluctuates while Japanese Pilot List and English Intermission stay at 60.
+- Local public0.9.6 diagnosis: draw-time and name-width lookups scan6937
+  entries even for encoded English/numeric misses. Both now use stable
+  first-byte buckets; exact/prefix/joined priorities and all payloads retained.
+- Index occupies guarded zero padding0x78CC00–0x78CFFF; ends before runtime
+  name helpers at0x78D000. Stub520B, geometry lookup120B; extension unchanged.
+- Focused PPC execution and existing layout checks pass; sample encoded
+  names/numbers cost57–69% fewer lookup instructions. No measured FPS claim.
+- Source only; no build/install/release. Still requires same-save/settings
+  RPCS3 comparison and physical-PS3 validation after an authorized build.
+  Details: docs/validation/ps3-menu-lookup-20261121.md.
+
 **CURRENT SOURCE FIX — five combat screenshots, 2026-11-19:**
 - Episode37 SR timing wording clarified; Trident-yaki's one-line action help
   stays on one line (normal/DLC variants); Kamille retreat wording reviewed.

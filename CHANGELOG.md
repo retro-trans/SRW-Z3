@@ -1,5 +1,21 @@
 # Changelog
 
+## Unreleased — PS3 menu lookup performance, 2026-11-21
+
+- Investigated the RPCS3 report of unstable FPS on Pilot List while the
+  Japanese version and English Intermission main screen hold 60 FPS. The
+  tester's patch version is unconfirmed; local comparison uses public 0.9.6.
+- Replaced full translation-table scans in text drawing and name-width
+  lookup with stable first-byte buckets. Preserved exact/prefix/joined match
+  priority, source buffers, translated strings and native width behavior.
+- Reused 1 KiB of guarded mapped padding for an immutable index. No extension,
+  LOAD, stack or scratch-buffer growth; existing hardware packaging stays intact.
+- Sample encoded names/numbers take 57–69% fewer PPC instructions in these
+  lookup paths. This is an instruction-count measurement, not measured FPS.
+- Source-only fix; no complete build, installation or release. RPCS3 and
+  physical-PS3 runtime confirmation remain pending. See
+  docs/validation/ps3-menu-lookup-20261121.md.
+
 ## Unreleased — Vita combat report fixes, 2026-11-19
 
 - Clarified Episode 37's SR condition: the three-turn deadline starts after

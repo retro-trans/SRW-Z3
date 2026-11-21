@@ -19,8 +19,11 @@ DEAD_NATIVE = bytes.fromhex('600000007c7d1b787fe3fb784808d77160000000388000007c6
 def lookup():
     """Exact entries only; r3 in/out, r4 and all nonvolatile registers survive."""
     p=eboot._ppc();a=eboot._Asm();e=a.emit
-    e(p['lis'](5,eboot.NAME_TBL>>16));e(p['ori'](5,5,eboot.NAME_TBL&65535))
+    e(p['lbz'](11,3,0))
+    e(p['lis'](5,eboot.NAME_INDEX>>16));e(p['ori'](5,5,eboot.NAME_INDEX&65535))
+    e(p['mulli'](6,11,4));e(p['add'](5,5,6));e(p['lwz'](5,5,0))
     a.label('entry');e(p['lwz'](6,5,0));e(p['cmpwi'](6,0));a.br('beq','done')
+    e(p['lbz'](8,6,0));e(p['cmplw'](8,11));a.br('bne','done')
     e(p['lwz'](7,5,4));e(p['lis'](8,0x4000));e(p['cmplw'](7,8));a.br('bge','next')
     e(p['mr'](8,3))
     a.label('compare');e(p['lbz'](9,6,0));e(p['lbz'](10,8,0))

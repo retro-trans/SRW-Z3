@@ -145,7 +145,7 @@ HOOK_JSTATE = BSS_PAGE + 0x1700    # joined-match state: [0] first-piece va, [4]
 # GDB server on this RPCS3 build answers nothing but the handshake, so the
 # screen is the memory viewer. None for a real build.
 HOOK_HEXPROBE = None
-HEXTBL_VA = 0x78CB00               # NAME_STUB + 0x200: 16 letter codes '0'..'f', written by name_hook
+HEXTBL_VA = 0x78CBD0               # debug digits; after the stub, before NAME_INDEX
 
 # Names that live in the executable (character/mech names in the library
 # index, proper nouns) cannot be translated by editing the data: every way
@@ -162,6 +162,7 @@ HEXTBL_VA = 0x78CB00               # NAME_STUB + 0x200: 16 letter codes '0'..'f'
 NAME_SITE = 0x140F4
 NAME_ORIG = 0x2F870000             # cmpwi cr7, r7, 0  (displaced into the stub)
 NAME_STUB = 0x78C900
+NAME_INDEX = 0x78CC00              # 256 first-byte bucket pointers; ends at runtime_names' 0x78D000
 # The 27 KB gap between the two LOAD segments filled up (hook table at
 # 432/448 entries, strings 10,992 B against 10,240). The ELF carries three
 # placeholder PT_LOAD entries (vaddr 0, size 0); one becomes a third,
@@ -607,8 +608,8 @@ def kw_stub(state_reg):
 def name_stub():
     """Draw-time name swap. On entry to 0x140f4 r3 is the cp932 char* and r7
     the count its first instruction tests; r4/r5/r6 and f1..f3 are live too.
-    The stub makes its own frame, saves the five GPRs it uses, walks the
-    table comparing the whole string, and leaves r3 on English for a hit.
+    The stub makes its own frame, saves the six GPRs it uses, walks only
+    the matching first-byte bucket, and leaves r3 on English for a hit.
     r0/r11/r12 are volatile and dead here (0x140f8 reloads r0 from LR)."""
     P = _ppc()
     A = _Asm()
@@ -657,13 +658,15 @@ def name_stub():
         A.emit(P['addi'](0, 0, 0)); A.emit(P['stb'](0, 10, 0))
         A.br('b', 'done')
     A.label('tbl')
-    A.emit(P['lis'](11, NAME_TBL >> 16)); A.emit(P['ori'](11, 11, NAME_TBL & 0xffff))
+    A.emit(P['lis'](11, NAME_INDEX >> 16)); A.emit(P['ori'](11, 11, NAME_INDEX & 0xffff))
+    A.emit(P['mulli'](4, 0, 4)); A.emit(P['add'](11, 11, 4))
+    A.emit(P['lwz'](11, 11, 0))                      # first entry for this byte, or sentinel
     A.label('loop')
     A.emit(P['lwz'](12, 11, 0))
     A.emit(P['cmpwi'](12, 0)); A.br('beq', 'done')     # end of table
     A.emit(P['lbz'](4, 12, 0))
-    A.emit(P['cmplw'](0, 4)); A.br('bne', 'next')      # cheap reject on byte 0
-    A.emit(P['mr'](5, 8)); A.emit(P['mr'](6, 12))
+    A.emit(P['cmplw'](0, 4)); A.br('bne', 'done')      # stable buckets: a different byte ends this search
+    A.emit(P['addi'](5, 8, 1)); A.emit(P['addi'](6, 12, 1))  # byte 0 already matched
     A.emit(P['lwz'](12, 11, 4))                        # English va; bit30 = joined entry
     A.emit(P['andis_'](9, 12, 0x4000)); A.br('bne', 'jcmp')
     A.label('cmp')
@@ -743,6 +746,54 @@ def name_stub():
     code = A.code()
     back = (NAME_SITE + 4 - (NAME_STUB + len(code))) & 0x03fffffc
     return code + struct.pack('>I', 0x48000000 | back)
+
+
+def index_name_entries(b, segs, entries):
+    """Emit stable first-byte buckets without growing the table or extension.
+
+    Keep relative order inside each bucket: prefix/joined/exact conflicts
+    must select the same first match as the former full-table scan.
+    Empty buckets point at the existing sentinel. The index is immutable
+    data in verified mapped padding, not a cache of mutable text buffers.
+    """
+    at = _off(segs, NAME_INDEX)
+    if _off(segs, NAME_INDEX + 1023) != at + 1023:
+        raise SystemExit('name-hook index is not contiguous mapped storage')
+    if NAME_TBL + 8 * (len(entries) + 1) > NAME_STR:
+        raise SystemExit('name-hook table exceeds reserved storage')
+    if any(b[at:at + 256 * 4]):
+        raise SystemExit('name-hook index padding is not empty')
+    tagged = [(b[_off(segs, jp)], jp, en) for jp, en in entries]
+    tagged.sort(key=lambda row: row[0])
+    sentinel = NAME_TBL + len(entries) * 8
+    starts = [sentinel] * 256
+    t = _off(segs, NAME_TBL)
+    for i, (first, jp, en) in enumerate(tagged):
+        if starts[first] == sentinel:
+            starts[first] = NAME_TBL + i * 8
+        struct.pack_into('>II', b, t + i * 8, jp, en)
+    struct.pack_into('>II', b, t + len(entries) * 8, 0, 0)
+    struct.pack_into('>256I', b, at, *starts)
+
+
+def check_name_index(b, segs):
+    """Check bucket boundaries and pointer validity in a completed ELF."""
+    at = NAME_TBL
+    previous = -1
+    starts = {}
+    while True:
+        assert at + 8 <= NAME_STR, 'name table exceeds reserved storage'
+        jp, en = struct.unpack_from('>II', b, _off(segs, at))
+        if not jp:
+            assert en == 0
+            break
+        first = b[_off(segs, jp)]
+        assert first >= previous, 'name table is not bucket-sorted'
+        starts.setdefault(first, at)
+        previous = first
+        at += 8
+    actual = struct.unpack_from('>256I', b, _off(segs, NAME_INDEX))
+    assert actual == tuple(starts.get(i, at) for i in range(256)), 'invalid name bucket index'
 
 
 def _encode_marked(en, mapping):
@@ -887,7 +938,7 @@ def name_hook(b, segs, names, mapping):
                 tail_at.setdefault(enc[i:], eva + i)
             cur += len(enc)
         english_at[enc] = eva
-    # Pass 3: the table, in the original order.
+    # Pass 3: build original priority order, then stable first-byte buckets.
     for jp, jva, enc in rows:
         if jva is None:
             jva = keys_at[key_bytes[jp]]
@@ -897,17 +948,15 @@ def name_hook(b, segs, names, mapping):
     t = _off(segs, NAME_TBL)
     if t + 8 * (len(entries) + 1) > strings_at:
         raise SystemExit('name-hook table does not fit before its strings')
-    for i, (jva, eva) in enumerate(entries):
-        struct.pack_into('>II', b, t + 8 * i, jva, eva)
-    struct.pack_into('>II', b, t + 8 * len(entries), 0, 0)
+    index_name_entries(b, segs, entries)
     if HOOK_HEXPROBE:
         ho = _off(segs, HEXTBL_VA)
         for i, ch in enumerate("0123456789abcdef "):     # 17th: the space, for the lead-in
             struct.pack_into('>H', b, ho + 2 * i, mapping[ch])
     stub = name_stub()
-    so = NAME_STUB - segs[0]['va']
-    if so + len(stub) > NAME_TBL - segs[0]['va']:
-        raise SystemExit('name-hook stub overruns the table')
+    so = _off(segs, NAME_STUB)
+    if NAME_STUB + len(stub) > (HEXTBL_VA if HOOK_HEXPROBE else NAME_INDEX):
+        raise SystemExit('name-hook stub overruns its reserved code gap')
     b[so:so + len(stub)] = stub
     site = NAME_SITE - segs[0]['va']
     if struct.unpack_from('>I', b, site)[0] != NAME_ORIG:
@@ -1731,6 +1780,7 @@ def verify(orig, new, names, mapping, vwf=None):
         assert w & 0xFC000003 == 0x48000000 and NAME_SITE + (w & 0x03fffffc) == NAME_STUB
         ss = NAME_STUB - osegs[0]["va"]
         assert new[ss:ss + len(name_stub())] == name_stub()
+        check_name_index(new, segs)
     if COMMAND_ENABLE and COMMAND_FACE == "vwf":
         try:
             t = unicode_table(orig, osegs)
