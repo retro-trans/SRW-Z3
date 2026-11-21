@@ -14,7 +14,7 @@ incoming - outside files that need agent to look into
 - Always write change log
 - If user told you to remember anything write it down here, make sure to ask user if the new one conflict with old one
 - Be conscious of subscription limit before creating sub-agents
-- When using emulator turn the volume down to zero
+- Mute emulator audio only while the agent is testing. Restore the prior volume afterward; do not mute when preparing or handing the game to the user for testing.
 - For console game: make sure the patch only modify things around real hardware boundary, if not sure document any change that could break the game when running on real hardware
 - Keep only latest version output, the other versions keep as xdelta (dcp for dreamcast) but only at most 10 recent version
 

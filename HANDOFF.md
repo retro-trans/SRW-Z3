@@ -1,8 +1,24 @@
 # Handoff
 
-**CURRENT TEST BUILD — PS3 0.9.7, 2026-11-21:**
+**PUBLIC RELEASE — PS3 0.9.7, 2026-11-21:**
+- User explicitly requested publication; published at 2026-11-21T10:23:09Z:
+  https://github.com/retro-trans/SRW-Z3/releases/tag/v0.9.7 (release 453606917).
+- Eight uploaded patch-only assets match local names, sizes and SHA-256.
+  Source 97b289f is private; public tag 6906734 contains established public docs.
+- Both ISO round trips and all 29 DLC delivery checks pass with Retro Trans 0.5.23.
+  Local snapshot 220 files; per-file sets 220 original + 145 previous, all verified.
+- Catalog run 44894109620 succeeded (catalog commit 0db2143). All eight actual
+  public downloads, live/cached routes, anonymous Vita 0.9.6 discovery and
+  public DLC delivery pass; earlier release asset identities are unchanged.
+  See docs/validation/0.9.7.md and docs/releases/0.9.7.md.
+- No new Vita build: retain public Vita 0.9.6. FPS/hardware gameplay unverified.
+- Mute only during agent testing; restore afterward, not for user handoff.
+  Previous live restoration was interrupted by Escape and remains unconfirmed.
+
+**Local build history — PS3 0.9.7, 2026-11-21:**
 - User explicitly requested a local test build for the RPCS3 Pilot List report.
-  Build and full audit passed; no release, upload or Vita build authorized.
+  Build and full audit passed; publication was later explicitly authorized above.
+  No Vita build was requested.
 - Source output: work/output/build_0.9.7_ps3_test4; log:
   work/output/ps3-0.9.7-build-test4.log. Includes indexed lookup, shared text
   and PS3 bonus-menu fixes. All 2,119 audited source variants translated.

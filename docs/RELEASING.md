@@ -24,6 +24,18 @@ private testing and public catalog enrollment are separate steps; publication,
 tags and uploads require an explicit user request.
 
 
+## Public release: 0.9.7 (2026-11-21)
+
+Published PS3-only release: https://github.com/retro-trans/SRW-Z3/releases/tag/v0.9.7.
+Eight patch-only assets, original and 0.9.6 ISO routes, matching 29-pack DLC bundle.
+Local full round trips, delivery cases, publication validator and uploaded hashes
+pass using Retro Trans 0.5.23. All actual public downloads, live/cached routes,
+anonymous Vita discovery and public DLC delivery pass. Catalog workflow
+44894109620 succeeded at 0db21435305b90404b12c518f54d6c01aa447255;
+see [validation](validation/0.9.7.md) and [notes](releases/0.9.7.md).
+Vita remains at 0.9.6. No measured FPS or physical-gameplay claim. Private source
+97b289f; public tag 6906734. No source, ISO, EDAT or license upload.
+
 ## Public release: 0.9.6 (2026-11-08)
 
 Published15:49:07UTC, release438345287:

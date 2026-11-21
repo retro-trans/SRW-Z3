@@ -1,5 +1,23 @@
 # Changelog
 
+## PS3 0.9.7 — published, 2026-11-21
+
+- Published the explicitly requested PS3 release with eight patch-only assets:
+  original-to-0.9.7 and 0.9.6-to-0.9.7 ISO deltas, standard verification files,
+  and the matching optional PS3 DLC profile/bundle/validation.
+- Both complete ISO round trips passed. All 29 DLC patch round trips and
+  delivery cases passed. Retro Trans 0.5.23 publication checks passed.
+- Preserved existing public releases; notes link Vita users to 0.9.6.
+  No Vita build or private-source/full-game upload.
+- Included the complete automatic DLC guide and precise BLJS10256_DATA
+  cleanup warning. RPCS3 FPS improvement and physical gameplay remain unverified.
+- Recorded the user's audio preference: mute only while the agent tests,
+  restore prior volume afterward, and do not mute the user's test session.
+- All eight actual public downloads, full release reader, live/cached update
+  routes, anonymous Vita discovery and public DLC delivery passed. Catalog
+  workflow 44894109620 succeeded; prior release identities remain unchanged.
+  See docs/validation/0.9.7.md.
+
 ## PS3 0.9.7 — local test build, 2026-11-21
 
 - Built and installed the authorized PS3 candidate, including the menu lookup
