@@ -1,6 +1,26 @@
 # Handoff
 
-**CURRENT SOURCE FIX — RPCS3 menu performance, 2026-11-21:**
+**CURRENT TEST BUILD — PS3 0.9.7, 2026-11-21:**
+- User explicitly requested a local test build for the RPCS3 Pilot List report.
+  Build and full audit passed; no release, upload or Vita build authorized.
+- Source output: work/output/build_0.9.7_ps3_test4; log:
+  work/output/ps3-0.9.7-build-test4.log. Includes indexed lookup, shared text
+  and PS3 bonus-menu fixes. All 2,119 audited source variants translated.
+- Hardware package: work/output/ps3_hardware_0.9.7_test1; all 554 disc files
+  verified, two-LOAD layout/code permissions and exact RPCS3 SELF extraction pass.
+- Derived snapshot installed into E:/Projects/SRW Z3/game: all 220 hashes
+  match, 48 saves unchanged. Backup/cache:
+  work/install_backups/0.9.7_20261121_164258/install_audit.json.
+- Shared Episode 37 line shortened to fit numbered PS3 variants; actual
+  variant-generator regression now covers prefixes. Roughly 6 KiB extension
+  headroom without growing memory limits; immutable suffix storage verified.
+- Tester bundle: work/output/SRW-Z3-PS3-0.9.7-test.zip (about 21 MB).
+  Apply xdelta to the English PS3 0.9.6 ISO; full ISO round-trip verified.
+  README/checksums/receipt included. Details: docs/validation/ps3-0.9.7-test.md.
+- Still needs same-save/settings RPCS3 Pilot List FPS comparison and hardware
+  gameplay confirmation. First launch rebuilds the game install cache.
+
+**Source background — RPCS3 menu performance, 2026-11-21:**
 - Reporter confirmed RPCS3, but not patch version. Pilot List FPS reportedly
   fluctuates while Japanese Pilot List and English Intermission stay at 60.
 - Local public0.9.6 diagnosis: draw-time and name-width lookups scan6937
@@ -14,7 +34,7 @@
   RPCS3 comparison and physical-PS3 validation after an authorized build.
   Details: docs/validation/ps3-menu-lookup-20261121.md.
 
-**CURRENT SOURCE FIX — five combat screenshots, 2026-11-19:**
+**Source background — five combat screenshots, 2026-11-19:**
 - Episode37 SR timing wording clarified; Trident-yaki's one-line action help
   stays on one line (normal/DLC variants); Kamille retreat wording reviewed.
 - Vita warning base/accent bound with scoped aliases and measured positions;
@@ -27,7 +47,7 @@
 - See docs/validation/vita-combat-reports-20261119.md. No build/install/release;
   physical-Vita retesting remains required after an authorized future build.
 
-**CURRENT SOURCE FIX — PS3 bonus-menu gift report, 2026-11-11:**
+**Source background — PS3 bonus-menu gift report, 2026-11-11:**
 - Tester resolved the prior unsupported EDAT by installing a supported input.
   New screenshots show Japanese gift names and exposed M180/M181 summaries.
 - Seven native gift titles 0325–0331 were missing from `bonus_scenario_menu.titles()`.

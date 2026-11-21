@@ -39,5 +39,36 @@ class HookSuffixTests(unittest.TestCase):
         self.assertEqual(struct.unpack_from('>I',raw,0x41ec)[0],0x89290000)
         self.assertEqual(struct.unpack_from('>I',raw,0x4488)[0],0x880b0000)
 
+    def test_resident_suffix_sharing_respects_owned_copy_exclusions(self):
+        root=Path('work/output/build_0.9.6_ps3')
+        original=bytearray((root/'EBOOT.BIN').read_bytes())
+        mapping=json.loads((root/'pairs.json').read_text())
+        segs=eboot._segments(original)
+        parent='甲乙丙丁甲乙丙丁'
+        child='丁甲乙丙丁'
+        # A controlled immutable native fixture; production still finds and
+        # checks real resident keys. Put a NUL on both sides for native search.
+        va=0x78e000;at=eboot._off(segs,va)
+        raw=parent.encode('cp932')+b'\0'
+        original[at-1:at+len(raw)]=b'\0'+raw
+        for forced in (False,True):
+            b=bytearray(original)
+            struct.pack_into('>I',b,eboot._off(segs,eboot.NAME_SITE),eboot.NAME_ORIG)
+            own={child} if forced else set()
+            with patch.object(eboot,'load_ui_hook',return_value={child:'Short'}), \
+                 patch.object(eboot,'UI_OWN_COPY',own), \
+                 patch.object(eboot,'UI_KEY_VWF',set()):
+                count,skip,*_=eboot.name_hook(b,segs,{parent:'Long'},mapping)
+            self.assertEqual((count,skip),(2,0))
+            rows={}
+            for i in range(count):
+                key,_=struct.unpack_from('>II',b,eboot._off(segs,eboot.NAME_TBL)+8*i)
+                rows[bytes(eboot._cstr(b,eboot._off(segs,key)))]=key
+            pointer=rows[child.encode('cp932')]
+            if forced:self.assertGreaterEqual(pointer,eboot.EXT_VA)
+            else:self.assertEqual(pointer,va+len(parent.encode('cp932'))-len(child.encode('cp932')))
+            self.assertEqual(b[at:at+len(raw)],raw)
+            self.assertEqual(b[:512],original[:512])
+
 
 if __name__=='__main__':unittest.main()

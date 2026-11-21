@@ -901,8 +901,21 @@ def name_hook(b, segs, names, mapping):
     # Strings are byte-addressed, unlike the aligned pointer table. Do not
     # spend thousands of bytes on padding that neither reader requires.
     keys_at, key_tails = {}, {}
+    # Resident keys already approved above are immutable lookup inputs.
+    # Their complete NUL-terminated suffixes can also serve shorter keys.
+    # Never share a key explicitly marked for an owned copy or VWF encoding;
+    # those exclusions protect labels changed later in this patch pipeline.
+    resident_tails = {}
+    must_own = {key_bytes[jp] for jp in key_bytes if jp in UI_OWN_COPY or jp in UI_KEY_VWF}
+    for jp, jva, _ in rows:
+        if jva is not None:
+            nb = bytes(_cstr(b, _off(segs, jva))) + NUL
+            for i in range(len(nb) - 1):
+                resident_tails.setdefault(nb[i:], jva + i)
     for nb in sorted(set(key_bytes.values()), key=lambda raw: (-len(raw), raw)):
         jva = key_tails.get(nb)
+        if jva is None and nb not in must_own:
+            jva = resident_tails.get(nb)
         if jva is None:
             if cur + len(nb) > limit:
                 raise SystemExit('name-hook Japanese does not fit the EXT segment '
@@ -1381,7 +1394,11 @@ def command_labels(b, segs, labels, cur, mapping=None, widths=None, window=True,
         raise SystemExit("command-menu anchor %r not found exactly once" % COMMAND_ANCHOR)
     lo, hi = a, min(rod_hi, a + COMMAND_SPAN)
     in_place, repointed, stayed = 0, 0, []
-    for jp, en in labels.items():
+    # Non-command labels have no order-dependent legacy pad allocation.
+    # Place longer English first so intern_text can reuse complete suffixes
+    # instead of storing short labels before their containing strings.
+    ordered = labels.items() if window or pad is not None else sorted(labels.items(), key=lambda row: (-len(row[1]), row[0]))
+    for jp, en in ordered:
         key = NUL + jp.encode("utf-8") + NUL
         if window:
             m = b.find(key, lo, hi)

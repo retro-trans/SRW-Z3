@@ -1,5 +1,24 @@
 # Changelog
 
+## PS3 0.9.7 — local test build, 2026-11-21
+
+- Built and installed the authorized PS3 candidate, including the menu lookup
+  optimization and pending shared-text and bonus-menu corrections.
+- Kept the existing executable memory limits: reused exact suffixes from
+  immutable resident keys, with forced-owned/VWF exclusions, and improved
+  non-command UTF-8 allocation order. Roughly 6 KiB of extension space remains.
+- Shortened Episode 37's SR line while retaining goal-change timing, Maximum
+  Break and all three rows. Regression now covers actual numbered variants;
+  all 1,152 additional canonical mission display lines fit the PS3 limit.
+- Full build audit passed, including 2,119 source variants and 12,900 PPC
+  centering cases. Hardware-layout packaging verified all 554 disc files.
+- Installed the wrapped snapshot into game/: 220 matching file hashes, all
+  48 saves unchanged, prior files/cache retained in the installation backup.
+- Prepared a local 0.9.6-to-0.9.7 xdelta tester bundle (about 21 MB), with
+  instructions/checksums; full ISO round-trip and ZIP integrity verified.
+- FPS improvement and physical-PS3 gameplay still need runtime confirmation.
+  No GitHub release or upload. See docs/validation/ps3-0.9.7-test.md.
+
 ## Unreleased — PS3 menu lookup performance, 2026-11-21
 
 - Investigated the RPCS3 report of unstable FPS on Pilot List while the

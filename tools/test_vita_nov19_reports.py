@@ -100,8 +100,20 @@ class CombatReports(unittest.TestCase):
         mid='mission_conditions_all:r_2037e0397ecc64b6'
         en=self.port.catalog.text(mid)
         self.assertIn('$$プラン１０５６　コダールｉ$$',en)
-        self.assertIn('Within 3 turns after the objective changes,',en)
+        self.assertIn('Within 3 turns of the new goal,',en)
         self.assertIn('using Maximum Break.',en)
+        # Shared wording must also fit PS3's narrower mission-condition box.
+        import json
+        from intermission_layout import ink
+        root=Path(__file__).resolve().parents[1]/'work/output/build_0.9.6_ps3'
+        mapping=json.loads((root/'pairs.json').read_text())
+        widths={int(k):v for k,v in json.loads((root/'widths.json').read_text()).items()}
+        import mission_conditions
+        row=dict(jp=self.port.catalog.definition(mid)['source'],
+                 en=self.port.text(en),role='sr')
+        for variant in mission_conditions.expand([row]):
+            for line in variant['en'].splitlines():
+                self.assertLess(ink(line,mapping,widths,28),850)
         self.assertEqual(len(en.splitlines()),3)
         for line in self.port.text(en).splitlines():
             self.assertLess(sum(self.port.widths.get(c,32) for c in line)*28/32,1000)
