@@ -1,0 +1,33 @@
+{
+  "game_id": "srw-z3-jigoku-ps3",
+  "game_name": "Super Robot Taisen Z3: Jigoku-hen (PS3)",
+  "platform": "PS3",
+  "version": "0.9.9",
+  "application_version": "01.02",
+  "schema_version": 1,
+  "prerelease": true,
+  "patches": [
+    {
+      "patch": "SRW-Z3-PS3-English-0.9.9-update1.02-test1-from-original.xdelta",
+      "edition": "jp-bljs10256",
+      "language": "en",
+      "source_version": "original",
+      "source_format": "iso",
+      "target_format": "iso",
+      "source_sha256": "1b45cdd1651b98fe24b544223488289790ae87d5f82f1db272285fb4e4dffa89",
+      "source_bytes": 4431872000,
+      "target_sha256": "e7b222a2c8973bf7837ff0594782fbe66f6e709d2bfdb12dfd5e13d1278b52da",
+      "target_bytes": 5045354496,
+      "patch_sha256": "15da578f8f1949464c93910a6b46bfadf1c1cd9238746f5362f8b81db7392409",
+      "patch_bytes": 154916607
+    }
+  ],
+  "package_ids": [
+    {
+      "platform": "PS3",
+      "kind": "title-id",
+      "id": "BLJS10256"
+    }
+  ],
+  "note": "Published 0.9.9 prerelease: combined English/application 1.02 test1; RPCS3 startup/attract demo only; physical PS3 unverified."
+}

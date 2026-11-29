@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.9.9 prerelease publication — 2026-11-29
+
+- User authorized publishing the combined English/application 1.02 test1 build.
+  Publish as a prerelease; 0.9.7 remains the stable application 1.00 option.
+- Tester reports the previous translation works without the separately
+  installed official 1.02 update. This is not console validation of 0.9.9.
+- Release assets contain the verified test1 xdelta, a hash-checking installer
+  ZIP, build manifest, validation scope and SHA-256 checksums. The ISO payload
+  is unchanged; package documentation now identifies the public prerelease.
+
+
 ## PS3 0.9.7 — published, 2026-11-21
 
 - Published the explicitly requested PS3 release with eight patch-only assets:

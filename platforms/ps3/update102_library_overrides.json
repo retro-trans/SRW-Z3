@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "application_version": "01.02",
+  "archives": {
+    "MTZKN_KW.CPK": {
+      "base_sha256": "ad39edee49819d0bb1a4efec8a9eddabeff8983c2943273b15cc5ccf6b6ae54c",
+      "update_sha256": "a3d6022f9414810949ba736e5447385d7100695e09ffbc18a2d322bb68a6dd23",
+      "frozen_sha256": "534cc3ab982f1b0c5ab29fbf730581fe638a52539757c0423504fa0f1ef0d0fb"
+    },
+    "MTZKN_PT.CPK": {
+      "base_sha256": "091e10f8d59ca3727b6a4adcfa61e19a42c19d8b03f6a0e39e3ef8dffdebad08",
+      "update_sha256": "497b202860c7a8be2441cb71dfbc60199d89ba5e8da8dccc199b4fe4916a96a3",
+      "frozen_sha256": "6586b3b831eaf1f0fa62f9d0dbbaa3240348db8b783e23a7d0bebe871c11597e"
+    }
+  },
+  "entries_reviewed": 9,
+  "description_fields_reviewed": 14,
+  "review_stages": [
+    "accuracy",
+    "editorial",
+    "proofreading"
+  ],
+  "reviews": [
+    {
+      "archive": "MTZKN_KW.CPK",
+      "member": 12,
+      "field": "DSCR",
+      "base_source_sha256": "299b4fa9c476688512747267f946430d95f84aa475b653bf153ce32cb8ddca4b",
+      "update_source_sha256": "62c396c67e8cadc0921250630ff6b3200204203e20a26f55176cbd42e706cf7f",
+      "base_en_sha256": "75797850872bd1185b21da019da5ecc55cc6f07cd6a7db7ffe5806acd4bd4123",
+      "frozen_payload_sha256": "ca10d78f6ec8e7c0e28588a011314cb561be86f527994303e361707b107456c2",
+      "reason": "ADW: source conjugation, punctuation and line wrapping corrected; existing English already covers the full intended meaning.",
+      "frozen_matches_current": true
+    },
+    {
+      "archive": "MTZKN_KW.CPK",
+      "member": 12,
+      "field": "DSC2",
+      "base_source_sha256": "299b4fa9c476688512747267f946430d95f84aa475b653bf153ce32cb8ddca4b",
+      "update_source_sha256": "62c396c67e8cadc0921250630ff6b3200204203e20a26f55176cbd42e706cf7f",
+      "base_en_sha256": "75797850872bd1185b21da019da5ecc55cc6f07cd6a7db7ffe5806acd4bd4123",
+      "frozen_payload_sha256": "ca10d78f6ec8e7c0e28588a011314cb561be86f527994303e361707b107456c2",
+      "reason": "ADW: source conjugation, punctuation and line wrapping corrected; existing English already covers the full intended meaning.",
+      "frozen_matches_current": true
+    },
+    {
+      "archive": "MTZKN_KW.CPK",
+      "member": 22,
+      "field": "DSCR",
+      "base_source_sha256": "2dbd88d6645feec56fbb40dc97a98691d3a0a43210d945d8dedc9320b9fda484",
+      "update_source_sha256": "c92d8542b9abbfda0b67679bd660f61947aa8348a052fd1441008c4a945299ec",
+      "base_en_sha256": "bba87f09627133135a6861b619f73fc212f1f866271261cf64d8b4a462d46b57",
+      "frozen_payload_sha256": "cb0379c1c923b7a0b0c18f4325b6c5a6a039e978f6d422c06d25c04c16c22e0d",
+      "reason": "ZEXIS: official source changes audit to inspection/oversight authority. Use inspect and take action against other units; preserve the independent-action right.",
+      "frozen_matches_current": true,
+      "en": "The independent unit that fought through ADW's Destruction Incident and Regeneration War.\nIt was organised during the Destruction Incident by Elgan Roadick, representative of the UN Peacekeeping Council.\nShort for 'Z EXtra International Savers', meaning 'special international rescue team'.\nAfter the spacequake 'Calamity Birth', members of ZEUTH displaced from UCW joined it as well.\nIt was disbanded once after the Destruction Incident ended, then reformed - at which point it was made an independent external unit with the right to act on its own and to inspect and take action against other units within the Earth Federation.\nAcross both inter-dimensional wars, the Destruction Incident and the Regeneration War, it struck down the enemy leadership of many organisations and brought the fighting to an end.",
+      "measured_max_line_px": 1133.44
+    },
+    {
+      "archive": "MTZKN_KW.CPK",
+      "member": 22,
+      "field": "DSC2",
+      "base_source_sha256": "2dbd88d6645feec56fbb40dc97a98691d3a0a43210d945d8dedc9320b9fda484",
+      "update_source_sha256": "c92d8542b9abbfda0b67679bd660f61947aa8348a052fd1441008c4a945299ec",
+      "base_en_sha256": "bba87f09627133135a6861b619f73fc212f1f866271261cf64d8b4a462d46b57",
+      "frozen_payload_sha256": "cb0379c1c923b7a0b0c18f4325b6c5a6a039e978f6d422c06d25c04c16c22e0d",
+      "reason": "ZEXIS: official source changes audit to inspection/oversight authority. Use inspect and take action against other units; preserve the independent-action right.",
+      "frozen_matches_current": true,
+      "en": "The independent unit that fought through ADW's Destruction Incident and Regeneration War.\nIt was organised during the Destruction Incident by Elgan Roadick, representative of the UN Peacekeeping Council.\nShort for 'Z EXtra International Savers', meaning 'special international rescue team'.\nAfter the spacequake 'Calamity Birth', members of ZEUTH displaced from UCW joined it as well.\nIt was disbanded once after the Destruction Incident ended, then reformed - at which point it was made an independent external unit with the right to act on its own and to inspect and take action against other units within the Earth Federation.\nAcross both inter-dimensional wars, the Destruction Incident and the Regeneration War, it struck down the enemy leadership of many organisations and brought the fighting to an end.",
+      "measured_max_line_px": 1133.44
+    },
+    {
+      "archive": "MTZKN_KW.CPK",
+      "member": 57,
+      "field": "DSCR",
+      "base_source_sha256": "db30e51f3ba9338cfad7c02f9754f306aee2eea95edb3e48d33bd445d60c2775",
+      "update_source_sha256": "a96fdd7f16da7840e23486e6de067e1831ff55df27d201a47d3416e8667d1810",
+      "base_en_sha256": "2f1da0e912329769255ff809f9c2cb71726fca9fd17a23a2a00b87fccf12a9c1",
+      "frozen_payload_sha256": "0a7e4a3988b45815c9500951912d1441b3a035ce940956b6baaf32f8b5be9479",
+      "reason": "ZAFT: source spelling of Alliance corrected; existing English already spells Alliance correctly.",
+      "frozen_matches_current": true
+    },
+    {
+      "archive": "MTZKN_KW.CPK",
+      "member": 57,
+      "field": "DSC2",
+      "base_source_sha256": "db30e51f3ba9338cfad7c02f9754f306aee2eea95edb3e48d33bd445d60c2775",
+      "update_source_sha256": "a96fdd7f16da7840e23486e6de067e1831ff55df27d201a47d3416e8667d1810",
+      "base_en_sha256": "2f1da0e912329769255ff809f9c2cb71726fca9fd17a23a2a00b87fccf12a9c1",
+      "frozen_payload_sha256": "0a7e4a3988b45815c9500951912d1441b3a035ce940956b6baaf32f8b5be9479",
+      "reason": "ZAFT: source spelling of Alliance corrected; existing English already spells Alliance correctly.",
+      "frozen_matches_current": true
+    },
+    {
+      "archive": "MTZKN_KW.CPK",
+      "member": 86,
+      "field": "DSC2",
+      "base_source_sha256": "007b325da61b6f36a8f7e49dd74ed179d2e98c0e460d2b54782f86831337df64",
+      "update_source_sha256": "12424b1213347220e512437715a2dfbe3d87236d909c7e838bc7be8c7c74328a",
+      "base_en_sha256": "42b672f69ffcd7bd7c0adf48f63c712a5857b4701a580abafab00d722bcb8184",
+      "frozen_payload_sha256": "ad599034b5f7f37a4a6d9fbd9a9d0b5337d72768635eb640e978581ec8856c07",
+      "reason": "Emperor Lelouch: leading paragraph indentation restored; no English meaning change.",
+      "frozen_matches_current": true
+    },
+    {
+      "archive": "MTZKN_KW.CPK",
+      "member": 103,
+      "field": "DSC2",
+      "base_source_sha256": "7588fb14dab27122746e85fd02463270ac8cb9f445ca388ee615fc0ecec1c08f",
+      "update_source_sha256": "a26c7ba1f093b222ee35761b3f2e06de225e5a7b2f211361c6ee6e053d9fcf76",
+      "base_en_sha256": "603bdee110cdff565189731c02ba02d60e02f27382ecb754e56e1564d779aba9",
+      "frozen_payload_sha256": "9414822c0c4df759ff8a9506903f682209e6438d5146729ccc909aa8d2bbd8fe",
+      "reason": "Eternity Flat: source particle omission and resulting line wrapping corrected; existing choice between slow extinction and war against Baal remains accurate. Pre-existing rationale phrasing noted in review document.",
+      "frozen_matches_current": true
+    },
+    {
+      "archive": "MTZKN_KW.CPK",
+      "member": 126,
+      "field": "DSCR",
+      "base_source_sha256": "ae5b8ab656a5aed35fb802e346d88b31b6ce8280e669ec1e1593dbdb700fd4b8",
+      "update_source_sha256": "03ee3f5a8e385700d5f06b32f806a7cbf7b65d9ca2ce61afdb5f935e706250b0",
+      "base_en_sha256": "5e03f33d152ff7669849a91092846455c1733eaa3a1c739cde42c88906332077",
+      "frozen_payload_sha256": "46292a4ffd4fbb10b3691861fe053f26451de7ff80b112fefe4732cd56ad9bf4",
+      "reason": "Geass Order: Japanese spelling of Jeremiah Gottwald corrected; existing English already uses the glossary spelling Gottwald.",
+      "frozen_matches_current": true
+    },
+    {
+      "archive": "MTZKN_KW.CPK",
+      "member": 126,
+      "field": "DSC2",
+      "base_source_sha256": "ae5b8ab656a5aed35fb802e346d88b31b6ce8280e669ec1e1593dbdb700fd4b8",
+      "update_source_sha256": "03ee3f5a8e385700d5f06b32f806a7cbf7b65d9ca2ce61afdb5f935e706250b0",
+      "base_en_sha256": "5e03f33d152ff7669849a91092846455c1733eaa3a1c739cde42c88906332077",
+      "frozen_payload_sha256": "46292a4ffd4fbb10b3691861fe053f26451de7ff80b112fefe4732cd56ad9bf4",
+      "reason": "Geass Order: Japanese spelling of Jeremiah Gottwald corrected; existing English already uses the glossary spelling Gottwald.",
+      "frozen_matches_current": true
+    },
+    {
+      "archive": "MTZKN_PT.CPK",
+      "member": 17,
+      "field": "DSCR",
+      "base_source_sha256": "80589f97fec0594297eb2366b33f67c0318cb3f9787b873083c436e263e700c4",
+      "update_source_sha256": "296355ca53eb90aca1c545228d7497ded1c173cb4b820e54ec863dd25e9dea35",
+      "base_en_sha256": "5c663f72c463c2ab43860cbe3679e9f16fae6c4d35b66b363c6762707ce39d3c",
+      "frozen_payload_sha256": "f3c4a2c7bb66036fc1c3a96b606ae8e7a87a0bf015a88f5967b810ebff2b58e9",
+      "reason": "Zero-Hachi: duplicated syllable in support removed; existing English already states the support role correctly.",
+      "frozen_matches_current": true
+    },
+    {
+      "archive": "MTZKN_PT.CPK",
+      "member": 17,
+      "field": "DSC2",
+      "base_source_sha256": "80589f97fec0594297eb2366b33f67c0318cb3f9787b873083c436e263e700c4",
+      "update_source_sha256": "296355ca53eb90aca1c545228d7497ded1c173cb4b820e54ec863dd25e9dea35",
+      "base_en_sha256": "5c663f72c463c2ab43860cbe3679e9f16fae6c4d35b66b363c6762707ce39d3c",
+      "frozen_payload_sha256": "f3c4a2c7bb66036fc1c3a96b606ae8e7a87a0bf015a88f5967b810ebff2b58e9",
+      "reason": "Zero-Hachi: duplicated syllable in support removed; existing English already states the support role correctly.",
+      "frozen_matches_current": true
+    },
+    {
+      "archive": "MTZKN_PT.CPK",
+      "member": 376,
+      "field": "DSC2",
+      "base_source_sha256": "1cca576a5cba1713ec2a75b0ce5207a5694cd5819400ce006245e04580bcc5bf",
+      "update_source_sha256": "361413b136d33a592d1522371e5957f0bd387acbaaf467ff877c9e00fe8b0c34",
+      "base_en_sha256": "91703b47093622f2dc37f6a2ab38d8e715f5a1fe1f343bce237f7e8fb0888d91",
+      "frozen_payload_sha256": "e1fedc65d147cfd52647ca9ae5edef0db60ba3910e96034f95f53bc39d62671a",
+      "reason": "Yunoha: source typo in the phrase about sinking into grief corrected; existing English conveys the grief and recovery. Separate pre-existing training wording issue noted in review document.",
+      "frozen_matches_current": true
+    },
+    {
+      "archive": "MTZKN_PT.CPK",
+      "member": 379,
+      "field": "DSC2",
+      "base_source_sha256": "8f27fac63c2f082d84df2c6937f0b09ef5aa52033e1614bff38d52ba28c5207d",
+      "update_source_sha256": "2a4013ebc4904449253ade303b6db38b52754584b841db6fed474d56db975e07",
+      "base_en_sha256": "802580905b89dfabf56d92ff9d2373fc277e8c92cc673c46100410d936ae77e4",
+      "frozen_payload_sha256": "e92de713b4a28afbba58b27cef937d0dbeda4c4f62c2ac557d6946ee918a2cff",
+      "reason": "Kagura: source particle in regardless of past-life memories corrected; existing English already conveys that meaning.",
+      "frozen_matches_current": true
+    }
+  ]
+}

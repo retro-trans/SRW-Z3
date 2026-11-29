@@ -15236,6 +15236,17 @@
       "status": "confirmed",
       "note": "Rand Travis, Mel Beater's partner. User-approved spelling; never change ordinary land nouns or verbs.",
       "src": "User screenshot correction, 2026-09-28"
+    },
+    {
+      "jp": "オロム",
+      "en": "Orom",
+      "kind": "keyword",
+      "source": "Armored Trooper Votoms: Big Battle",
+      "zukan_id": null,
+      "field": "",
+      "status": "proposed",
+      "note": "Place-name spelling used by existing English voice_115; official BLJS10256 update 1.02 corrects the stage0022_04 source kana. Preserve Orom for this port. No licensed English romanization independently verified.",
+      "src": "BLJS10256 update 01.02 STG0022.SDAT member 4 t_100#2; localization/locales/en/voice_115.json:voice_115:r_02479dc8fe989560"
     }
   ]
 }
