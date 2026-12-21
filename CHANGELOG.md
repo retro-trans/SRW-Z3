@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-21 — v0.9.10 PS3 screenshots
+
+- Added five native RPCS3 captures of the released English v0.9.10 build.
+  Includes the title, main menu, opening dialogue, linked terminology and
+  battle demonstration subtitles in `docs/screenshots/v0.9.10/ps3/`.
+
 ## 0.6.25 released (2026-10-03)
 
 - User explicitly approved building the pending fixes and publishing the
